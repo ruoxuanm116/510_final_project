@@ -1,0 +1,758 @@
+id,track_name,artist_names,danceability,energy,speechiness,acousticness,instrumentalness,liveness,valence,loudness,tempo,duration_ms_x,key,mode,time_signature,spotify_track_name,spotify_artist_name,popularity,release_year,duration_ms_y,explicit
+000xQL6tZNLJzIrtIgxqSl,Still Got Time (feat. PARTYNEXTDOOR),"ZAYN, PARTYNEXTDOOR",0.748,0.627,0.0639,0.131,0.0,0.0852,0.524,-6.029,120.963,188491,,,,Still Got Time (feat. PARTYNEXTDOOR),ZAYN,53,2017,188193,False
+003eoIwxETJujVWmNFMoZy,Growing Pains,Alessia Cara,0.353,0.755,0.733,0.0822,0.0,0.39,0.437,-6.276,191.153,193680,,,,Growing Pains,Alessia Cara,41,2018,193680,False
+003vvx7Niy0yvhvHt4a68B,Mr. Brightside,The Killers,0.352,0.911,0.0747,0.00121,0.0,0.0995,0.236,-5.23,148.033,222973,,,,Mr. Brightside,The Killers,90,2004,222973,False
+00B7TZ0Xawar6NZ00JFomN,Best Life (feat. Chance The Rapper),"Cardi B, Chance the Rapper",0.62,0.625,0.553,0.287,0.0,0.314,0.665,-7.438,167.911,284856,,,,Best Life (feat. Chance The Rapper),Cardi B,50,2018,284855,True
+00Blm7zeNqgYLPtW6zg8cj,One Right Now (with The Weeknd),"Post Malone, The Weeknd",0.687,0.781,0.053,0.0361,0.0,0.0755,0.688,-4.806,97.014,193507,,,,One Right Now (with The Weeknd),Post Malone,68,2021,193506,True
+00ETaeHUQ6lops3oWU1Wrt,Hot Stuff,"Kygo, Donna Summer",0.681,0.773,0.148,0.019,1.28e-06,0.11,0.429,-5.749,119.961,199008,,,,Hot Stuff,Kygo,62,2020,199007,False
+00ZKeP47bZtswtANkvxz2j,Baile do Bruxo,"Tropa do Bruxo, DJ Ws da Igrejinha, SMU, Triz, Mc Menor Thalis",0.734,0.228,0.53,0.889,0.00642,0.102,0.522,-4.731,162.524,221538,,,,Baile do Bruxo,Tropa do Bruxo,61,2023,221538,True
+00imgaPlYRrMGn9o83hfmk,LOOSE CHANGE,Brent Faiyaz,0.574,0.369,0.0814,0.753,0.0,0.147,0.44,-8.931,84.975,226011,,,,LOOSE CHANGE,Brent Faiyaz,63,2022,226011,True
+00rxTS5TKv3oXpDA6nWfBi,Maria Mariah,"KZA Produções, wonda",0.648,0.873,0.334,0.194,5.13e-06,0.291,0.776,-0.56,130.003,118154,,,,Maria Mariah,JC NO BEAT,0,2023,118153,True
+00syWkRGIVQvYsg2OwfBUw,East Side of Sorrow,Zach Bryan,0.408,0.607,0.0391,0.236,8.02e-05,0.0972,0.169,-7.463,144.136,209320,,,,East Side of Sorrow,Zach Bryan,73,2023,209320,True
+017PF4Q3l4DBUiWoXk4OWT,Break My Heart,Dua Lipa,0.73,0.729,0.0884,0.167,1.39e-06,0.349,0.467,-3.434,113.011,221820,,,,Break My Heart,Dua Lipa,80,2020,221820,False
+01K4zKU104LyJ8gMb7227B,Nothing New (feat. Phoebe Bridgers) (Taylor’s Version) (From The Vault),"Taylor Swift, Phoebe Bridgers",0.606,0.377,0.0275,0.817,0.0,0.154,0.446,-9.455,101.96,258813,,,,Nothing New (feat. Phoebe Bridgers) (Taylor’s Version) (From The Vault),Taylor Swift,71,2021,258812,False
+01TnVDiet1DFTsyWKUKovl,NUMB,XXXTENTACION,0.414,0.416,0.0251,0.1,0.179,0.131,0.196,-8.024,159.91,186268,,,,NUMB,XXXTENTACION,77,2018,186267,False
+01hEpx8jnOG4q7nDK14Rhi,malibu,sangiovanni,0.733,0.736,0.111,0.028,0.0,0.131,0.669,-5.123,147.897,166216,,,,malibu,sangiovanni,51,2021,166216,False
+01k24g94i1JvkFLQmVEdCd,If You're Over Me,Olly Alexander (Years & Years),0.647,0.853,0.0904,0.0615,0.0,0.062,0.618,-4.516,103.846,189000,,,,If You're Over Me,Olly Alexander (Years & Years),46,2018,189000,False
+01ppKlDRCmPpusO3yNrSRY,TELEFONO NUEVO,"Bad Bunny, Luar La L",0.619,0.619,0.491,0.407,0.0,0.0932,0.393,-6.238,125.752,354784,,,,TELEFONO NUEVO,Bad Bunny,74,2023,354784,True
+01qFKNWq73UfEslI0GvumE,3D (feat. Jack Harlow),"Jung Kook, Jack Harlow",0.853,0.824,0.103,0.0322,0.0,0.0859,0.888,-3.287,108.044,201812,,,,3D (feat. Jack Harlow),Jung Kook,76,2023,201812,True
+01uk7IzZyFNfQTDBXxx6NB,One Last Song,Sam Smith,0.672,0.53,0.0284,0.367,0.0,0.321,0.485,-6.43,103.326,192922,,,,One Last Song,Sam Smith,57,2017,192922,False
+01vR5Z7AHinp9D2wu2BNQS,UP IN SMOKE,RIN,0.791,0.663,0.153,0.235,2.13e-05,0.117,0.314,-5.655,77.494,174600,,,,UP IN SMOKE,RIN,43,2019,173731,False
+01vv2AjxgP4uUyb8waYO5Y,Morph,Twenty One Pilots,0.734,0.607,0.0806,0.0747,0.000577,0.0968,0.518,-7.249,90.023,258853,,,,Morph,Twenty One Pilots,65,2018,258853,False
+01z2fBGB8Hl3Jd3zXe4IXR,Come Back to Earth,Mac Miller,0.272,0.238,0.0349,0.89,0.00925,0.275,0.119,-12.148,83.507,161840,,,,Come Back to Earth,Mac Miller,80,2018,161840,False
+021lWIHJrURZrmvYQ1xcM8,All Bad (feat. Lil Uzi Vert),"Future, Lil Uzi Vert",0.931,0.667,0.318,0.0144,0.0,0.15,0.667,-7.043,142.039,207739,,,,All Bad (feat. Lil Uzi Vert),Future,55,2020,207738,True
+0247StOpd3AkeBQzANX4Zf,Do They Know It's Christmas? - 1984 Version,Band Aid,0.599,0.642,0.0363,0.164,3.33e-05,0.0992,0.349,-6.936,115.412,222533,,,,Do They Know It's Christmas? - 1984 Version,Band Aid,72,2004,222533,False
+02FaKXXL7KUtRc7K0k54tL,Cozy Little Christmas,Katy Perry,0.774,0.608,0.128,0.128,0.0,0.0895,0.56,-6.264,137.494,182521,,,,Cozy Little Christmas,Katy Perry,80,2018,182520,False
+02RCbjb9czvQKNGBmEmWob,Woah,Lil Baby,0.883,0.599,0.248,0.0177,0.0,0.179,0.413,-5.551,142.976,183011,,,,Woah,Lil Baby,67,2020,183011,True
+02VBYrHfVwfEWXk5DXyf0T,Leave The Door Open,"Bruno Mars, Anderson .Paak, Silk Sonic",0.586,0.616,0.0324,0.182,0.0,0.0927,0.719,-7.964,148.088,242096,,,,Leave The Door Open,Bruno Mars,82,2021,242096,False
+02jLfqc9gMo8PkHEGHY3OT,Si Te La Encuentras Por Ahí,Feid,0.743,0.576,0.076,0.151,5.87e-05,0.128,0.455,-3.552,171.945,191573,,,,Si Te La Encuentras Por Ahí,Feid,61,2022,191573,False
+02wk5BttM0QL38ERjLPQJB,Cool With You,NewJeans,0.752,0.65,0.12,0.653,0.00136,0.105,0.532,-6.683,134.993,147880,,,,Cool With You,NewJeans,73,2023,147880,False
+0314PeD1sQNonfVWix3B2K,ENERGY (feat. Beam),"Beyoncé, BEAM",0.903,0.519,0.26,0.281,0.000106,0.155,0.587,-9.151,114.991,116727,,,,ENERGY (feat. Beam),Beyoncé,65,2022,116727,False
+033if6Adj8fwBYsQzHOfQ8,100k Cash,"Capital Bra, Samra",0.701,0.714,0.524,0.289,0.0,0.0883,0.604,-5.906,86.91,173353,,,,100k Cash,Capital Bra,43,2020,173352,False
+03B2SfXuvDh1m9F4tqrX07,Skin,Sabrina Carpenter,0.557,0.457,0.0335,0.428,0.0,0.0567,0.328,-5.372,105.918,177500,,,,Skin,Sabrina Carpenter,65,2021,177500,False
+03LfOYi0icz4souspZVVhq,"Nicky Jam: Bzrp Music Sessions, Vol. 41","Bizarrap, Nicky Jam",0.627,0.849,0.153,0.0913,0.0,0.145,0.818,-3.167,89.907,158087,,,,"Nicky Jam: Bzrp Music Sessions, Vol. 41/66",Bizarrap,63,2021,158086,True
+03NqHNdG3Ur6kciQWK6e8V,Oh Na Na,"Camila Cabello, Myke Towers, Tainy",0.744,0.862,0.0622,0.0715,5.58e-06,0.0889,0.688,-3.446,115.021,203653,,,,Oh Na Na,Camila Cabello,51,2021,203652,False
+03T4ttRCiLXST6MZjeMwmR,Orphans,Coldplay,0.503,0.808,0.0451,0.0258,0.00149,0.557,0.282,-5.051,107.973,197533,,,,Orphans,Coldplay,63,2019,197533,False
+03eJ2DclFWXYU8GWgANdmZ,bad vibes forever (feat. PnB Rock & Trippie Redd),"XXXTENTACION, PnB Rock, Trippie Redd",0.8,0.526,0.0716,0.334,0.00174,0.0571,0.746,-5.153,129.874,150475,,,,bad vibes forever (feat. PnB Rock & Trippie Redd),XXXTENTACION,72,2019,150475,True
+03hqMhmCZiNKMSPmVabPLP,Groupie Love (feat. A$AP Rocky),"Lana Del Rey, A$AP Rocky",0.359,0.6,0.0398,0.113,1.32e-06,0.0952,0.195,-7.317,175.894,264038,,,,Groupie Love (feat. A$AP Rocky),Lana Del Rey,64,2017,264037,True
+03mMSLEJCPoGJwQhHpN5y0,Treat People With Kindness,Harry Styles,0.653,0.869,0.0382,0.128,2.2e-05,0.046,0.697,-3.725,122.017,197347,,,,Treat People With Kindness,Harry Styles,61,2019,197340,False
+03rwnftfgpYVO6QDWOZcG6,Drew A Picasso,Drake,0.707,0.334,0.244,0.375,0.0,0.17,0.143,-12.792,127.944,262769,,,,Drew A Picasso,Drake,68,2023,262768,True
+03wOsqNRdFZAgwo708sjw2,Say Yes To Heaven,Lana Del Rey,0.497,0.359,0.0259,0.749,0.0923,0.117,0.179,-11.532,99.922,209156,,,,Say Yes To Heaven,Lana Del Rey,49,2023,209156,False
+03x2rVJRFUrvwlfxoHd9Mo,Just You and I,Tom Walker,0.567,0.696,0.301,0.456,0.0,0.113,0.544,-5.416,92.061,174983,,,,Just You and I,Tom Walker,62,2019,174982,False
+03y045SZqaC94yfXl1cU4E,Petrouchka (feat. PLK),"Soso Maness, PLK",0.624,0.802,0.311,0.0597,0.0,0.252,0.818,-4.818,133.888,189933,,,,Petrouchka (feat. PLK),Soso Maness,56,2021,189937,True
+042Sl6Mn83JHyLEqdK7uI0,Your Power,Billie Eilish,0.632,0.284,0.0801,0.932,0.000476,0.233,0.208,-14.025,129.642,245897,,,,Your Power,Billie Eilish,75,2021,245896,False
+045ZeOHPIzhxxsm8bq5kyE,Out Of The Woods (Taylor's Version),Taylor Swift,0.547,0.885,0.0418,0.000512,9.37e-05,0.39,0.192,-5.961,91.992,235800,,,,Out Of The Woods (Taylor's Version),Taylor Swift,74,2023,235800,False
+04CttTezSnv71USiiG9mIo,Lighthouse - Andrelli Remix,"Hearts & Colors, Andrelli",0.595,0.662,0.0362,0.0178,0.0,0.0804,0.417,-6.858,96.053,218447,,,,Lighthouse - Andrelli Remix,Hearts & Colors,43,2016,218446,False
+04MLEeAMuV9IlHEsD8vF6A,No Stylist (feat. Drake),"French Montana, Drake",0.765,0.704,0.127,0.0215,0.0,0.227,0.498,-4.589,147.055,192172,,,,No Stylist (feat. Drake),French Montana,58,2018,192172,True
+04WxWo7XeVyx22xEsrWRUb,GOD'S COUNTRY,Travis Scott,0.624,0.65,0.0358,0.0229,1.21e-05,0.145,0.138,-5.819,150.048,127992,,,,GOD'S COUNTRY,Travis Scott,63,2023,127991,True
+04ZTP5KsCypmtCmQg5tH9R,I'm a Mess,Bebe Rexha,0.63,0.694,0.0253,0.00281,0.0,0.0719,0.216,-6.257,97.005,195519,,,,I'm a Mess,Bebe Rexha,71,2018,195519,False
+04cd1MHVq1D8v1nuTZoCdv,Puntos Suspensivos,Piso 21,0.823,0.731,0.103,0.175,0.0,0.131,0.952,-3.399,152.024,186316,,,,Puntos Suspensivos,Piso 21,72,2018,186315,False
+04ndZkbKGthTgYSv3xS7en,Cupido,TINI,0.913,0.584,0.223,0.521,5.36e-05,0.307,0.627,-5.263,119.873,174370,,,,Cupido,TINI,68,2023,174369,False
+04sN26COy28wTXYj3dMoiZ,Bored,Billie Eilish,0.614,0.318,0.0478,0.896,0.00239,0.0795,0.112,-12.695,119.959,180933,,,,Bored,Billie Eilish,80,2017,180933,False
+053zWWZDziDJd3U94x8RuP,Todo Mundo Menos Você,"Marília Mendonça, Maiara & Maraisa",0.778,0.641,0.0449,0.753,0.0,0.104,0.434,-5.258,131.914,206171,,,,Todo Mundo Menos Você,Marília Mendonça,61,2021,206171,False
+059bcIhyc2SBwm6sw2AZzd,Te Vi,"Piso 21, Micro TDH",0.877,0.777,0.117,0.0446,3.46e-05,0.0863,0.706,-4.246,102.02,231848,,,,Te Vi,Piso 21,79,2018,231848,False
+05GsNucq8Bngd9fnd4fRa0,Begin Again (Taylor's Version),Taylor Swift,0.519,0.527,0.0274,0.075,0.0,0.132,0.267,-7.673,78.915,238867,,,,Begin Again (Taylor's Version),Taylor Swift,69,2021,238866,False
+05KOgYg8PGeJyyWBPi5ja8,Free Smoke,Drake,0.736,0.491,0.439,0.0681,0.0,0.571,0.203,-6.892,141.979,218674,,,,Free Smoke,Drake,63,2017,218673,True
+05WVKTdZhlIMX4qqMLuo0f,BELLAKEO,"Peso Pluma, Anitta",0.72,0.88,0.101,0.0562,0.06,0.153,0.463,-2.834,180.011,197333,,,,BELLAKEO,Peso Pluma,73,2023,197333,True
+05ZXXyeZFhZtA6DAP3Aw7x,Loca (feat. Cali y El Dandee),"Maite Perroni, Cali Y El Dandee",0.751,0.839,0.054,0.11,0.0,0.0865,0.639,-3.367,95.019,234366,,,,Loca (feat. Cali y El Dandee),Maite Perroni,62,2017,234366,False
+05aZ9sAU1YXndHv0FMi9iW,Demons (feat. Fivio Foreign & Sosa Geek),"Drake, Fivio Foreign, Sosa Geek",0.543,0.766,0.343,0.423,0.0,0.155,0.729,-3.387,106.869,204805,,,,Demons (feat. Fivio Foreign & Sosa Geek),Drake,57,2020,204805,True
+05bfbizlM5AX6Mf1RRyMho,AM Remix,"Nio Garcia, J Balvin, Bad Bunny",0.743,0.655,0.159,0.114,0.0,0.0764,0.785,-5.015,172.031,261335,,,,AM Remix,Nio Garcia,68,2021,261334,True
+05bnEv2dpFzmGVLGdjD9UP,Orlando,XXXTENTACION,0.57,0.0279,0.0588,0.859,0.0892,0.254,0.28,-22.282,84.902,163840,,,,Orlando,XXXTENTACION,60,2017,163840,True
+05mAIVLkIWc2d1UBYZBCp8,1999,"Charli XCX, Troye Sivan",0.739,0.742,0.0329,0.0227,1.39e-06,0.229,0.659,-4.586,124.016,189000,,,,1999,Charli xcx,59,2018,189000,False
+05mDaV9Vb3wrzjF6OPZnhq,Saint-Tropez,Post Malone,0.617,0.684,0.0439,0.0545,0.0,0.104,0.295,-3.618,132.113,150867,,,,Saint-Tropez,Post Malone,66,2019,150866,True
+05r1GGg1Rhs0RcUg27C82a,Famous (feat. Reginae Carter),"Lil Wayne, Reginae Carter",0.623,0.568,0.144,0.0302,0.0,0.25,0.115,-5.664,149.852,242050,,,,Famous (feat. Reginae Carter),Lil Wayne,55,2018,242050,True
+05rJdH2MRLJ3sQoEUO78qs,Paradinha,Anitta,0.695,0.775,0.0887,0.0117,0.191,0.0702,0.869,-5.041,180.054,141317,,,,Paradinha,Anitta,59,2017,141316,False
+05t7JMip6JrLuSrMV5yYjX,Envy Me,Calboy,0.556,0.481,0.313,0.282,0.0,0.216,0.581,-7.663,149.025,120137,,,,Envy Me,Calboy,49,2018,120136,True
+05tGmdz9dVZ4yGqz4YJdPK,La Intención,"Christian Nodal, Peso Pluma",0.794,0.738,0.034,0.536,0.0,0.189,0.838,-3.842,131.857,249465,,,,La Intención,Christian Nodal,65,2024,249464,False
+06FCvd7rrRcF3DdvWH5Isp,LUST.,Kendrick Lamar,0.678,0.562,0.508,0.193,0.0,0.104,0.566,-9.197,94.241,307880,,,,LUST.,Kendrick Lamar,64,2017,307880,True
+06GcodDliPWAYFX2LSFLIu,Vertigo,Khalid,0.487,0.458,0.0371,0.552,0.0257,0.117,0.207,-7.761,115.989,270413,,,,Vertigo,Khalid,47,2018,270414,False
+06Gyf2pFDVmN5K8XAawG96,No Cap,"Future, Young Thug",0.8,0.523,0.107,0.00108,0.0,0.352,0.379,-6.578,147.057,144142,,,,No Cap,Future,52,2017,144142,True
+06JvOZ39sK8D8SqiqfaxDU,True Love,"Kanye West, XXXTENTACION",0.712,0.861,0.25,0.0182,6.09e-06,0.511,0.388,-5.487,84.042,148571,,,,True Love,Kanye West,74,2022,148571,False
+06Qo2fYR2KS1F7bL338iVT,Closer to You (feat. Major Lazer),"Jung Kook, Major Lazer",0.781,0.655,0.0457,0.114,0.00249,0.103,0.493,-7.073,113.031,170995,,,,Closer to You (feat. Major Lazer),Jung Kook,72,2023,170995,False
+06qMRF18gwbOYYbnP2du6i,Last Christmas - Single Version,Wham!,0.733,0.598,0.0278,0.212,3.71e-06,0.156,0.935,-8.228,107.732,265960,,,,Last Christmas - Single Version,Wham!,63,2023,265960,False
+06s3QtMJVXw1AJX3UfvZG1,Hasta Que Dios Diga,"Anuel AA, Bad Bunny",0.691,0.765,0.111,0.464,3.29e-06,0.203,0.855,-4.727,174.021,246000,,,,Hasta Que Dios Diga,Anuel AA,80,2020,246000,True
+06scTb0zbkxYNgpAB3J9fN,B.I.T.C.H.,Megan Thee Stallion,0.742,0.731,0.306,0.0851,0.0,0.131,0.547,-4.362,174.019,183143,,,,B.I.T.C.H.,Megan Thee Stallion,51,2020,183142,True
+073ILU1C3APNRGF66VhtyA,Liar,Camila Cabello,0.74,0.498,0.0456,0.0169,0.00282,0.319,0.652,-6.684,98.016,207039,,,,Liar,Camila Cabello,64,2019,208425,False
+079Ey5uxL04AKPQgVQwx5h,Baila Conmigo (with Rauw Alejandro),"Selena Gomez, Rauw Alejandro",0.823,0.544,0.0715,0.0215,0.00315,0.0966,0.664,-7.132,149.903,186088,,,,Baila Conmigo (with Rauw Alejandro),Selena Gomez,66,2021,186087,False
+07FkzikE6FuHIa8Ma7zJGc,Lie,NF,0.513,0.661,0.24,0.161,0.0,0.246,0.179,-6.419,94.791,209213,,,,Lie,NF,76,2017,209213,False
+07KXEDMj78x68D884wgVEm,High Fashion (feat. Mustard),"Roddy Ricch, Mustard",0.831,0.499,0.114,0.269,0.0,0.3,0.511,-8.442,97.956,220487,,,,High Fashion (feat. Mustard),Roddy Ricch,71,2019,220486,True
+07MDkzWARZaLEdKxo6yArG,Meet Me At Our Spot,"THE ANXIETY, WILLOW, Tyler Cole",0.773,0.47,0.0299,0.0153,0.000193,0.0851,0.399,-7.93,94.995,162680,,,,Meet Me At Our Spot,THE ANXIETY,75,2020,162680,True
+07Oz5StQ7GRoygNLaXs2pd,Good as Hell (feat. Ariana Grande) - Remix,"Lizzo, Ariana Grande",0.668,0.892,0.0645,0.298,0.0,0.735,0.478,-3.001,95.927,159011,,,,Good as Hell (feat. Ariana Grande) - Remix,Lizzo,58,2016,159011,False
+083Qf6hn6sFL6xiOHlZUyn,I'll Be There,Jess Glynne,0.623,0.851,0.0409,0.0228,0.0,0.12,0.4,-3.111,100.063,193924,,,,I'll Be There,Jess Glynne,57,2018,193923,False
+086myS9r57YsLbJpU0TgK9,Why'd You Only Call Me When You're High?,Arctic Monkeys,0.691,0.631,0.0368,0.0483,1.13e-05,0.104,0.8,-6.478,92.004,161124,,,,Why'd You Only Call Me When You're High?,Arctic Monkeys,86,2013,161123,False
+08F16baYbciTva9P4BvpiI,MAFIA,Travis Scott,0.855,0.492,0.0483,0.0775,6.71e-06,0.111,0.385,-7.578,109.975,240000,,,,MAFIA,Travis Scott,72,2021,240000,True
+08LwMWf5Tcfsd752EPzFV0,i n t e r l u d e,J. Cole,0.77,0.574,0.106,0.0617,0.0,0.104,0.104,-5.525,98.962,133022,,,,i n t e r l u d e,J. Cole,60,2021,133021,True
+08SB2OtZkaliju77WYEKxk,No Love (with SZA),"Summer Walker, SZA",0.707,0.618,0.19,0.17,0.0,0.293,0.517,-5.825,133.876,231498,,,,No Love (with SZA),Summer Walker,72,2021,231497,True
+08WPvDEsHvTFuB9w8tC2OS,Now and Later,Sage The Gemini,0.781,0.57,0.188,0.273,0.0,0.196,0.858,-5.874,107.059,193181,,,,Now and Later,Sage The Gemini,53,2017,193181,False
+08XWh5c0BMyD1nKVxxl91z,Fountains (with Tems),"Drake, Tems",0.843,0.485,0.195,0.181,0.0675,0.107,0.689,-8.735,100.053,192418,,,,Fountains (with Tems),Drake,71,2021,192417,True
+08aYFNUTIOMGq93e2VSArQ,Que Le De,"Rauw Alejandro, Nicky Jam",0.77,0.75,0.0785,0.19,0.0,0.0618,0.609,-2.715,99.997,225600,,,,Que Le De,Rauw Alejandro,54,2019,225600,False
+08fa9LFcFBTcilB3iq2e2A,epiphany,Taylor Swift,0.354,0.267,0.0281,0.731,0.000402,0.0858,0.113,-13.69,94.219,289749,,,,epiphany,Taylor Swift,63,2020,289749,False
+0939D7aT18uBDS2MTjWzct,Higher Power,Coldplay,0.507,0.828,0.0449,0.00711,2.44e-05,0.261,0.489,-6.023,178.032,211295,,,,Higher Power,Coldplay,68,2021,211294,False
+093RgZ7RXHZwIrxZhZYX4Q,Tesla (feat. Sfera Ebbasta & DrefGold),"Capo Plaza, Sfera Ebbasta, DrefGold",0.854,0.626,0.0618,0.316,0.0,0.0961,0.377,-5.14,140.05,185147,,,,Tesla (feat. Sfera Ebbasta & DrefGold),Capo Plaza,63,2018,185146,False
+09CnYHiZ5jGT1wr1TXJ9Zt,Thank You (Not So Bad),"Dimitri Vegas & Like Mike, Tiësto, Dido, W&W, Dimitri Vegas, Like Mike",0.673,0.95,0.0488,0.0229,0.0823,0.398,0.563,-5.149,150.019,140000,,,,Thank You (Not So Bad),Dimitri Vegas & Like Mike,83,2023,140000,False
+09FfQO3PqHO4HIJL511Ksi,Nice Guy (with Jessie Reyez),"Eminem, Jessie Reyez",0.65,0.639,0.458,0.0942,0.0,0.135,0.563,-5.962,139.226,150802,,,,Nice Guy (with Jessie Reyez),Eminem,49,2018,150801,True
+09IOPhEh1OMe0HD9b36FJk,Over Now,Post Malone,0.569,0.777,0.0834,0.139,0.0,0.132,0.181,-4.041,164.027,246987,,,,Over Now,Post Malone,67,2018,246986,True
+09IStsImFySgyp0pIQdqAc,The Middle,"Zedd, Maren Morris, Grey",0.753,0.657,0.0449,0.171,0.0,0.112,0.437,-3.061,107.01,184732,,,,The Middle,Zedd,79,2018,184732,False
+09WAnxdBuebQopKhJT3oZS,TRELLAS,Bad Bunny,0.43,0.412,0.0281,0.2,0.0,0.324,0.0508,-5.372,90.872,157673,,,,TRELLAS,Bad Bunny,63,2020,157673,False
+09gysnJpfQ3ublBmJDfcEC,SAD GIRLZ LUV MONEY Remix (feat. Kali Uchis and Moliy),"Amaarae, Kali Uchis, Moliy",0.87,0.523,0.0602,0.433,2.07e-05,0.113,0.319,-8.052,110.02,204764,,,,SAD GIRLZ LUV MONEY Remix (feat. Kali Uchis and Moliy),Amaarae,76,2021,204763,True
+09mEdoA6zrmBPgTEN5qXmN,Call Out My Name,The Weeknd,0.461,0.593,0.0356,0.17,0.0,0.307,0.175,-4.954,134.17,228373,,,,Call Out My Name,The Weeknd,86,2018,228373,False
+09oZ9eXQ2fo6YDrPzJqAoP,Outta My Head (with John Mayer),"Khalid, John Mayer",0.729,0.545,0.0316,0.0174,0.000274,0.369,0.514,-7.818,103.012,177067,,,,Outta My Head (with John Mayer),Khalid,62,2019,177106,False
+09ts3GnICqYEU5PkQCpJK3,Say Something (feat. Chris Stapleton),"Justin Timberlake, Chris Stapleton",0.707,0.632,0.0789,0.103,1.09e-05,0.0841,0.372,-7.031,97.04,278893,,,,Say Something (feat. Chris Stapleton),Justin Timberlake,47,2018,278893,False
+09u787BYeYIGd2mFIJ505t,Cry Your Heart Out,Adele,0.756,0.713,0.102,0.523,3.35e-06,0.248,0.59,-6.917,125.064,255278,,,,Cry Your Heart Out,Adele,61,2021,255278,False
+0A1JLUlkZkp2EFrosoNQi0,Labyrinth,Taylor Swift,0.406,0.306,0.0517,0.785,0.488,0.122,0.122,-15.48,110.014,247962,,,,Labyrinth,Taylor Swift,72,2022,247962,False
+0A1hoCfMLkiAgvhWkkucJa,Body,Megan Thee Stallion,0.914,0.732,0.241,0.0166,0.0,0.107,0.469,-6.1,94.066,171067,,,,Body,Megan Thee Stallion,67,2020,171067,True
+0A37XY67wSdGqkGjtfW6aV,Fantasias - Remix,"Rauw Alejandro, Anuel AA, NATTI NATASHA, Farruko, Lunay",0.816,0.72,0.0684,0.206,0.0,0.277,0.78,-4.454,94.004,267242,,,,Fantasias - Remix,Rauw Alejandro,60,2020,267241,False
+0A5gdlrpAuQqZ2iFgnqBFW,Moonlight,Gaullin,0.813,0.761,0.085,0.0529,0.0119,0.337,0.29,-5.687,124.957,173067,,,,Moonlight,Gaullin,59,2018,173066,True
+0AAMnNeIc6CdnfNU85GwCH,Self Love (Spider-Man: Across the Spider-Verse) (Metro Boomin & Coi Leray),"Metro Boomin, Coi Leray",0.775,0.298,0.0517,0.211,0.000233,0.132,0.0472,-9.351,120.091,189467,,,,Self Love (Spider-Man: Across the Spider-Verse) (Metro Boomin & Coi Leray),Metro Boomin,73,2023,189466,False
+0AAVJIN4plafvmNKqRCltG,I'M DAT N****,Future,0.911,0.573,0.163,0.0112,5.83e-05,0.131,0.145,-5.573,144.026,271840,,,,I'M DAT N****,Future,63,2022,271840,True
+0ADG9OgdVTL7fgREP75BrZ,Ain't My Fault,Zara Larsson,0.576,0.782,0.0296,0.00778,0.0,0.285,0.355,-4.825,141.153,224031,,,,Ain't My Fault,Zara Larsson,73,2017,224457,False
+0AGS6ZRgzobrazmCi6pYMe,Na Raba Toma Tapão,"Niack, Markim WF",0.962,0.787,0.0554,0.666,5.74e-05,0.176,0.968,1.509,130.003,165231,,,,Na Raba Toma Tapão,Niack,58,2020,165230,False
+0ATmjiSoHDCHeeQ9FcvZOW,The Return,Logic,0.8,0.956,0.178,0.113,0.0,0.107,0.65,-4.432,90.025,252133,,,,The Return,Logic,34,2018,252133,True
+0AUvWawuP0ibk4SQ3sIZjk,Daisy,Ashnikko,0.834,0.663,0.133,0.235,0.0,0.372,0.774,-6.143,121.876,146523,,,,Daisy,Ashnikko,62,2020,146523,True
+0AYt6NMyyLd0rLuvr0UkMH,Slime You Out (feat. SZA),"Drake, SZA",0.483,0.408,0.0502,0.508,0.0,0.259,0.105,-9.243,88.88,310491,,,,Slime You Out (feat. SZA),Drake,68,2023,310490,True
+0AaV4MJrgmLV3XhoiWXjjb,evermore (feat. Bon Iver),"Taylor Swift, Bon Iver",0.395,0.27,0.0309,0.937,0.00249,0.111,0.314,-10.672,120.94,304107,,,,evermore (feat. Bon Iver),Taylor Swift,66,2020,304106,False
+0AcHbiMs86CCgprvc7E1gs,i Shyne,"Carnage, Lil Pump",0.776,0.732,0.081,0.175,0.0,0.364,0.383,-3.719,144.076,153351,,,,i Shyne,Carnage,30,2018,153350,True
+0AhJag7VI8uFf3mJFsTwvf,I Can Show You,Lil Uzi Vert,0.817,0.656,0.277,0.051,0.0,0.115,0.314,-7.086,139.915,120076,,,,I Can Show You,Lil Uzi Vert,57,2020,120076,True
+0AluA5RNsa4Cx6XRhf2hWZ,10 Freaky Girls (with 21 Savage),"Metro Boomin, 21 Savage",0.81,0.353,0.31,0.588,0.0,0.102,0.0727,-9.931,88.031,208293,,,,10 Freaky Girls (with 21 Savage),Metro Boomin,72,2018,208293,True
+0ArVfVP8B5svkfj8clHNzB,Screw The World - Interlude,Drake,0.823,0.642,0.258,0.0644,0.714,0.105,0.629,-5.922,146.781,112093,,,,Screw The World - Interlude,Drake,50,2023,112093,True
+0At2qAoaVjIwWNAqrscXli,Boo'd Up,Ella Mai,0.561,0.779,0.0531,0.0862,0.0,0.078,0.235,-5.107,81.965,256064,,,,Boo'd Up,Ella Mai,69,2017,256063,False
+0AtP8EkGPn6SwxKDaUuXec,Remember The Name (feat. Eminem & 50 Cent),"Ed Sheeran, Eminem, 50 Cent",0.852,0.666,0.184,0.135,0.0,0.798,0.726,-6.923,91.046,207760,,,,Remember The Name (feat. Eminem & 50 Cent),Ed Sheeran,68,2019,207760,True
+0B3FovCVaGKS5w1FTidEUP,BROWN SKIN GIRL,"Blue Ivy, SAINt JHN, Beyoncé, Wizkid",0.603,0.602,0.23,0.049,0.0,0.279,0.595,-7.083,119.703,248472,,,,BROWN SKIN GIRL,Blue Ivy,61,2019,248472,False
+0B6g379TMw0nYGXA7y5xHz,"All The Way Live (Spider-Man: Across the Spider-Verse) (Metro Boomin & Future, Lil Uzi Vert)","Metro Boomin, Future, Lil Uzi Vert",0.774,0.549,0.154,0.178,0.00151,0.22,0.28,-7.297,135.016,245240,,,,"All The Way Live (Spider-Man: Across the Spider-Verse) (Metro Boomin & Future, Lil Uzi Vert)",Metro Boomin,64,2023,245240,False
+0BFQC00Y58JtjMyTXOJazO,S91,KAROL G,0.644,0.711,0.377,0.632,1.91e-05,0.0898,0.381,-4.934,128.225,173005,,,,S91,KAROL G,69,2023,173005,False
+0BGwAKW4u8kWOhWFflZxfl,Astronaut In The Ocean,Masked Wolf,0.778,0.695,0.0913,0.175,0.0,0.15,0.472,-6.865,149.996,132780,,,,Astronaut In The Ocean,Masked Wolf,56,2019,132780,True
+0Be7sopyKMv8Y8npsUkax2,Tacones Rojos,Sebastian Yatra,0.748,0.856,0.0348,0.0824,0.0,0.142,0.927,-3.517,123.031,189320,,,,Tacones Rojos,Sebastian Yatra,70,2021,189320,False
+0BiK5BbYNFLb88CCOxBFJe,LUMBERJACK,"Tyler, The Creator",0.386,0.762,0.564,0.122,0.0,0.527,0.433,-6.341,170.691,138312,,,,LUMBERJACK,"Tyler, The Creator",59,2021,138312,True
+0BnTBAGmr9FtYwkZrwKhwS,Just Us (feat. SZA),"DJ Khaled, SZA",0.639,0.859,0.147,0.135,0.0,0.129,0.566,-2.758,93.132,221379,,,,Just Us (feat. SZA),DJ Khaled,65,2019,221378,True
+0Bv7O6fmZk3GrNQFYJaXPn,"Cayó La Noche (feat. Cruz Cafuné, Abhir Hathi, Bejo, EL IMA) [Remix]","La Pantera, Quevedo, Juseph, Abhir Hathi, Bejo, Cruz Cafuné, EL IMA",0.672,0.745,0.3,0.438,9.29e-06,0.0699,0.739,-5.269,173.974,413111,,,,"Cayó La Noche (feat. Cruz Cafuné, Abhir Hathi, Bejo, EL IMA) [Remix]",La Pantera,66,2022,413110,True
+0CBQ0m3mufWH75LTYB3s6h,Let It Fly (feat. Travis Scott),"Lil Wayne, Travis Scott",0.902,0.819,0.316,0.041,0.0,0.106,0.745,-3.321,89.0,186872,,,,Let It Fly (feat. Travis Scott),Lil Wayne,54,2018,186872,True
+0CYTGMBYkwUxrj1MWDLrC5,CHORRITO PA LAS ANIMAS,Feid,0.743,0.831,0.0584,0.114,6.43e-05,0.35,0.609,-4.042,95.975,168133,,,,CHORRITO PA LAS ANIMAS,Feid,74,2022,168133,True
+0CZ8lquoTX2Dkg7Ak2inwA,1950,King Princess,0.6,0.535,0.107,0.648,4.7e-06,0.162,0.269,-7.043,71.912,225133,,,,1950,King Princess,65,2018,225133,True
+0CfmNX2TXk7yoJqHJiixnp,She Bad,"Cardi B, YG",0.791,0.504,0.266,0.0183,0.0,0.0963,0.355,-7.864,159.949,230953,,,,She Bad,Cardi B,55,2018,230952,True
+0CokSRCu5hZgPxcZBaEzVE,Glorious (feat. Skylar Grey),"Macklemore, Skylar Grey",0.731,0.794,0.0522,0.0323,2.59e-05,0.112,0.356,-5.126,139.994,220454,,,,Glorious (feat. Skylar Grey),Macklemore,76,2017,220454,True
+0CrcwVLUe8wzLUIXgjXVZJ,Kill Bill (feat. Doja Cat),"SZA, Doja Cat",0.629,0.744,0.0409,0.0769,0.247,0.194,0.451,-6.124,89.021,175837,,,,Kill Bill (feat. Doja Cat),SZA,60,2023,175836,True
+0CsR9Y9SnC6ZWmekmVqSHz,Naked,Doja Cat,0.733,0.862,0.197,0.374,0.00247,0.131,0.536,-5.736,111.076,223560,,,,Naked,Doja Cat,61,2021,223560,True
+0CtZpaOhtzvLV3FfcsVpQo,"Besharam Rang (From ""Pathaan"")","Vishal-Shekhar, Shilpa Rao, Caralisa Monteiro, Vishal Dadlani, Shekhar Ravjiani, Kumaar",0.773,0.795,0.0412,0.0587,0.00237,0.154,0.649,-5.537,115.997,258474,,,,"Besharam Rang (From ""Pathaan"")",Vishal-Shekhar,68,2022,258472,False
+0D4GpOPInKiPxEfQMchu4p,Karaoke,"Boomdabash, Alessandra Amoroso",0.929,0.625,0.14,0.289,1.2e-06,0.386,0.578,-5.728,122.03,156493,,,,Karaoke,Boomdabash,47,2020,156493,False
+0D5CXSUx8GOCHSY8KWgi9h,Yuck,Logic,0.619,0.798,0.381,0.168,0.0,0.17,0.71,-5.517,156.151,173693,,,,Yuck,Logic,43,2018,173693,True
+0DAQryfUiFZdWFo76RYBc8,Madonna,"Bausa, Apache 207",0.806,0.565,0.113,0.47,0.0,0.0824,0.311,-8.96,116.963,195734,,,,Madonna,Bausa,55,2021,195734,False
+0DGTcMqvVR7fmBXgiG6jz4,Just A Cloud Away,Pharrell Williams,0.89,0.46,0.0359,0.432,0.0,0.11,0.677,-8.155,112.555,176078,,,,Just A Cloud Away,Pharrell Williams,59,2013,176078,False
+0DJBgBiYeSn6n1AXAkFVE8,I Am,Jorja Smith,0.601,0.583,0.263,0.144,9.73e-05,0.183,0.32,-5.725,148.785,208760,,,,I Am,Jorja Smith,54,2018,208760,True
+0DMVrlMUn01M0IcpDbwgu7,Girl At Home (Taylor's Version),Taylor Swift,0.691,0.736,0.0326,0.00955,1.88e-05,0.101,0.612,-6.974,125.089,220520,,,,Girl At Home (Taylor's Version),Taylor Swift,59,2021,220520,False
+0DWdj2oZMBFSzRsi2Cvfzf,TQG,"KAROL G, Shakira",0.72,0.63,0.277,0.673,0.0,0.0936,0.607,-3.547,179.974,199440,,,,TQG,KAROL G,81,2023,197933,True
+0DiDStADDVh3SvAsoJAFMk,Only Human,Jonas Brothers,0.795,0.496,0.0722,0.108,0.0,0.0645,0.874,-5.883,94.01,183000,,,,Only Human,Jonas Brothers,73,2019,183000,False
+0E0DRHf5PfMeor0ZCwB3oT,Otro Atardecer,"Bad Bunny, The Marías",0.777,0.595,0.0375,0.59,0.00139,0.0669,0.546,-6.79,108.02,244444,,,,Otro Atardecer,Bad Bunny,82,2022,244444,False
+0E4Y1XIbs8GrAT1YqVy6dq,Afterglow,Ed Sheeran,0.641,0.324,0.0299,0.698,0.0,0.328,0.273,-5.851,110.184,185487,,,,Afterglow,Ed Sheeran,68,2020,185486,False
+0E6PsO3ymCfUh7pJQjBgkj,APESHIT,The Carters,0.705,0.784,0.271,0.0133,0.0,0.168,0.377,-6.477,160.035,264853,,,,APESHIT,The Carters,58,2018,264853,True
+0E9ZjEAyAwOXZ7wJC0PD33,In My Mind,"Dynoro, Gigi D'Agostino",0.694,0.77,0.149,0.176,1.1e-05,0.118,0.163,-5.335,125.905,184560,,,,In My Mind,Dynoro,78,2018,184560,False
+0EDSU9JYeKABA14OcOuM7b,Ya Salame,"Luciano, Samra",0.714,0.817,0.435,0.275,0.0,0.14,0.408,-3.987,174.1,170200,,,,Ya Salame,Luciano,42,2019,170200,True
+0ERbK7qVqveCaBWIiYCrl3,Bella y Sensual,"Romeo Santos, Daddy Yankee, Nicky Jam",0.635,0.713,0.0937,0.228,0.0,0.0506,0.749,-6.909,179.864,204701,,,,Bella y Sensual,Romeo Santos,74,2017,204700,False
+0EhpEsp4L0oRGM0vmeaN5e,UN DIA (ONE DAY) (Feat. Tainy),"J Balvin, Dua Lipa, Bad Bunny, Tainy",0.571,0.693,0.0545,0.00536,0.0,0.173,0.393,-8.234,168.169,232253,,,,UN DIA (ONE DAY) (Feat. Tainy),J Balvin,71,2020,232253,False
+0EhuGnOS6fTc5l5UNtDEH2,POLARIS - Remix,"SAIKO, Quevedo, Feid, Mora",0.623,0.799,0.0713,0.153,0.0,0.365,0.552,-4.152,169.901,288000,,,,POLARIS - Remix,SAIKO,68,2023,288000,True
+0EtuSDTRJYUwlPf4y6coIz,999 (with Camilo),"Selena Gomez, Camilo",0.781,0.748,0.242,0.105,0.0,0.156,0.788,-4.604,149.819,224168,,,,999 (with Camilo),Selena Gomez,51,2021,224168,False
+0F7FA14euOIX8KcbEturGH,Old Town Road,Lil Nas X,0.907,0.53,0.127,0.0578,2.23e-06,0.101,0.507,-6.112,135.998,113000,,,,Old Town Road,Lil Nas X,74,2019,113000,False
+0FA4wrjDJvJTTU8AepZTup,Watch This - ARIZONATEARS Pluggnb Remix,"Lil Uzi Vert, sped up nightcore, ARIZONATEARS",0.686,0.897,0.0386,0.0103,0.103,0.153,0.355,-7.18,129.975,163139,,,,Watch This - ARIZONATEARS Pluggnb Remix,Lil Uzi Vert,74,2023,163139,True
+0FDzzruyVECATHXKHFs9eJ,A Sky Full of Stars,Coldplay,0.545,0.675,0.0279,0.00617,0.00197,0.209,0.162,-6.474,124.97,267867,,,,A Sky Full of Stars,Coldplay,86,2014,267866,False
+0FFsgUoFibYISzMxuGS61W,I Don't Do Drugs (feat. Ariana Grande),"Doja Cat, Ariana Grande",0.683,0.615,0.0966,0.222,8.25e-06,0.154,0.45,-5.737,77.014,188893,,,,I Don't Do Drugs (feat. Ariana Grande),Doja Cat,65,2021,188893,True
+0FZ4Dmg8jJJAPJnvBIzD9z,ZEZE (feat. Travis Scott & Offset),"Kodak Black, Offset, Travis Scott",0.861,0.603,0.176,0.0521,0.0,0.0924,0.504,-5.788,98.043,228760,,,,ZEZE (feat. Travis Scott & Offset),Kodak Black,78,2018,228759,True
+0FfqyjhB6Kspvit1oOo7ax,GOLDWING,Billie Eilish,0.654,0.303,0.126,0.755,0.159,0.0957,0.168,-13.943,160.095,151537,,,,GOLDWING,Billie Eilish,69,2021,151536,False
+0FkD2FHEZrZIofVkY6XPFK,DEMBOW BÉLICO,"Tito Double P, Joel De La P, Luis R Conriquez",0.881,0.551,0.123,0.0205,0.16,0.19,0.196,-6.41,119.951,126523,,,,DEMBOW BÉLICO,Tito Double P,68,2023,126522,True
+0FktnzDqjClqU6iqOZVEs2,BYE ME FUI,Bad Bunny,0.712,0.599,0.112,0.412,2.15e-05,0.103,0.588,-6.342,179.788,178000,,,,BYE ME FUI,Bad Bunny,64,2020,178000,True
+0Fl4eWzVaMUOdXcOrj6F1q,VIRGO'S GROOVE,Beyoncé,0.683,0.85,0.0699,0.0781,1.09e-06,0.741,0.598,-5.042,107.988,368758,,,,VIRGO'S GROOVE,Beyoncé,63,2022,368758,True
+0FlfN5cbUUpIHCRH8X1M44,t h e . c l i m b . b a c k,J. Cole,0.61,0.569,0.345,0.0398,0.0,0.337,0.287,-9.447,81.409,304640,,,,t h e . c l i m b . b a c k,J. Cole,51,2020,304640,True
+0FlwhvrncUKrEAhzunmCKm,Forever,Noah Kahan,0.395,0.254,0.037,0.723,0.0,0.122,0.235,-10.855,94.78,268354,,,,Forever,Noah Kahan,73,2024,268353,False
+0Fpen1PTuEnCmOJtUU9Iud,New Patek,Lil Uzi Vert,0.85,0.785,0.345,0.0367,0.0,0.155,0.718,-4.963,145.063,343099,,,,New Patek,Lil Uzi Vert,67,2018,343099,True
+0Fs9cdPDhptWEDJmiCbkEW,She Knows (feat. Amber Coffman & Cults),"J. Cole, Cults, Amber Coffman",0.766,0.74,0.0807,0.0193,0.0784,0.229,0.183,-10.363,118.008,296520,,,,She Knows (feat. Amber Coffman & Cults),J. Cole,74,2013,296520,True
+0Fv5N0cHBsl4bzCbollCAS,Moves,Big Sean,0.812,0.522,0.257,0.0433,0.0,0.154,0.38,-5.287,75.524,142907,,,,Moves,Big Sean,53,2017,142906,True
+0G149jkGWKwrPXUGkEDgWM,Numb,21 Savage,0.839,0.436,0.285,0.0438,2.7e-06,0.131,0.464,-11.344,82.009,271307,,,,Numb,21 Savage,55,2017,271306,True
+0G2zPzWqVjR68iNPmx2TBe,Volando - Remix,"Mora, Bad Bunny, Sech",0.659,0.688,0.0673,0.207,0.0,0.113,0.632,-4.649,153.979,273474,,,,Volando - Remix,Mora,78,2021,273474,True
+0G9rmRmQDFk9O2tzZLyRkc,Emoji A Chain,Migos,0.894,0.324,0.179,0.0399,0.0,0.126,0.407,-8.24,139.972,315185,,,,Emoji A Chain,Migos,45,2018,315185,True
+0GAyuCo975IHGxxiLKDufB,l e t . g o . m y . h a n d (with Bas & 6LACK),"J. Cole, Bas, 6LACK",0.583,0.625,0.277,0.506,0.0,0.196,0.516,-8.011,89.812,266291,,,,l e t . g o . m y . h a n d (with Bas & 6LACK),J. Cole,63,2021,266291,True
+0GJwUAlBMJTbY4VE7iE761,UNA NOCHE EN MEDELLÍN - REMIX,"KAROL G, Cris Mj, Ryan Castro",0.846,0.755,0.0738,0.0361,0.0,0.0448,0.883,-2.47,96.002,205145,,,,UNA NOCHE EN MEDELLÍN - REMIX,KAROL G,77,2023,205144,True
+0GMiRrUnQuoGddKMsxGPIZ,Fear and Friday's,Zach Bryan,0.523,0.636,0.0582,0.0541,2.63e-06,0.0716,0.155,-5.813,128.785,171427,,,,Fear and Friday's,Zach Bryan,69,2023,171426,False
+0GQ5bFTVFFKpwNPc7KwQnB,"You Gon’ Learn (feat. Royce Da 5'9"" & White Gold)","Eminem, Royce Da 5'9"", White Gold",0.68,0.82,0.151,0.0614,0.0,0.597,0.243,-4.197,140.033,234653,,,,"You Gon’ Learn (feat. Royce Da 5'9"" & White Gold)",Eminem,59,2020,234653,True
+0GVuLQtPXFaL18ijEOqoAa,Tightrope,Michelle Williams,0.351,0.331,0.0382,0.3,9.14e-06,0.0919,0.191,-10.316,161.564,234360,,,,Tightrope,Michelle Williams,71,2017,234360,False
+0GjEhVFGZW8afUYGChu3Rr,Dancing Queen,ABBA,0.543,0.87,0.0428,0.358,0.000939,0.792,0.754,-6.514,100.804,230400,,,,Dancing Queen,ABBA,85,1976,230400,False
+0Gl5s8IhMmQE5YQwM8Qx1J,Never Enough,Loren Allred,0.277,0.394,0.0336,0.423,0.0,0.0952,0.227,-8.903,86.777,207787,,,,Never Enough,Loren Allred,76,2017,207786,False
+0GzuHFG4Ql6DoyxFRnIk3F,Hawái - Remix,"Maluma, The Weeknd",0.766,0.788,0.312,0.105,5.81e-06,0.142,0.609,-3.128,179.984,200482,,,,Hawái - Remix,Maluma,62,2020,200027,False
+0H1Had94fszD13qsFsP1U5,Sex with My Ex,Lil Peep,0.497,0.77,0.0757,0.0472,0.0,0.102,0.47,-4.298,167.892,213640,,,,Sex with My Ex,Lil Peep,63,2018,213640,True
+0HEckRWFSknIupbGzavk5d,Hundred,Khalid,0.772,0.483,0.0564,0.0521,0.000375,0.377,0.479,-10.06,120.005,277080,,,,Hundred,Khalid,53,2019,277080,True
+0HEmnAUT8PHznIAAmVXqFJ,Faith - Remastered,George Michael,0.887,0.48,0.117,0.0094,3.58e-05,0.0662,0.607,-11.994,95.846,193200,,,,Faith - Remastered,George Michael,75,1987,193200,False
+0HEytGQM3bG1vKxER7IgVK,Spotless (feat. The Lumineers),"Zach Bryan, The Lumineers",0.604,0.444,0.0698,0.409,0.0,0.0837,0.169,-7.695,72.129,169467,,,,Spotless (feat. The Lumineers),Zach Bryan,75,2023,169467,True
+0HZgYFimoJG9Ijy8InUWcV,Bad Reputation (feat. Joe Janiak),"Avicii, Joe Janiak",0.745,0.637,0.0512,0.656,6.5e-06,0.0993,0.446,-5.959,89.995,205417,,,,Bad Reputation (feat. Joe Janiak),Avicii,58,2019,205416,False
+0HqZX76SFLDz2aW8aiqi7G,Bones,Imagine Dragons,0.773,0.742,0.046,0.0206,0.0,0.0754,0.571,-3.678,114.071,165265,,,,Bones,Imagine Dragons,77,2022,165264,False
+0IKeDy5bT9G0bA7ZixRT4A,Bebe Dame,"Fuerza Regida, Grupo Frontera",0.529,0.602,0.0458,0.299,0.0,0.0716,0.756,-4.629,157.643,271862,,,,Bebe Dame,Fuerza Regida,73,2022,271861,False
+0Ie5uiv54KgCr7P4sYDTHl,Baby It's Cold Outside (with Michael Bublé),"Idina Menzel, Michael Bublé",0.553,0.476,0.0649,0.647,0.0,0.281,0.558,-8.869,113.401,166147,,,,Baby It's Cold Outside (with Michael Bublé),Idina Menzel,83,2014,166146,False
+0IhTEIjFaRt3B2NQYf9azQ,Thing for You (with Martin Solveig),"David Guetta, Martin Solveig",0.774,0.723,0.0496,0.0395,1.82e-05,0.1,0.769,-5.545,121.057,191399,,,,Thing for You (with Martin Solveig),David Guetta,43,2019,191398,True
+0IpnZchq8ek2A6pGEP2Qb1,Bean (Kobe) [feat. Chief Keef],"Lil Uzi Vert, Chief Keef",0.733,0.567,0.319,0.0129,0.0,0.382,0.319,-6.718,75.491,238816,,,,Bean (Kobe) [feat. Chief Keef],Lil Uzi Vert,65,2020,238816,True
+0IqCoZ168iRc9LqfrYgpZy,KESI - Remix,"Camilo, Shawn Mendes",0.871,0.815,0.0477,0.127,6.18e-06,0.094,0.823,-4.439,122.959,176575,,,,KESI - Remix,Camilo,66,2021,176575,False
+0J9g1MMJDhyvOb3NWckHMm,Chulo pt.2,"Bad Gyal, Tokischa, Young Miko",0.852,0.881,0.126,0.0602,6.44e-06,0.0682,0.556,-2.546,96.984,219333,,,,Chulo pt.2,Bad Gyal,68,2023,219333,True
+0JAZWvvqttGFm4UMDsPQXC,Despeinada,"Ozuna, Camilo",0.734,0.775,0.0614,0.186,0.000542,0.123,0.72,-3.855,166.039,224187,,,,Despeinada,Ozuna,75,2020,224186,False
+0JP9xo3adEtGSdUEISiszL,Moonlight,XXXTENTACION,0.921,0.537,0.0804,0.556,0.00404,0.102,0.711,-5.723,128.009,135090,,,,Moonlight,XXXTENTACION,84,2018,135090,True
+0JXXNGljqupsJaZsgSbMZV,Sure Thing,Miguel,0.684,0.607,0.1,0.0267,0.000307,0.191,0.498,-8.127,81.001,195373,,,,Sure Thing,Miguel,86,2010,195373,False
+0JYAsQJWIuaYUvZGF1qapT,RERUN (feat. Travis Scott),"Quavo, Travis Scott",0.684,0.791,0.309,0.0939,0.0,0.359,0.529,-4.435,153.992,236948,,,,RERUN (feat. Travis Scott),Quavo,54,2018,236947,True
+0JcNysfWVWaMS7R6vzGB2k,Robarte un Beso,"Carlos Vives, Sebastian Yatra",0.742,0.859,0.0482,0.0824,0.0,0.359,0.652,-4.942,95.046,194742,,,,Robarte un Beso,Carlos Vives,76,2017,194742,False
+0JdkDCdrhMOaeXjIZdeBXN,Ela me Falou Que Quer Rave,"MC Levin, DJ Nikolas Alves Exclusive, DJ Kaioken, DJ Gege",0.832,0.641,0.0897,0.271,0.0194,0.487,0.932,-6.048,133.041,235207,,,,Ela me Falou Que Quer Rave,MC Levin,58,2021,235206,True
+0Jh6iWjna1wk5le0Ahn7No,La vie qu'on mène,Ninho,0.8,0.756,0.0367,0.687,2.06e-06,0.111,0.456,-4.4,113.204,193444,,,,La vie qu'on mène,Ninho,74,2019,193443,False
+0JiVRyTJcJnmlwCZ854K4p,Alone,Alan Walker,0.676,0.929,0.0458,0.186,0.000405,0.121,0.157,-3.194,97.019,161200,,,,Alone,Alan Walker,63,2016,161200,False
+0Jiaz0O4AqnJICa9PxHhaR,Mahiye Jinna Sohna,Darshan Raval,0.567,0.54,0.0406,0.736,3.17e-05,0.164,0.331,-5.754,92.027,181250,,,,Mahiye Jinna Sohna,Darshan Raval,67,2023,181250,False
+0JjM9bKm4wrwohMslcm892,Still Be Friends (feat. Tory Lanez & Tyga),"G-Eazy, Tory Lanez, Tyga",0.803,0.759,0.0494,0.00509,0.0,0.0921,0.284,-4.692,104.0,213308,,,,Still Be Friends (feat. Tory Lanez & Tyga),G-Eazy,60,2020,213307,True
+0Jlcvv8IykzHaSmj49uNW8,the 1,Taylor Swift,0.777,0.357,0.0522,0.757,7.28e-06,0.108,0.172,-6.942,139.883,210252,,,,the 1,Taylor Swift,78,2020,210251,True
+0JmnkIqdlnUzPaf8sqBRs3,Moonlight,Kali Uchis,0.642,0.706,0.052,0.518,0.0,0.25,0.896,-6.872,136.851,187723,,,,Moonlight,Kali Uchis,80,2023,187723,False
+0JoHqmlqE0W0i9prt6kcHR,"Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)","Maluma, Trap Capos, Noriel, Bryant Myers, Juhn",0.772,0.547,0.0541,0.0983,4.35e-06,0.107,0.0957,-6.373,130.099,278107,,,,"Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",Maluma,81,2016,278013,True
+0JzG1wJuB4v9UPkSE7LMXi,Hotel,Montell Fish,0.228,0.427,0.0363,0.752,0.0167,0.592,0.192,-8.739,180.345,197333,,,,Hotel,Montell Fish,66,2022,197333,False
+0KAzP1Rbp0Vz5pw8i1KDDI,Internet,Post Malone,0.469,0.489,0.0314,0.841,0.0,0.103,0.201,-6.071,74.013,123387,,,,Internet,Post Malone,55,2019,123386,True
+0KBwGCY9RYD9t2zjeW4h48,Djomb - Bien ou quoi,Bosh,0.945,0.676,0.207,0.172,0.00036,0.322,0.631,-6.6,123.109,141893,,,,Djomb - Bien ou quoi,Bosh,55,2020,141893,True
+0KCSJzsQVxkloxoT7dyrqV,The Rumbling (TV Size),SiM,0.408,0.875,0.0546,1.68e-05,0.000101,0.264,0.646,-1.536,144.975,90266,,,,The Rumbling (TV Size),SiM,59,2022,90265,False
+0KKkJNfGyhkQ5aFogxQAPU,That's What I Like,Bruno Mars,0.853,0.56,0.0406,0.013,0.0,0.0944,0.86,-4.961,134.066,206693,,,,That's What I Like,Bruno Mars,90,2016,206693,False
+0KkIkfsLEJbrcIhYsCL7L5,China,"Anuel AA, Daddy Yankee, KAROL G, Ozuna, J Balvin",0.786,0.808,0.0881,0.0846,0.000289,0.0822,0.608,-3.702,105.029,301714,,,,China,Anuel AA,70,2020,301714,False
+0KoiMHhqKLoL4xM54rcWYY,"Taki Taki (feat. Selena Gomez, Ozuna & Cardi B)","DJ Snake, Selena Gomez, Ozuna, Cardi B",0.842,0.801,0.228,0.157,4.82e-06,0.0642,0.617,-4.167,95.881,212500,,,,"Taki Taki (feat. Selena Gomez, Ozuna & Cardi B)",DJ Snake,75,2019,212500,True
+0L8LOav65XwLjCLS11gNPD,Typa Girl,BLACKPINK,0.915,0.621,0.1,0.0745,0.0,0.628,0.527,-6.519,131.984,179173,,,,Typa Girl,BLACKPINK,69,2022,179172,True
+0LEFmgIj8ABU7CelzGh5Bs,Oprah's Bank Account (Lil Yachty & DaBaby feat. Drake),"Lil Yachty, DaBaby, Drake",0.83,0.625,0.0573,0.226,0.0,0.302,0.884,-3.678,138.046,205636,,,,Oprah's Bank Account (Lil Yachty & DaBaby feat. Drake),Lil Yachty,53,2020,205635,True
+0LKErfBZ5FbBiLB4OcZRbL,El Clavo,Prince Royce,0.827,0.78,0.133,0.0435,0.0,0.133,0.658,-3.315,80.015,172749,,,,El Clavo,Prince Royce,55,2018,172749,False
+0LMwmV37RCmBO2so0szAFs,Whatever,"Kygo, Ava Max",0.576,0.776,0.066,0.114,0.0,0.333,0.596,-5.678,107.943,178273,,,,Whatever,Kygo,75,2024,178273,False
+0Li1OuXXfi7950ilZUFGkF,Cardigan,Don Toliver,0.747,0.497,0.0401,0.248,0.0,0.138,0.0663,-6.542,142.046,158709,,,,Cardigan,Don Toliver,76,2020,158708,False
+0Lmbke3KNVFXtoH2mMSHCw,the boy is mine,Ariana Grande,0.796,0.623,0.0522,0.149,0.0,0.0746,0.443,-5.819,98.003,173640,,,,the boy is mine,Ariana Grande,80,2024,173639,True
+0LnS7aOdOdI1dNKZqdOLz4,Dua Lipa,Jack Harlow,0.833,0.652,0.0762,0.00161,0.0985,0.106,0.405,-6.942,158.022,135053,,,,Dua Lipa,Jack Harlow,63,2022,135053,True
+0Lsis3LB0XAK6XlTHXaJk2,MALDITA POBREZA,Bad Bunny,0.762,0.861,0.0652,0.139,1.08e-06,0.0956,0.588,-4.075,133.037,213609,,,,MALDITA POBREZA,Bad Bunny,64,2020,213609,True
+0Lw6aQcBFWTQ9m4MSwwwes,Homicide,"Logic, Eminem",0.722,0.764,0.398,0.145,0.0,0.171,0.796,-5.656,139.831,245413,,,,Homicide,Logic,55,2019,245413,True
+0MIcPSq9n2z5H8TAfEstri,Quiero Repetir,"Ozuna, J Balvin",0.608,0.753,0.368,0.103,0.0,0.0996,0.482,-4.748,97.626,200987,,,,Quiero Repetir,Ozuna,68,2017,200986,False
+0MLu1cFYL4ikdRTdasCQT9,M' Manc (con Geolier & Sfera Ebbasta),"Shablo, Geolier, Sfera Ebbasta",0.703,0.704,0.0641,0.048,0.0,0.41,0.725,-6.117,139.933,180000,,,,M' Manc (con Geolier & Sfera Ebbasta),Shablo,65,2020,180000,False
+0MMyJUC3WNnFS1lit5pTjk,"jealousy, jealousy",Olivia Rodrigo,0.695,0.575,0.116,0.198,0.0,0.0614,0.699,-6.334,163.929,173160,,,,"jealousy, jealousy",Olivia Rodrigo,81,2021,173160,False
+0MWiSBKm8Avs8iDIxcertp,Kiss My (Uh Oh),"Anne-Marie, Little Mix",0.638,0.878,0.0484,0.0151,0.000223,0.308,0.481,-3.639,103.948,176800,,,,Kiss My (Uh Oh),Anne-Marie,56,2021,176800,False
+0MrRAUcB8AZiB9ue2VOBYe,Sugar Wraith,Post Malone,0.606,0.775,0.0671,0.262,0.0,0.1,0.307,-4.269,164.02,228147,,,,Sugar Wraith,Post Malone,63,2018,228146,True
+0Mrnt1YqVuW2bqmwu4VxDt,Amen (feat. Teezo Touchdown),"Drake, Teezo Touchdown",0.646,0.605,0.188,0.0636,0.0,0.253,0.309,-7.59,90.156,141213,,,,Amen (feat. Teezo Touchdown),Drake,60,2023,141212,True
+0NBgyml7T0IvUNbXIkcSpH,Malvadão 3,"Xamã, Gustah, Neo Beats, Bagua Records",0.821,0.609,0.268,0.378,0.0,0.136,0.516,-6.541,133.133,141770,,,,Malvadão 3,Xamã,61,2021,141769,False
+0NJp8GyCOWnQh71xKSPfuV,Freaky,Tory Lanez,0.966,0.563,0.0618,0.00202,0.0,0.105,0.363,-5.764,104.991,173926,,,,Freaky,Tory Lanez,50,2019,173926,True
+0NRHj8hDwwmSPaA41o379r,The Moment I Knew (Taylor's Version),Taylor Swift,0.636,0.402,0.031,0.0494,0.0,0.107,0.208,-7.855,125.952,285280,,,,The Moment I Knew (Taylor's Version),Taylor Swift,62,2021,285280,False
+0NTMtAO2BV4tnGvw9EgBVq,Bitch Better Have My Money,Rihanna,0.781,0.728,0.0621,0.0509,1.94e-06,0.257,0.395,-4.981,102.99,219306,,,,Bitch Better Have My Money,Rihanna,74,2015,219305,True
+0NZPBYD5qbEWRs3PrGiRkT,Unholy (feat. Kim Petras),"Sam Smith, Kim Petras",0.712,0.463,0.0797,0.011,2.96e-06,0.301,0.206,-7.399,131.199,156943,,,,Unholy (feat. Kim Petras),Sam Smith,74,2023,156943,False
+0NiXXAI876aGImAd6rTj8w,Mama,"Jonas Blue, William Singe",0.739,0.792,0.0418,0.091,0.0,0.0516,0.547,-4.256,104.016,181615,,,,Mama,Jonas Blue,45,2017,181614,False
+0NmyHZZMfVBiUSOfDmz9Bf,La ragazza con il cuore di latta,Irama,0.612,0.687,0.182,0.279,0.0,0.209,0.305,-7.093,99.939,222101,,,,La ragazza con il cuore di latta,Irama,53,2019,222101,False
+0NwGC0v03ysCYINtg6ns58,Better Than Revenge (Taylor's Version),Taylor Swift,0.496,0.885,0.0803,0.000886,0.0,0.191,0.665,-2.969,145.863,220307,,,,Better Than Revenge (Taylor's Version),Taylor Swift,65,2023,220306,False
+0O6u0VJ46W86TxN9wgyqDj,I Like You (A Happier Song) (with Doja Cat),"Post Malone, Doja Cat",0.733,0.67,0.0751,0.121,0.0,0.121,0.472,-6.009,100.964,192841,,,,I Like You (A Happier Song) (with Doja Cat),Post Malone,76,2022,192840,True
+0OEe83mMZ5kaNw5uZQ7ilG,DELRESTO (ECHOES) (feat. Beyoncé),"Travis Scott, Beyoncé",0.674,0.609,0.045,0.461,0.0,0.328,0.509,-6.306,116.066,274138,,,,DELRESTO (ECHOES) (feat. Beyoncé),Travis Scott,60,2023,274137,False
+0OI7AFifLSoGzpb8bdBLLV,"Home (with Machine Gun Kelly, X Ambassadors & Bebe Rexha)","mgk, X Ambassadors, Bebe Rexha",0.653,0.718,0.213,0.00413,0.0,0.0537,0.216,-5.232,82.034,202805,,,,"Home (with Machine Gun Kelly, X Ambassadors & Bebe Rexha)",mgk,70,2017,202804,False
+0OTBOHjEaoqroFlfut1ZsH,"Royalty (feat. Ky-Mani Marley, Stefflon Don & Vybz Kartel)","XXXTENTACION, Ky-Mani Marley, Stefflon Don, Vybz Kartel",0.919,0.538,0.241,0.0243,0.0415,0.0956,0.597,-6.15,124.952,203570,,,,"Royalty (feat. Ky-Mani Marley, Stefflon Don & Vybz Kartel)",XXXTENTACION,44,2019,203570,True
+0OTNHGKcqQbk51bOYe462Y,ULTRA SOLO,"Polimá Westcoast, Pailita",0.802,0.846,0.207,0.233,1.92e-05,0.114,0.26,-4.495,109.982,227221,,,,ULTRA SOLO,Polimá Westcoast,66,2022,227220,False
+0OVhQZkNe7lh0fQeH96EFW,Don't Get Too High,Bryson Tiller,0.88,0.495,0.0695,0.0148,1.47e-06,0.121,0.469,-3.476,124.024,209040,,,,Don't Get Too High,Bryson Tiller,52,2017,209040,True
+0OWZFobGSIW9GrSlQ9C5pc,Marry Me,Thomas Rhett,0.333,0.412,0.029,0.0977,0.0,0.113,0.474,-8.633,85.028,205453,,,,Marry Me,Thomas Rhett,65,2017,205453,False
+0Odu228D0yGcFySGuxU4rY,The Take (feat. Chris Brown),"Tory Lanez, Chris Brown",0.464,0.547,0.339,0.0511,0.0,0.155,0.423,-8.137,67.003,221492,,,,The Take (feat. Chris Brown),Tory Lanez,69,2019,221492,True
+0OgGn1ofaj55l2PcihQQGV,Drew Barrymore,Bryce Vine,0.758,0.574,0.0572,0.46,0.00272,0.102,0.261,-6.889,151.985,191147,,,,Drew Barrymore,Bryce Vine,58,2017,191146,True
+0OlnLZY4cmQzT6ZGttvWBM,So Far Away (feat. Jamie Scott & Romy Dya),"Martin Garrix, David Guetta, Jamie Scott, Romy Dya",0.526,0.52,0.0569,0.435,0.0,0.197,0.13,-7.985,149.119,183637,,,,So Far Away (feat. Jamie Scott & Romy Dya),Martin Garrix,63,2017,183636,False
+0OoNzMdPSgbkM5MkcuEZfm,Lock On Me (with Travis Scott & Future),"Metro Boomin, Travis Scott, Future",0.746,0.497,0.227,0.511,2.2e-05,0.0988,0.169,-8.313,93.971,174707,,,,Lock On Me (with Travis Scott & Future),Metro Boomin,64,2022,174706,True
+0Oqc0kKFsQ6MhFOLBNZIGX,Doin' Time,Lana Del Rey,0.641,0.559,0.0355,0.404,0.00402,0.0937,0.523,-11.132,144.982,202193,,,,Doin' Time,Lana Del Rey,78,2019,202192,True
+0OwX5aROoW1Iip8FV51Efg,Alarm,Anne-Marie,0.756,0.589,0.232,0.0812,0.0,0.176,0.811,-5.093,146.928,205593,,,,Alarm,Anne-Marie,54,2016,205593,True
+0P6AWOA4LG1XOctzaVu5tt,The Weekend - Funk Wav Remix,"SZA, Calvin Harris, Funk Wav",0.775,0.573,0.0585,0.495,0.0,0.126,0.667,-4.933,101.925,171806,,,,The Weekend - Funk Wav Remix,SZA,69,2017,171805,False
+0PB0O24JqAuNdOAFVJljMS,Coco Chanel,"Eladio Carrion, Bad Bunny",0.683,0.764,0.0441,0.0427,0.0,0.0963,0.137,-5.995,149.949,160325,,,,Coco Chanel,Eladio Carrion,74,2023,208125,True
+0PDUDa38GO8lMxLCRc4lL1,PILLOWTALK,ZAYN,0.584,0.7,0.0456,0.117,0.0,0.0939,0.438,-4.275,124.944,202747,,,,PILLOWTALK,ZAYN,82,2016,202749,True
+0PG9fbaaHFHfre2gUVo7AN,Please Me,"Cardi B, Bruno Mars",0.747,0.57,0.081,0.0642,0.0,0.0832,0.65,-6.711,133.992,200890,,,,Please Me,Cardi B,77,2019,200889,True
+0PKpNkxX3FkcfgxCQUXXds,Down Hill,Drake,0.718,0.319,0.0435,0.965,0.00036,0.0895,0.639,-11.261,109.994,250865,,,,Down Hill,Drake,44,2022,250864,False
+0PQsrLxPbOBBwwmXCnGvcF,Diamonds (with Normani),"Megan Thee Stallion, Normani",0.785,0.753,0.0873,0.188,1.01e-06,0.265,0.488,-3.841,94.012,199301,,,,Diamonds (with Normani),Megan Thee Stallion,45,2020,199301,True
+0PurA4JVJ8YQgSVopY8fn6,tolerate it,Taylor Swift,0.316,0.361,0.0488,0.878,2.67e-05,0.0797,0.221,-10.381,74.952,245440,,,,tolerate it,Taylor Swift,71,2020,245440,True
+0PvFJmanyNQMseIFrU708S,For The Night (feat. Lil Baby & DaBaby),"Pop Smoke, Lil Baby, DaBaby",0.823,0.586,0.2,0.114,0.0,0.193,0.347,-6.606,125.971,190476,,,,For The Night (feat. Lil Baby & DaBaby),Pop Smoke,75,2020,190476,True
+0Px86mRlxdB3YqpK6KXWlr,Once an Addict - Interlude,J. Cole,0.623,0.473,0.461,0.626,0.0,0.119,0.138,-8.336,84.066,197822,,,,Once an Addict - Interlude,J. Cole,55,2018,197821,True
+0Q5VnK2DYzRyfqQRJuUtvi,LOVE DIVE,IVE,0.703,0.709,0.0433,0.00379,5.43e-05,0.333,0.538,-4.169,117.941,177187,,,,LOVE DIVE,IVE,71,2022,177186,False
+0QBzMgT7NIeoCYy3sJCof1,Bam Bam (feat. Ed Sheeran),"Camila Cabello, Ed Sheeran",0.756,0.697,0.0401,0.182,0.0,0.333,0.956,-6.377,94.996,206071,,,,Bam Bam (feat. Ed Sheeran),Camila Cabello,72,2022,205604,False
+0QHEIqNKsMoOY5urbzN48u,Made You Look,Meghan Trainor,0.838,0.525,0.0665,0.345,1.92e-06,0.0771,0.884,-3.562,144.981,134256,,,,Made You Look,Meghan Trainor,74,2022,134256,False
+0QIjsbm2fh1cJ45XO9eGqq,Wake Up in the Sky,"Gucci Mane, Bruno Mars, Kodak Black",0.8,0.578,0.0485,0.00381,0.0,0.359,0.367,-5.144,143.01,204665,,,,Wake Up in the Sky,Gucci Mane,72,2018,204664,True
+0QRHOAeU8JRaVVn3UoZBih,REINA,"Mora, SAIKO",0.724,0.578,0.0819,0.632,1.06e-06,0.0943,0.757,-7.117,167.985,211879,,,,REINA,Mora,69,2023,211879,True
+0QV16pno66L6K3fn4W13b7,No Sleep Leak,Lil Uzi Vert,0.788,0.689,0.13,0.0112,0.0,0.22,0.681,-7.211,136.045,189230,,,,No Sleep Leak,Lil Uzi Vert,55,2017,189229,True
+0QglpM23kl9ldvVdoYNZwF,Mds,"Kawe, Mc Lele JP, Original Quality",0.886,0.562,0.259,0.259,0.0,0.121,0.65,-5.304,140.02,125143,,,,Mds,Kawe,58,2020,125142,True
+0Qh38w01QRXK6KHIv0e3hb,What About Us,P!nk,0.491,0.588,0.0506,0.0281,2.01e-06,0.0906,0.193,-6.177,113.608,269600,,,,What About Us,P!nk,78,2017,269595,False
+0QosomGFiJYOxj2ViZfqng,Selfish,Justin Timberlake,0.69,0.543,0.0364,0.0723,0.0291,0.0873,0.376,-6.752,88.004,229332,,,,Selfish,Justin Timberlake,63,2024,229331,False
+0R6Jlsq25eZB3Wftpxi3oF,Jonestown (Interlude),Post Malone,0.38,0.454,0.0362,0.755,0.623,0.263,0.288,-10.271,77.592,112013,,,,Jonestown (Interlude),Post Malone,51,2018,112013,False
+0R6NfOiLzLj4O5VbYSJAjf,La Diabla,Xavi,0.751,0.819,0.0409,0.255,0.0,0.236,0.697,-4.372,131.842,172264,,,,La Diabla,Xavi,75,2023,172264,False
+0RDgqtvOHLwcI6yz9bjsZV,Perreo en La Luna,"Rich Music LTD, Sech, Dalex, Justin Quiles, Lenny Tavárez, Feid",0.711,0.757,0.29,0.268,0.0,0.367,0.724,-4.188,174.013,218587,,,,Perreo en La Luna,Rich Music LTD,65,2019,218586,True
+0RLLvYBopDwooCyvnTwgYu,F.N,Lil Tjay,0.567,0.515,0.247,0.354,0.0,0.078,0.321,-10.265,120.1,224000,,,1.0,F.N,Lil Tjay,77,2019,224000,True
+0ROE31C8Wu4neZoR9stM9e,Sasuke,Lil Uzi Vert,0.859,0.477,0.428,0.00414,0.0,0.0819,0.153,-6.116,145.979,251336,,,,Sasuke,Lil Uzi Vert,49,2020,251336,True
+0RTzJVkunbGwuRjXDFHnjf,Dreamer,Axwell /\ Ingrosso,0.627,0.847,0.0352,0.0237,0.0,0.212,0.611,-5.303,126.017,251147,,,,Dreamer,Axwell /\ Ingrosso,65,2017,251147,False
+0RUTnY2B3s05fZuCHsNaUP,Alien,"Sabrina Carpenter, Jonas Blue",0.72,0.659,0.0403,0.0588,0.0,0.0662,0.567,-4.727,105.955,174841,,,,Alien,Sabrina Carpenter,52,2018,174840,False
+0RYHqnmtNRfbYxP6Dn8Vse,masquerade,siouxxie sixxsta,0.608,0.792,0.0355,0.000674,0.653,0.252,0.611,-5.721,161.104,144536,,,,masquerade,siouxxie sixxsta,67,2021,144535,False
+0RiRZpuVRbi7oqRdSMwhQY,Sunflower - Spider-Man: Into the Spider-Verse,"Post Malone, Swae Lee",0.755,0.522,0.0575,0.533,0.0,0.0685,0.925,-4.368,89.96,157560,,,,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone,82,2019,157560,False
+0RoA7ObU6phWpqhlC9zH4Z,A Million Dreams,"Ziv Zaifman, Hugh Jackman, Michelle Williams",0.265,0.312,0.0569,0.243,0.0,0.0893,0.0998,-11.689,54.747,269453,,,,A Million Dreams,Ziv Zaifman,76,2017,269453,False
+0Rx0DJI556Ix5gBny6EWmn,Paradise,Bazzi,0.844,0.644,0.0479,0.0828,0.0,0.113,0.591,-6.273,122.061,169038,,,,Paradise,Bazzi,68,2019,169038,True
+0Ryd8975WihbObpp5cPW1t,boyfriend (with Social House),"Ariana Grande, Social House",0.4,0.795,0.461,0.119,0.0,0.159,0.702,-3.731,190.097,186107,,,,boyfriend (with Social House),Ariana Grande,80,2019,186106,True
+0S9ZVNTNRzLMgb96tmmG1u,Enchule,Rauw Alejandro,0.761,0.668,0.211,0.153,0.0,0.301,0.578,-3.319,90.043,185719,,,,Enchule,Rauw Alejandro,66,2020,185718,False
+0SCMVUZ21uYYB8cc0ScfbV,Bombonzinho - Ao Vivo,"Israel & Rodolffo, Ana Castela",0.654,0.948,0.0548,0.3,0.0,0.92,0.706,-3.672,158.054,154702,,,,Bombonzinho - Ao Vivo,Israel & Rodolffo,57,2023,154701,False
+0SGkqnVQo9KPytSri1H6cF,Bounce Back,Big Sean,0.78,0.575,0.139,0.106,0.0,0.129,0.273,-5.628,81.502,222360,,,,Bounce Back,Big Sean,65,2017,222360,True
+0STK94RxUulYqWzwFlyAb5,Sober,Demi Lovato,0.397,0.303,0.11,0.798,4.16e-06,0.0824,0.17,-10.413,170.22,197893,,,,Sober,Demi Lovato,59,2018,197893,False
+0SfG57HqtBNqKN9O27fo1s,Racks on Racks,Lil Pump,0.822,0.484,0.0865,0.0311,6.22e-06,0.31,0.0934,-7.166,150.061,129778,,,,Racks on Racks,Lil Pump,41,2019,129777,True
+0Snbzbd74RLfL0i4nn1vU5,Favorito,Camilo,0.611,0.851,0.0598,0.229,0.0,0.232,0.823,-2.982,178.032,211613,,,,Favorito,Camilo,59,2020,211613,False
+0So2sgVa8aJiARPl2P29u2,Pope Is a Rockstar,SALES,0.725,0.446,0.0287,0.85,0.243,0.107,0.311,-8.958,90.024,187333,,,,Pope Is a Rockstar,SALES,71,2016,187333,False
+0SqqAgdovOE24BzxIClpjw,Yo Perreo Sola,Bad Bunny,0.86,0.758,0.0695,0.021,6.54e-05,0.344,0.453,-5.16,97.014,172127,,,,Yo Perreo Sola,Bad Bunny,74,2020,172127,True
+0SuG9kyzGRpDqrCWtgD6Lq,Give Me Love,Ed Sheeran,0.526,0.328,0.0461,0.694,0.0,0.112,0.11,-9.864,116.068,526387,,,,Give Me Love,Ed Sheeran,70,2011,526386,False
+0SvxydoxEEkXt9aMAqTfpB,Wait (feat. A Boogie Wit da Hoodie),"Maroon 5, A Boogie Wit da Hoodie",0.707,0.608,0.0548,0.0628,0.0,0.118,0.414,-4.514,126.121,190476,,,,Wait (feat. A Boogie Wit da Hoodie),Maroon 5,56,2018,190476,False
+0T2pB7P1VdXPhLdQZ488uH,Normal,Feid,0.709,0.56,0.171,0.034,0.0,0.315,0.541,-4.867,170.082,171880,,,,Normal,Feid,77,2022,171880,True
+0T5iIrXA4p5GsubkhuBIKV,Until I Found You,Stephen Sanchez,0.539,0.508,0.0288,0.727,0.0,0.174,0.227,-6.05,101.358,177720,,,,Until I Found You,Stephen Sanchez,79,2021,177720,False
+0T6RSXxFhW8dRTWHI604ld,One Minute (feat. Kanye West & Travis Barker),"XXXTENTACION, Kanye West, Travis Barker",0.568,0.636,0.204,0.00671,0.0,0.105,0.879,-4.265,113.497,197759,,,,One Minute (feat. Kanye West & Travis Barker),XXXTENTACION,58,2018,197758,True
+0TCnOEVeLQMXOUrpPlM7uY,Guatemala - From Swaecation,"Rae Sremmurd, Swae Lee, Slim Jxmmi",0.849,0.699,0.0574,0.185,0.00118,0.0954,0.0778,-5.193,100.989,256341,,,,Guatemala - From Swaecation,Rae Sremmurd,61,2018,256341,True
+0TK2YIli7K1leLovkQiNik,Señorita,"Shawn Mendes, Camila Cabello",0.759,0.54,0.0287,0.037,0.0,0.0945,0.75,-6.039,116.947,190960,,,,Señorita,Shawn Mendes,81,2019,190960,False
+0TL0LFcwIBF5eX7arDIKxY,Husn,Anuv Jain,0.527,0.376,0.0298,0.682,0.0,0.142,0.24,-9.974,151.928,217895,,,,Husn,Anuv Jain,80,2023,217894,False
+0TUW9faHNaBmi89wsYGp9y,Mamichula - con Nicki Nicole,"Trueno, Nicki Nicole, Bizarrap, Taiu, TATOOL",0.696,0.678,0.0735,0.582,2.22e-06,0.134,0.346,-5.893,91.985,219202,,,,Mamichula - con Nicki Nicole,Trueno,75,2020,219201,False
+0Tcw8w9pvPrZoORgxsNASW,Over Your Head,"Future, Lil Uzi Vert",0.773,0.742,0.162,0.00198,0.0,0.558,0.35,-5.453,148.949,186843,,,,Over Your Head,Future,45,2020,186842,True
+0TlLq3lA83rQOYtrqBqSct,Nonstop,Drake,0.912,0.412,0.123,0.0165,0.0126,0.104,0.423,-8.074,154.983,238614,,,,Nonstop,Drake,78,2018,238614,True
+0TrPqhAMoaKUFLR7iYDokf,Know Your Worth,"Khalid, Disclosure",0.79,0.694,0.0708,0.145,0.00252,0.281,0.508,-7.726,103.007,181436,,,,Know Your Worth,Khalid,64,2020,181436,False
+0TyUOnU4H4GLqOcrH0auc8,Sharks,Imagine Dragons,0.927,0.642,0.0657,0.00791,3.62e-05,0.279,0.901,-4.466,123.969,190883,,,,Sharks,Imagine Dragons,64,2022,190883,False
+0U1W2LZVUX7qTm7dDpqxh6,When You're Gone,Shawn Mendes,0.603,0.691,0.0372,0.0248,0.0,0.583,0.577,-5.805,147.148,172267,,,,When You're Gone,Shawn Mendes,68,2022,172266,False
+0U6Vg6RUmzADUO0Y9fVKft,Golden Trunks,Arctic Monkeys,0.492,0.564,0.0278,0.129,1.73e-05,0.131,0.0896,-5.811,92.544,173627,,,,Golden Trunks,Arctic Monkeys,50,2018,173626,False
+0U6bQIAh6MCGo1xjbIIx2S,Instagram,"Dimitri Vegas & Like Mike, David Guetta, Daddy Yankee, Afro Bros, NATTI NATASHA, Dimitri Vegas, Like Mike",0.765,0.906,0.0965,0.125,0.0,0.423,0.95,-2.097,96.071,184558,,,,Instagram,Dimitri Vegas & Like Mike,57,2019,184558,True
+0U9CZWq6umZsN432nh3WWT,"Gol Bolinha, Gol Quadrado 2","Mc Pedrinho, DJ 900",0.926,0.652,0.251,0.418,0.0,0.121,0.677,-3.473,132.957,117293,,,,"Gol Bolinha, Gol Quadrado 2",Mc Pedrinho,59,2023,117293,True
+0UKUfxIkDAMZz7hMdiVX3m,Cover Me In Sunshine,"P!nk, Willow Sage Hart",0.473,0.592,0.138,0.0528,0.0,0.131,0.292,-6.859,159.7,138573,,,,Cover Me In Sunshine,P!nk,63,2021,138581,False
+0UQwlF2pRkr1lMN6kNNUj3,La Boca,"Mau y Ricky, Camilo",0.618,0.795,0.113,0.0655,0.0,0.309,0.76,-1.8,185.901,206279,,,,La Boca,Mau y Ricky,66,2019,206271,False
+0URaKGzNTtzKRtsJN1RkA9,Light,"Big Sean, Jeremih",0.505,0.611,0.0648,0.826,0.0,0.108,0.176,-5.976,85.944,210507,,,,Light,Big Sean,41,2017,210506,True
+0UTyLmkQgPOEIz95OVAJTR,range brothers (with Kendrick Lamar),"Baby Keem, Kendrick Lamar",0.667,0.582,0.267,0.00466,0.0,0.124,0.141,-5.791,121.972,316733,,,,range brothers (with Kendrick Lamar),Baby Keem,60,2021,316733,True
+0UbesRsX2TtiCeamOIVEkp,Ch y la Pizza,"Fuerza Regida, Natanael Cano",0.628,0.668,0.117,0.329,0.0,0.139,0.845,-2.722,148.746,136913,,,,Ch y la Pizza,Fuerza Regida,69,2022,136913,True
+0UeYCHOETPfai02uskjJ3x,Shooting Stars,Bag Raiders,0.636,0.72,0.0432,0.0893,0.0178,0.0868,0.425,-6.195,124.944,235813,,,,Shooting Stars,Bag Raiders,69,2011,235813,False
+0UnTaVkntyh3vqvLEvbpQx,In Your Eyes (with Doja Cat) - Remix,"The Weeknd, Doja Cat",0.679,0.731,0.0319,0.00518,0.000127,0.0614,0.727,-5.522,99.984,237912,,,,In Your Eyes (with Doja Cat) - Remix,The Weeknd,64,2020,237911,False
+0Uv5Kp8sEnriJjkX4oLfNI,Paul - Skit,Paul Rosenberg,0.636,0.335,0.966,0.993,0.0,0.342,0.561,-13.327,161.68,35240,,,,Paul - Skit,Paul Rosenberg,46,2018,35240,False
+0UvZcEfpzVyx47QsRbjyBz,El Apagón,Bad Bunny,0.629,0.698,0.308,0.0509,0.00166,0.0909,0.599,-4.485,117.765,201816,,,,El Apagón,Bad Bunny,73,2022,201816,True
+0UwQTbq7ZtBJ7v530mpaxP,Stay Gold,BTS,0.724,0.631,0.0517,0.0873,0.0,0.0752,0.548,-5.403,129.019,243733,,,,Stay Gold,BTS,54,2020,243733,False
+0V3wPSX9ygBnCm8psDIegu,Anti-Hero,Taylor Swift,0.637,0.643,0.0519,0.13,1.8e-06,0.142,0.533,-6.571,97.008,200690,,,,Anti-Hero,Taylor Swift,80,2022,200690,False
+0VJYhKhrHgJ7fgjGaC2k07,The Explanation,XXXTENTACION,0.597,0.113,0.954,0.461,0.000393,0.148,0.313,-34.475,81.311,50748,,,,The Explanation,XXXTENTACION,50,2017,50747,True
+0VKkyBKCXyR99navhVRqcP,La player (Bandolera),Zion & Lennox,0.769,0.838,0.0633,0.16,0.0,0.0935,0.602,-5.238,93.996,249609,,,,La player (Bandolera),Zion & Lennox,83,2018,249608,False
+0VO8gYVDSwM1Qdd2GsMoYK,Moth To A Flame (with The Weeknd),"Swedish House Mafia, The Weeknd",0.553,0.659,0.0391,0.0027,0.0,0.105,0.105,-7.295,120.146,234000,,,,Moth To A Flame (with The Weeknd),Swedish House Mafia,84,2022,234000,False
+0VOMBffX1llDu37yQUt3u3,Pop Out (feat. Nardo Wick),"Lil Baby, Nardo Wick",0.474,0.576,0.257,0.00248,0.000309,0.174,0.285,-6.963,157.947,195197,,,,Pop Out (feat. Nardo Wick),Lil Baby,57,2022,195197,True
+0VQ3GSPdl4njPOr3lyaoaD,Dancing With The Devil,Demi Lovato,0.413,0.64,0.0427,0.273,0.0,0.11,0.149,-5.811,75.245,243992,,,,Dancing With The Devil,Demi Lovato,44,2021,243992,False
+0VSzREd1OjEWJ9tXoFHRQH,Those Kinda Nights (feat. Ed Sheeran),"Eminem, Ed Sheeran",0.794,0.637,0.339,0.028,0.0,0.0919,0.393,-6.29,103.868,177693,,,,Those Kinda Nights (feat. Ed Sheeran),Eminem,60,2020,177693,True
+0VWLId2RwPCno9s1cJm2Vy,Travesuras - Remix,"Nio Garcia, Casper Magico, Ozuna, Wisin & Yandel, Myke Towers, Flow La Movie",0.739,0.788,0.0731,0.0513,0.0,0.282,0.473,-5.198,175.996,324426,,,,Travesuras - Remix,Nio Garcia,61,2021,324426,True
+0VgkVdmE4gld66l8iyGjgx,Mask Off,Future,0.833,0.434,0.431,0.0102,0.0219,0.165,0.281,-8.795,150.062,204600,,,,Mask Off,Future,81,2017,204600,True
+0VhgEqMTNZwYL1ARDLLNCX,Can I Be Him,James Arthur,0.696,0.543,0.0489,0.308,0.0,0.0939,0.479,-6.164,107.969,246880,,,,Can I Be Him,James Arthur,81,2016,246775,False
+0VjIjW4GlUZAMYd2vXMi3b,Blinding Lights,The Weeknd,0.514,0.73,0.0598,0.00146,9.54e-05,0.0897,0.334,-5.934,171.005,200040,,,,Blinding Lights,The Weeknd,91,2020,200040,False
+0Vl4eICpXMjtiK0RhdaWov,Zu Ende,"Samra, ELIF",0.707,0.747,0.279,0.307,0.0,0.183,0.491,-5.212,80.025,197861,,,,Zu Ende,Samra,48,2020,197861,True
+0VsGaRXR5WAzpu51unJTis,Best Part of Me (feat. YEBBA),"Ed Sheeran, Yebba",0.565,0.243,0.0317,0.758,8.82e-06,0.285,0.239,-8.367,81.655,243267,,,,Best Part of Me (feat. YEBBA),Ed Sheeran,59,2019,243266,False
+0VuDtcT7H4CAljLZEH021x,Stop The Rain,Ed Sheeran,0.686,0.765,0.118,0.0122,0.0,0.127,0.743,-4.778,99.998,203493,,,,Stop The Rain,Ed Sheeran,53,2021,203493,False
+0Vz146N2GxkVJw4kSGXrNi,You & Me (Coachella ver.),JENNIE,0.749,0.652,0.0575,0.00506,8.92e-06,0.238,0.625,-5.611,111.945,179865,,,,You & Me (Coachella ver.),JENNIE,59,2023,179864,False
+0W6I02J9xcqK8MtSeosEXb,Get Into It (Yuh),Doja Cat,0.912,0.655,0.162,0.315,3.39e-05,0.0894,0.793,-6.029,91.942,138293,,,,Get Into It (Yuh),Doja Cat,72,2021,138293,True
+0WFryfbNKPXVtVQlz5dZ8H,hotline (edit),Billie Eilish,0.516,0.254,0.0589,0.816,0.855,0.189,0.304,-16.027,56.829,60720,,,,hotline (edit),Billie Eilish,75,2023,60719,False
+0WIv5qV41y6YjjB9V1biuC,Made For Me,Muni Long,0.785,0.47,0.0329,0.137,1.12e-06,0.131,0.0569,-6.42,120.006,188000,,,,Made For Me,Muni Long,70,2023,188000,False
+0WSEq9Ko4kFPt8yo3ICd6T,Praise God,Kanye West,0.798,0.545,0.168,0.00904,9.48e-05,0.258,0.212,-6.466,118.029,226653,,,,Praise God,Kanye West,72,2021,226652,False
+0WSa1sucoNRcEeULlZVQXj,Can You Feel My Heart,Bring Me The Horizon,0.15,0.859,0.0595,0.00201,0.194,0.387,0.354,-2.827,170.527,228147,,,,Can You Feel My Heart,Bring Me The Horizon,80,2013,227296,True
+0WdR2AyLW1Drd3OUdwezM0,everytime,Ariana Grande,0.71,0.614,0.0431,0.186,0.0,0.0974,0.658,-6.757,148.152,172107,,,,everytime,Ariana Grande,76,2018,172106,True
+0WoVfPjxsf9MTvPt9ptqeE,SLUT ME OUT,NLE Choppa,0.938,0.606,0.419,0.117,0.0,0.528,0.706,-6.396,121.108,123673,,,,SLUT ME OUT,NLE Choppa,67,2023,123672,True
+0Ws8D3EWUDgY962Xftb0h5,"Cash Out (feat. ScHoolboy Q, PARTYNEXTDOOR & D.R.A.M.)","Calvin Harris, ScHoolboy Q, PARTYNEXTDOOR, DRAM, Funk Wav",0.722,0.79,0.241,0.152,0.0,0.0349,0.434,-4.867,94.965,235973,,,,"Cash Out (feat. ScHoolboy Q, PARTYNEXTDOOR & D.R.A.M.)",Calvin Harris,48,2017,235973,True
+0WtM2NBVQNNJLh6scP13H8,Calm Down (with Selena Gomez),"Rema, Selena Gomez",0.801,0.806,0.0381,0.382,0.000669,0.114,0.802,-5.206,106.999,239318,,,,Calm Down (with Selena Gomez),Rema,80,2022,239317,False
+0XER3HPMx223xWaAgNKp4Y,My Mind & Me,Selena Gomez,0.6,0.389,0.0337,0.566,0.0,0.0826,0.244,-5.727,143.577,147597,,,,My Mind & Me,Selena Gomez,58,2022,147597,False
+0XOnMqLQDO89iAg7dWWwnG,pete davidson,Ariana Grande,0.652,0.31,0.0509,0.43,1.16e-05,0.182,0.304,-10.212,119.913,73813,,,,pete davidson,Ariana Grande,59,2018,73813,True
+0XPsOSYzDJZJArevQNm2AR,Speechless (Full),Naomi Scott,0.474,0.489,0.0342,0.467,0.0,0.119,0.23,-7.625,124.844,208801,,,,Speechless (Full),Naomi Scott,69,2019,208800,False
+0Xek5rqai2jcOWCYWJfVCF,Enemies (feat. DaBaby),"Post Malone, DaBaby",0.542,0.674,0.21,0.0588,0.0,0.0955,0.667,-4.169,76.388,196760,,,,Enemies (feat. DaBaby),Post Malone,65,2019,196760,True
+0XinBYhf1X3kdvKQHOX971,Tú Me Dejaste De Querer,"C. Tangana, Niño de Elche, La Húngara",0.812,0.747,0.15,0.31,0.00412,0.1,0.488,-4.611,168.025,198500,,,,Tú Me Dejaste De Querer,C. Tangana,56,2020,198499,False
+0XkmeG97T4mtYlWRJcrxec,Party Girl (Remix),"StaySolidRocky, Lil Uzi Vert",0.752,0.375,0.204,0.533,0.0,0.175,0.591,-10.157,129.995,147673,,,,Party Girl (Remix),StaySolidRocky,49,2020,147672,True
+0Y4hwUppbGc8aIBmiTz30A,Familiar,"Liam Payne, J Balvin",0.636,0.805,0.327,0.0161,0.0,0.0793,0.908,-4.594,92.958,196552,,,,Familiar,Liam Payne,53,2018,196552,False
+0Y7di9ZCmB6Elad5WISaPc,Dedicate,Lil Wayne,0.879,0.662,0.309,0.033,0.0,0.716,0.724,-6.162,117.975,189909,,,,Dedicate,Lil Wayne,58,2018,189908,True
+0YFqKxV9uNu6LUeYkLOKRS,On Time (with John Legend),"Metro Boomin, John Legend",0.364,0.62,0.0555,0.736,0.00225,0.429,0.491,-6.638,79.904,168920,,,,On Time (with John Legend),Metro Boomin,64,2022,168920,True
+0YWUHZPJVg4iujddsJDwhM,My Only Wish (This Year),Britney Spears,0.669,0.843,0.0268,0.169,0.0,0.195,0.702,-3.766,147.08,255400,,,,My Only Wish (This Year),Britney Spears,86,2000,255400,False
+0YbI9lWxUBsCJLb6EBydkr,Leave Your Life,Ed Sheeran,0.578,0.558,0.0872,0.236,0.0,0.143,0.54,-5.438,75.087,223867,,,,Leave Your Life,Ed Sheeran,52,2021,223866,False
+0YkUwXxnTkeJBvt5upeEtP,From Florida With Love,Drake,0.787,0.477,0.199,0.768,0.0,0.104,0.476,-7.837,80.506,234783,,,,From Florida With Love,Drake,61,2020,234782,True
+0Ymjv0OJeIIPXr6s9wi3iW,MATHEMATICAL DISRESPECT,Lil Mabu,0.795,0.507,0.303,0.0612,0.0,0.272,0.48,-8.06,146.771,88304,,,,MATHEMATICAL DISRESPECT,Lil Mabu,57,2023,88304,True
+0YqTL3nSL36OFdHwHoqCag,MODO TURBO,"Luísa Sonza, Pabllo Vittar, Anitta",0.655,0.726,0.0796,0.334,3.13e-06,0.232,0.766,-7.628,160.064,150260,,,,MODO TURBO,Luísa Sonza,55,2020,150259,True
+0YxKKO272sacGBJKjf6FnB,Saari Duniya Jalaa Denge,"Jaani, B Praak",0.515,0.475,0.0351,0.782,0.0,0.164,0.674,-9.661,81.835,182348,,,,Saari Duniya Jalaa Denge,Jaani,62,2023,182348,False
+0Z26mbSHJ1dkUu7g9DDgif,Trigger,"Major Lazer, Khalid, Death Stranding: Timefall, Diplo",0.57,0.585,0.251,0.128,0.000105,0.111,0.378,-7.041,97.285,171987,,,,Trigger,Major Lazer,49,2019,171986,False
+0Z9HQ8YvHqdeOjTwsR3cS7,Two High,Moon Taxi,0.65,0.765,0.0464,0.0933,0.00457,0.119,0.475,-4.603,107.015,213226,,,,Two High,Moon Taxi,36,2017,213226,False
+0ZKKJTv21zJpNrKiL0LYyV,out for the night,21 Savage,0.841,0.695,0.415,0.001,4.26e-05,0.189,0.408,-5.625,173.368,137232,,,,out for the night,21 Savage,52,2018,137232,True
+0ZLuW8uOXdFNWcI40C0OC2,"Whats Poppin (feat. DaBaby, Tory Lanez & Lil Wayne) [Remix] - Bonus Track","Jack Harlow, Tory Lanez, DaBaby, Lil Wayne",0.904,0.723,0.26,0.0631,0.0,0.185,0.835,-5.224,145.013,227478,,,,"Whats Poppin (feat. DaBaby, Tory Lanez & Lil Wayne) [Remix] - Bonus Track",Jack Harlow,64,2020,227478,True
+0ZNU020wNYvgW84iljPkPP,mirrorball,Taylor Swift,0.553,0.413,0.0334,0.687,2.33e-06,0.0594,0.379,-10.037,110.107,208978,,,,mirrorball,Taylor Swift,74,2020,208977,False
+0ZNrc4kNeQYD9koZ3KvCsy,"BIG BANK (feat. 2 Chainz, Big Sean, Nicki Minaj)","YG, 2 Chainz, Big Sean, Nicki Minaj",0.745,0.346,0.331,0.00552,0.0,0.0881,0.112,-7.709,203.911,237240,,,,"BIG BANK (feat. 2 Chainz, Big Sean, Nicki Minaj)",YG,63,2018,237240,True
+0Zbbxnx4SGGHoIow4PpISP,Stargazing,"Kygo, Justin Jesso",0.677,0.497,0.0809,0.152,0.0,0.0911,0.419,-5.763,99.137,236853,,,,Stargazing,Kygo,64,2017,236853,False
+0ZoHHROTzwIYeNAHRPedTY,Driving Home for Christmas,Chris Rea,0.603,0.705,0.0328,0.556,0.000123,0.342,0.89,-7.547,90.12,239947,,,,Driving Home for Christmas,Chris Rea,71,1988,239946,False
+0ZqHo6eTBHUcOVjZzPvftT,CHIAMAMI PER NOME,"Francesca Michielin, Fedez",0.641,0.636,0.0414,0.289,0.0,0.125,0.285,-4.318,89.826,222667,,,,CHIAMAMI PER NOME,Francesca Michielin,47,2021,222666,False
+0Zx8khUcEfCFK2AEoIhC92,Don't Leave,"Snakehips, MØ",0.657,0.703,0.0753,0.222,0.0,0.256,0.338,-3.402,122.381,214693,,,,Don't Leave,Snakehips,59,2017,214685,True
+0ZxhtATQ0a6EvQNZ0z6NKV,Princess Diana (with Nicki Minaj),"Ice Spice, Nicki Minaj",0.898,0.676,0.187,0.14,0.0,0.101,0.742,-5.196,147.991,172125,,,,Princess Diana (with Nicki Minaj),Ice Spice,67,2023,172125,True
+0a4MMyCrzT0En247IhqZbD,Hype Boy,NewJeans,0.593,0.935,0.225,0.268,0.0,0.286,0.783,-3.43,99.976,179027,,,,Hype Boy,NewJeans,78,2022,179026,False
+0a4SMs889NwP8oWI7Vemle,LOOOVE (feat. Kid Cudi),"Travis Scott, Kid Cudi",0.678,0.739,0.044,0.0712,0.0,0.388,0.108,-4.358,110.967,226715,,,,LOOOVE (feat. Kid Cudi),Travis Scott,63,2023,226715,True
+0aPs3kmiqmt9QG7gWXdefA,No soy Eterno,"Bizarrap, Milo j",0.564,0.402,0.329,0.44,6.25e-05,0.308,0.628,-6.488,121.45,152903,,,,No soy Eterno,Bizarrap,77,2023,151468,False
+0ada5XsQGLPUVbmTCkAP49,Hate The Other Side (with Marshmello & The Kid Laroi),"Juice WRLD, Marshmello, The Kid LAROI, Polo G",0.701,0.65,0.104,0.291,0.0,0.112,0.647,-6.313,90.003,160212,,,,Hate The Other Side (with Marshmello & The Kid Laroi),Juice WRLD,69,2020,160212,True
+0afhq8XCExXpqazXczTSve,Galway Girl,Ed Sheeran,0.624,0.876,0.1,0.0735,0.0,0.327,0.781,-3.374,99.943,170827,,,,Galway Girl,Ed Sheeran,79,2017,170826,False
+0azC730Exh71aQlOt9Zj3y,This Is What You Came For,"Calvin Harris, Rihanna",0.631,0.927,0.0332,0.199,0.119,0.148,0.465,-2.787,123.962,222160,,,,This Is What You Came For,Calvin Harris,79,2016,221900,False
+0b18g3G5spr4ZCkz7Y6Q0Q,Rasputin,"Majestic, Boney M.",0.758,0.913,0.113,0.00364,6.92e-05,0.193,0.658,-2.926,128.04,186210,,,,Rasputin,Majestic,79,2021,186209,False
+0b6UoVjUzFyZNpHI0aAhKt,Celebrate (feat. Travis Scott & Post Malone),"DJ Khaled, Travis Scott, Post Malone",0.362,0.714,0.0835,0.269,0.0,0.21,0.309,-3.07,67.4,206499,,,,Celebrate (feat. Travis Scott & Post Malone),DJ Khaled,54,2019,206498,False
+0b93tWwuoAC0nXe1CfR30I,Star Treatment,Arctic Monkeys,0.581,0.767,0.0527,0.243,0.00131,0.141,0.673,-5.026,120.07,354640,,,,Star Treatment,Arctic Monkeys,57,2018,354640,False
+0b9oOr2ZgvyQu88wzixux9,This Is America,Childish Gambino,0.854,0.463,0.137,0.117,0.0,0.354,0.549,-6.159,120.024,225773,,,,This Is America,Childish Gambino,67,2018,225773,True
+0bBd6K5X4W7t9GyXcaVOA7,Sigue,"J Balvin, Ed Sheeran",0.889,0.641,0.0668,0.0515,2.75e-05,0.19,0.588,-4.494,87.99,159387,,,,Sigue,J Balvin,57,2022,159386,True
+0bI7K9Becu2dtXK1Q3cZNB,Don't Be Shy,"Tiësto, KAROL G",0.77,0.787,0.0583,0.198,0.0,0.262,0.513,-3.748,119.986,140500,,,,Don't Be Shy,Tiësto,72,2021,140500,True
+0bMbDctzMmTyK2j74j3nF3,"Alone, Pt. II","Alan Walker, Ava Max",0.67,0.668,0.0422,0.536,0.0,0.133,0.608,-4.306,88.033,179053,,,,"Alone, Pt. II",Alan Walker,70,2019,179052,False
+0bYVPJvXr8ACmw313cVvhB,Tally,BLACKPINK,0.688,0.637,0.031,0.00777,0.0,0.13,0.427,-4.85,129.902,184248,,,,Tally,BLACKPINK,62,2022,184248,True
+0bYg9bo50gSsH3LtXe2SQn,All I Want for Christmas Is You,Mariah Carey,0.336,0.627,0.0384,0.164,0.0,0.0708,0.35,-7.463,150.273,241107,,,,All I Want for Christmas Is You,Mariah Carey,98,1994,241562,False
+0bhnUFDQFCEHCBlsQfHnj5,Photograph,J. Cole,0.691,0.487,0.268,0.0299,0.0,0.0868,0.358,-6.416,104.98,218954,,,,Photograph,J. Cole,56,2018,218953,True
+0bjgQ24UZGwKikldIyEOgf,Yea Yea,Pop Smoke,0.717,0.474,0.403,0.0509,0.0,0.139,0.448,-8.383,123.906,185804,,,,Yea Yea,Pop Smoke,55,2020,185803,True
+0bkV1iQHSxBaksUqgEkcbc,SKITZO (feat. Young Thug),"Travis Scott, Young Thug",0.472,0.551,0.25,0.103,0.0,0.345,0.347,-7.219,83.25,366593,,,,SKITZO (feat. Young Thug),Travis Scott,67,2023,366592,True
+0c7K73roy6RW4ebDkf4yGh,VALENTINO,24kGoldn,0.744,0.718,0.181,0.197,0.0,0.134,0.549,-4.853,151.098,179133,,,,VALENTINO,24kGoldn,50,2019,179133,True
+0cDwUAF7yQrOLRcFfJpSc2,"Zero - From the Original Motion Picture ""Ralph Breaks The Internet""",Imagine Dragons,0.634,0.653,0.032,0.000452,0.000987,0.115,0.26,-7.515,90.012,210935,,,,"Zero - From the Original Motion Picture ""Ralph Breaks The Internet""",Imagine Dragons,48,2018,210934,False
+0cNSq9T5l8gZnpY14rsTR2,PRC,"Peso Pluma, Natanael Cano",0.784,0.826,0.0538,0.0965,7.09e-05,0.123,0.893,-6.34,138.078,184066,,,,PRC,Peso Pluma,67,2023,184066,True
+0cOa970mzTWAxKtltpkpLc,Miénteme,"TINI, Maria Becerra",0.85,0.541,0.0674,0.161,5.01e-06,0.286,0.916,-4.522,92.003,165275,,,,Miénteme,TINI,69,2021,165275,False
+0cRgJuB6TRtb5RZ2HkjSLh,Anaranjado,"Jowell & Randy, J Balvin",0.763,0.58,0.144,0.0466,1.6e-05,0.154,0.608,-6.196,175.937,212011,,,,Anaranjado,Jowell & Randy,55,2020,212010,True
+0cVyQfDyRnMJ0V3rjjdlU3,Lil Boo Thang,Paul Russell,0.85,0.699,0.0776,0.152,0.0,0.32,0.915,-3.292,114.481,114234,,,,Lil Boo Thang,Paul Russell,76,2023,114233,False
+0caJ2wkqp4UmXBwdR2JvB5,Dial Drunk,Noah Kahan,0.693,0.595,0.0311,0.0969,0.0,0.113,0.646,-7.578,112.02,213817,,,,Dial Drunk,Noah Kahan,69,2023,213817,True
+0ct6r3EGTcMLPtrXHDvVjc,The Nights,Avicii,0.527,0.835,0.0433,0.0166,0.0,0.249,0.654,-5.298,125.983,176658,,,,The Nights,Avicii,85,2014,176658,False
+0cu0rhnlCnJ7JIeHRiLpj3,Ball If I Want To,DaBaby,0.902,0.669,0.457,0.161,0.0,0.0728,0.628,-5.049,139.949,112547,,,,Ball If I Want To,DaBaby,63,2021,112546,True
+0d2iYfpKoM0QCKvcLCkBao,Eastside (with Halsey & Khalid),"benny blanco, Halsey, Khalid",0.56,0.68,0.321,0.555,0.0,0.116,0.319,-7.648,89.391,173800,,,,Eastside (with Halsey & Khalid),benny blanco,73,2018,173799,False
+0dDboLfmRNsTBscy4j3Rnl,Hasta Que Salga el Sol,Ozuna,0.826,0.816,0.0683,0.0201,0.000939,0.127,0.598,-4.608,96.042,188480,,,,Hasta Que Salga el Sol,Ozuna,49,2019,188480,False
+0dIoGTQXDh1wVnhIiSyYEa,Bartier Cardi (feat. 21 Savage),"Cardi B, 21 Savage",0.908,0.524,0.181,0.00111,0.000678,0.383,0.109,-7.955,138.015,224285,,,,Bartier Cardi (feat. 21 Savage),Cardi B,62,2018,224284,True
+0dKg2vGC1hFqcK5LGTaKzX,Tusa,"KAROL G, Nicki Minaj",0.799,0.701,0.282,0.309,7.36e-05,0.0514,0.607,-3.272,100.946,201920,,,,Tusa,KAROL G,70,2021,201920,True
+0dSIrRkA4PadGll16TgbnV,PICK IT UP (feat. A$AP Rocky),"Famous Dex, A$AP Rocky",0.921,0.467,0.119,0.0149,0.000238,0.334,0.287,-8.443,135.995,191252,,,,PICK IT UP (feat. A$AP Rocky),Famous Dex,64,2018,191251,True
+0dbTQYW3Ad1FTzIA9t90E8,Mona Lisa (feat. Kendrick Lamar),"Lil Wayne, Kendrick Lamar",0.856,0.694,0.169,0.371,0.0,0.109,0.489,-4.393,122.08,324189,,,,Mona Lisa (feat. Kendrick Lamar),Lil Wayne,68,2018,324189,True
+0dcnrLo8s1rhjm8euGjI4n,DARARI,TREASURE,0.716,0.638,0.0392,0.486,0.0,0.0702,0.552,-6.87,84.955,220716,,,,DARARI,TREASURE,66,2022,220716,False
+0dj1CtyRxZ4bnIT4Q20jNT,Wake Up Alone,"The Chainsmokers, Jhené Aiko",0.643,0.52,0.0334,0.0102,0.0,0.11,0.23,-5.968,75.168,215720,,,,Wake Up Alone,The Chainsmokers,47,2017,215720,False
+0dy5NFDnx5fuZvE8ZXEX35,Shotz Fired,Bonez MC,0.839,0.594,0.139,0.249,0.0264,0.165,0.58,-9.087,76.007,179844,,,,Shotz Fired,Bonez MC,54,2020,179843,True
+0e7ipj03S05BNilyu5bRzt,rockstar (feat. 21 Savage),"Post Malone, 21 Savage",0.585,0.52,0.0712,0.124,7.01e-05,0.131,0.129,-6.136,159.801,218147,,,,rockstar (feat. 21 Savage),Post Malone,82,2018,218146,True
+0e8nrvls4Qqv5Rfa2UhqmO,THATS WHAT I WANT,Lil Nas X,0.737,0.846,0.22,0.00614,0.0,0.0486,0.546,-4.51,87.981,143901,,,,THATS WHAT I WANT,Lil Nas X,74,2021,143901,True
+0eFMbKCRw8KByXyWBw8WO7,Still With You,Jung Kook,0.529,0.469,0.0358,0.0899,1.53e-05,0.831,0.344,-6.967,87.864,239906,,,,Still With You,Jung Kook,81,2020,239905,False
+0ecC8p17cDNlxHXkuYqeR6,Surrender,Natalie Taylor,0.39,0.448,0.0276,0.8,0.182,0.107,0.077,-8.57,144.89,183103,,,,Surrender,Natalie Taylor,68,2019,183103,False
+0eeKDrQxjqNl5bX5VCHDcn,PAM,"Justin Quiles, Daddy Yankee, El Alfa",0.889,0.863,0.0757,0.289,0.000603,0.0798,0.776,-3.011,112.953,201000,,,,PAM,Justin Quiles,58,2020,201000,True
+0eu4C55hL6x29mmeAjytzC,Life Goes On,Oliver Tree,0.7,0.49,0.076,0.186,0.0,0.117,0.569,-5.187,79.982,161803,,,,Life Goes On,Oliver Tree,74,2021,161803,False
+0evt4UZbdhnHtcAnxkm6A1,Normal,Eminem,0.907,0.64,0.354,0.261,0.0,0.0785,0.803,-6.542,120.995,222477,,,,Normal,Eminem,53,2018,222477,True
+0ezwvY7TkCwDEkKR49084k,GANG GANG (with Lil Wayne),"Polo G, Lil Wayne",0.752,0.563,0.209,0.146,0.0,0.103,0.551,-8.066,145.05,178776,,,,GANG GANG (with Lil Wayne),Polo G,53,2021,178775,True
+0f0SbtoKGe41cX5LzlnX6X,Tinnitus (Wanna be a rock),TOMORROW X TOGETHER,0.9,0.725,0.135,0.179,0.00101,0.0791,0.791,-6.213,100.015,157262,,,,Tinnitus (Wanna be a rock),TOMORROW X TOGETHER,66,2023,157261,False
+0fABszUFNbNq9IW503Gj8v,Tá OK,"DENNIS, MC Kevin o Chris",0.863,0.96,0.0492,0.497,0.00526,0.0853,0.586,-1.458,130.118,92093,,,,Tá OK,DENNIS,67,2023,92093,False
+0fWBFDRTIuk8ZgNdZqhCer,So Good (& Metro Boomin),"Big Sean, Metro Boomin, Kash Doll",0.619,0.404,0.441,0.0144,0.0,0.115,0.566,-8.333,90.008,268720,,,,So Good (& Metro Boomin),Big Sean,51,2017,268720,True
+0fX4oNGBWO3dSGUZcVdVV2,N95,Kendrick Lamar,0.79,0.67,0.105,0.377,2.32e-06,0.119,0.408,-5.527,139.956,195950,,,,N95,Kendrick Lamar,73,2022,195950,True
+0fcq51a3gOI6gPvzc0YLsk,Wow. - Remix,"Post Malone, Roddy Ricch, Tyga",0.797,0.64,0.194,0.148,0.0,0.209,0.486,-6.272,100.002,170053,,,,Wow. - Remix,Post Malone,58,2019,170053,True
+0fea68AdmYNygeTGI4RC18,LA CANCIÓN,"J Balvin, Bad Bunny",0.754,0.646,0.317,0.152,1.85e-05,0.108,0.429,-5.795,176.089,242573,,,,LA CANCIÓN,J Balvin,87,2019,242573,False
+0fgsKar6uBO08vzHXkTjWi,P FKN R,"Bad Bunny, Kendo Kaponi, Arcángel",0.82,0.635,0.0772,0.409,0.0,0.244,0.528,-5.749,101.024,258280,,,,P FKN R,Bad Bunny,63,2020,258280,True
+0fv2KH6hac06J86hBUTcSf,NEW MAGIC WAND,"Tyler, The Creator",0.621,0.73,0.107,0.0967,0.000131,0.673,0.464,-5.414,139.566,195320,,,,NEW MAGIC WAND,"Tyler, The Creator",78,2019,195327,True
+0fyP96TikhD9sM4eKqw5Yp,dangerous,"21 Savage, Lil Durk, Metro Boomin",0.755,0.835,0.277,0.0635,0.0,0.151,0.575,-4.68,151.953,265305,,,,dangerous,21 Savage,62,2024,265305,True
+0fySG6A6qLE8IvDpayb5bM,VIBEZ,DaBaby,0.768,0.652,0.307,0.113,0.0,0.107,0.777,-2.708,154.187,144935,,,,VIBEZ,DaBaby,65,2019,144935,True
+0g2Bbgy7P41pFjMWJuzsf4,STAYING ALIVE (feat. Drake & Lil Baby),"DJ Khaled, Drake, Lil Baby",0.718,0.461,0.0797,0.068,0.0,0.283,0.181,-7.676,129.953,178176,,,,STAYING ALIVE (feat. Drake & Lil Baby),DJ Khaled,60,2022,178176,True
+0gO3E51A3fqp0ypJ26QbVP,"T.D (Lil Yachty & Tierra Whack feat. A$AP Rocky & Tyler, The Creator)","Lil Yachty, Tierra Whack, A$AP Rocky, Tyler, The Creator",0.784,0.632,0.347,0.156,0.0,0.605,0.746,-6.083,124.603,232839,,,,"T.D (Lil Yachty & Tierra Whack feat. A$AP Rocky & Tyler, The Creator)",Lil Yachty,55,2020,232838,True
+0gWbAFRcUyZKdfUxEOuOiD,Por Primera Vez,"Camilo, Evaluna Montaner",0.716,0.588,0.116,0.152,0.0,0.0847,0.707,-3.952,165.896,183547,,,,Por Primera Vez,Camilo,57,2020,183546,False
+0gWrMbx6pbdH3n3nsLjE55,Mourning,Post Malone,0.596,0.651,0.0331,0.0971,0.0,0.279,0.255,-4.604,73.959,147819,,,,Mourning,Post Malone,61,2023,147819,True
+0gb1J5UrTpzaU1s3nupgCd,No Money,Galantis,0.671,0.916,0.0397,0.0282,0.00762,0.24,0.803,-4.014,126.01,189127,,,,No Money,Galantis,67,2016,189126,False
+0gplL1WMoJ6iYaPgMCL0gX,Easy On Me,Adele,0.604,0.366,0.0282,0.578,0.0,0.133,0.13,-7.519,141.981,224695,,,,Easy On Me,Adele,79,2021,224694,False
+0h7QMc9ZRzA9QJrbEHytn2,The Astronaut,JIN,0.54,0.761,0.0311,0.00446,2.5e-06,0.137,0.215,-5.356,124.988,282463,,,,The Astronaut,Jin,70,2022,282463,False
+0hCHNYL8ApQCGNwJrYN1FY,Bad Girls (feat. Gucci Mane),"Lil Skies, Gucci Mane",0.771,0.761,0.047,0.208,0.0,0.091,0.277,-4.727,131.01,219664,,,,Bad Girls (feat. Gucci Mane),Lil Skies,47,2019,219663,True
+0hL9gOw6XBWsygEUcVjxEc,HYAENA,Travis Scott,0.608,0.754,0.0719,0.0305,0.0,0.119,0.455,-5.277,97.071,222085,,,,HYAENA,Travis Scott,68,2023,222085,True
+0hNduWmlWmEmuwEFcYvRu1,Sunset Lover,Petit Biscuit,0.783,0.467,0.0503,0.729,0.809,0.109,0.236,-9.474,90.838,237793,,,,Sunset Lover,Petit Biscuit,65,2015,237792,False
+0hPLZrnDgtKxrym1BHjDhd,can't leave without it,21 Savage,0.872,0.591,0.359,0.111,0.0,0.144,0.696,-6.952,131.982,205352,,,,can't leave without it,21 Savage,71,2018,205351,True
+0hVXuCcriWRGvwMV1r5Yn9,I Don't Care (with Justin Bieber),"Ed Sheeran & Justin Bieber, Justin Bieber",0.798,0.676,0.0442,0.0902,0.0,0.0894,0.843,-5.041,101.956,219947,,,,I Don't Care (with Justin Bieber),Ed Sheeran & Justin Bieber,68,2019,219946,False
+0hWzB4dR1zwcokPvccww0k,When I Grow Up,NF,0.817,0.814,0.185,0.32,0.0,0.152,0.247,-3.985,109.994,196800,,,,When I Grow Up,NF,55,2019,196800,False
+0heeNYlwOGuUSe7TgUD27B,Question...?,Taylor Swift,0.751,0.502,0.167,0.2,0.0,0.296,0.106,-8.763,108.943,210557,,,,Question...?,Taylor Swift,63,2022,210556,True
+0hluyTCTSua59xYuIRqpe5,Ovunque Sarai,Irama,0.359,0.434,0.0305,0.582,0.0,0.205,0.325,-6.068,79.133,200429,,,,Ovunque Sarai,Irama,53,2022,200428,False
+0hquQWY3xvYqN4qtiquniF,Vegas (From the Original Motion Picture Soundtrack ELVIS),Doja Cat,0.801,0.601,0.255,0.0777,3.23e-05,0.145,0.74,-7.574,159.969,182907,,,,Vegas (From the Original Motion Picture Soundtrack ELVIS),Doja Cat,73,2022,182906,True
+0i0wnv9UoFdZ5MfuFGQzMy,Last Hurrah,Bebe Rexha,0.514,0.618,0.0317,0.175,0.0,0.117,0.401,-4.585,84.259,150333,,,,Last Hurrah,Bebe Rexha,58,2019,150333,False
+0jAfdqv18goRTUxm3ilRjb,Startender (feat. Offset and Tyga),"A Boogie Wit da Hoodie, Tyga, Offset",0.736,0.622,0.133,0.0235,0.0,0.151,0.506,-4.653,191.971,192779,,,,Startender (feat. Offset and Tyga),A Boogie Wit da Hoodie,61,2018,192779,True
+0jLeyuu6mtsD384054xLah,Ciao Ciao,La rappresentante di lista,0.747,0.819,0.134,0.125,2.61e-06,0.331,0.637,-4.602,117.994,184311,,,,Ciao Ciao,La rappresentante di lista,52,2022,184311,False
+0jWm0VyD8p3MrSInczpows,BLAME IT ON BABY,DaBaby,0.875,0.687,0.387,0.236,0.0,0.141,0.864,-5.734,109.791,125907,,,,BLAME IT ON BABY,DaBaby,47,2020,125906,True
+0jdny0dhgjUwoIp5GkqEaA,Praying,Kesha,0.543,0.39,0.0322,0.489,0.0,0.111,0.303,-7.202,73.415,230267,,,,Praying,Kesha,68,2017,230269,False
+0jqBo5RYn008f4ZY8kPewW,Indica Badu,"Logic, Wiz Khalifa",0.742,0.72,0.116,0.0402,0.000846,0.0839,0.97,-2.876,77.011,260320,,,,Indica Badu,Logic,60,2018,260320,True
+0k0GtcnyQLMiXrdEDbLXmJ,Please Don't Change (feat. DJ Snake),"Jung Kook, DJ Snake",0.797,0.743,0.174,0.164,1.2e-06,0.164,0.768,-6.005,114.878,146685,,,,Please Don't Change (feat. DJ Snake),Jung Kook,73,2023,146684,False
+0k0vFacOHNuArLWMiH60p7,Tell Me Why (Taylor’s Version),Taylor Swift,0.578,0.909,0.0628,0.0222,0.0,0.333,0.541,-3.669,100.023,200576,,,,Tell Me Why (Taylor’s Version),Taylor Swift,58,2021,200575,False
+0k1WUmIRnG3xU6fvvDVfRG,Way 2 Sexy (with Future & Young Thug),"Drake, Future, Young Thug",0.803,0.597,0.141,0.000619,4.5e-06,0.323,0.331,-6.035,136.008,257605,,,,Way 2 Sexy (with Future & Young Thug),Drake,74,2021,257604,True
+0k4d5YPDr1r7FX77VdqWez,You Right,"Doja Cat, The Weeknd",0.828,0.621,0.0565,0.0164,0.00233,0.0845,0.436,-6.414,128.986,186173,,,,You Right,Doja Cat,81,2021,186173,True
+0k664IuFwVP557Gnx7RhIl,Juice,Lizzo,0.767,0.889,0.0963,0.00611,0.0,0.402,0.843,-2.988,119.93,195145,,,,Juice,Lizzo,66,2019,195144,True
+0k7wmahjkn389wAZdz19Cv,Drankin N Smokin,"Future, Lil Uzi Vert",0.752,0.658,0.342,0.0421,0.0,0.0927,0.387,-6.297,151.951,213520,,,,Drankin N Smokin,Future,70,2020,213520,True
+0kCBorRrKZkSztd9m0QI3r,Chanel (Go Get It) [feat. Gunna & Lil Baby],"Young Thug, Young Stoner Life, Gunna, Lil Baby",0.938,0.5,0.144,0.00183,0.0,0.077,0.462,-10.08,140.011,201707,,,,Chanel (Go Get It) [feat. Gunna & Lil Baby],Young Thug,63,2018,201706,True
+0kLA41xkWzzYzMIEGFuDkP,HaifischNikez Allstars,"LX, Maxwell, Bonez MC, Gzuz, Sa4",0.764,0.744,0.448,0.162,0.0,0.122,0.507,-5.529,87.538,182925,,,,HaifischNikez Allstars,LX,56,2018,182925,True
+0kN8xEmgMW9mh7UmDYHlJP,Versace on the Floor,Bruno Mars,0.578,0.574,0.0454,0.196,0.0,0.083,0.301,-6.209,174.152,261240,,,,Versace on the Floor,Bruno Mars,82,2016,261240,False
+0kNYrbMehFxp1eleTwUjkP,Genius (feat. Lil Tjay & Swae Lee),"Pop Smoke, Lil Tjay, Swae Lee",0.723,0.667,0.351,0.256,0.0,0.261,0.396,-7.524,143.044,208112,,,,Genius (feat. Lil Tjay & Swae Lee),Pop Smoke,47,2021,208111,True
+0kTMK4gNFfLXaTb62w1UaJ,BABY OTAKU,"Pablito Pesadilla, Polimá Westcoast, Nickoog Clk, Fran C",0.835,0.747,0.083,0.0492,0.0,0.055,0.432,-4.65,102.003,176471,,,,BABY OTAKU,Pablito Pesadilla,58,2022,176470,True
+0kdqcbwei4MDWFEX5f33yG,Bling-Bang-Bang-Born,Creepy Nuts,0.853,0.822,0.246,0.0841,0.00985,0.166,0.746,-6.836,157.013,168136,,,,Bling-Bang-Bang-Born,Creepy Nuts,76,2024,168135,False
+0kzN7YAMSbmlHOvxlbQW9y,Di Que Si,"Grupo Marca Registrada, Grupo Frontera",0.57,0.589,0.0488,0.0753,0.0,0.0582,0.796,-5.378,182.318,190554,,,,Di Que Si,Grupo Marca Registrada,67,2023,190553,False
+0lEjxUUlKqjqXrVlIHFduD,P power (feat. Drake),"Gunna, Drake",0.828,0.591,0.109,0.0199,0.000323,0.361,0.202,-6.217,119.251,193347,,,,P power (feat. Drake),Gunna,76,2022,193346,True
+0lJE8f0lx8mUSfMyxeYpiC,Bar,"TINI, L-Gante",0.523,0.691,0.0833,0.133,0.0,0.327,0.677,-3.802,94.148,160213,,,,Bar,TINI,61,2021,160212,False
+0lLdorYw7lVrJydTINhWdI,It's Beginning to Look a Lot like Christmas,Michael Bublé,0.339,0.214,0.0375,0.908,7.47e-06,0.341,0.363,-11.714,94.775,206640,,,,It's Beginning to Look a Lot like Christmas,Michael Bublé,86,2011,206639,False
+0lMbuWUpfTWhEmOKxppEau,Rollin (feat. Future & Khalid),"Calvin Harris, Future, Khalid, Funk Wav",0.753,0.76,0.0859,0.446,3.13e-05,0.182,0.657,-4.518,91.953,272653,,,,Rollin (feat. Future & Khalid),Calvin Harris,62,2017,272653,True
+0lSZh5W0wDeurkGzLYY6hf,Turks (feat. Travis Scott),"NAV, Gunna, Travis Scott",0.893,0.618,0.112,0.0827,0.0,0.542,0.389,-4.425,119.099,161377,,,,Turks (feat. Travis Scott),NAV,59,2020,161377,True
+0lTurWECr2XL607eJAj1A3,I'll Be Home,Meghan Trainor,0.542,0.37,0.0257,0.318,4.84e-06,0.108,0.289,-7.779,84.796,219653,,,,I'll Be Home,Meghan Trainor,74,2015,219653,False
+0lYBSQXN6rCTvUZvg9S0lU,Let Me Love You,"DJ Snake, Justin Bieber",0.649,0.716,0.0349,0.0863,2.63e-05,0.135,0.163,-5.371,99.988,205947,,,,Let Me Love You,DJ Snake,89,2016,205946,False
+0lizgQ7Qw35od7CYaoMBZb,Santa Tell Me,Ariana Grande,0.525,0.621,0.116,0.0489,0.0,0.294,0.591,-7.364,191.9,204093,,,,Santa Tell Me,Ariana Grande,95,2014,204093,False
+0ll8uFnc0nANY35E0Lfxvg,Somewhere Only We Know,Keane,0.453,0.655,0.0259,0.0794,7.61e-06,0.0849,0.368,-4.22,172.012,236160,,,,Somewhere Only We Know,Keane,79,2004,236160,False
+0lnpnsrVaW9elGgRxpDCgE,Fancy Like,Walker Hayes,0.649,0.76,0.0574,0.114,0.0,0.317,0.843,-6.487,80.018,161853,,,,Fancy Like,Walker Hayes,45,2021,161853,False
+0lodMO0qK83vfPiiD7FMEt,TOPIA TWINS (feat. Rob49 & 21 Savage),"Travis Scott, Rob49, 21 Savage",0.715,0.567,0.0865,0.06,0.0,0.0655,0.332,-4.481,160.098,223174,,,,TOPIA TWINS (feat. Rob49 & 21 Savage),Travis Scott,73,2023,223173,True
+0mBP9X2gPCuapvpZ7TGDk3,Left and Right (Feat. Jung Kook of BTS),"Charlie Puth, Jung Kook, BTS",0.881,0.592,0.0324,0.619,1.32e-05,0.0901,0.719,-4.898,101.058,154487,,,,Left and Right (Feat. Jung Kook of BTS),Charlie Puth,68,2022,154486,False
+0mHC3BK9vFGoEU0EcGPWRZ,CENERE,Lazza,0.652,0.628,0.107,0.305,0.0,0.221,0.317,-6.529,119.856,208324,,,,CENERE,Lazza,61,2022,208323,False
+0mKGwFMHzTprtS2vpR3b6s,COZY,Beyoncé,0.556,0.63,0.102,0.000828,0.00468,0.155,0.367,-8.15,149.147,210372,,,,COZY,Beyoncé,65,2022,210372,True
+0mL82sxCRjrs3br407IdJh,Is There Someone Else?,The Weeknd,0.702,0.586,0.0313,0.0388,7.27e-05,0.156,0.608,-7.83,134.951,199111,,,,Is There Someone Else?,The Weeknd,82,2022,199111,False
+0mb3uDw5vfFUcZfJYFOMRu,Gifted (feat. Roddy Ricch),"Cordae, Roddy Ricch",0.653,0.603,0.171,0.175,0.0,0.18,0.551,-5.697,151.016,168477,,,,Gifted (feat. Roddy Ricch),Cordae,45,2020,168477,True
+0mflMxspEfB0VbI1kyLiAv,Stick Season,Noah Kahan,0.662,0.488,0.0682,0.782,0.0,0.102,0.817,-6.894,117.913,182347,,,,Stick Season,Noah Kahan,86,2022,182346,False
+0mjAU3yKR1QnXnHtjGJqTM,Rescue Me,OneRepublic,0.759,0.605,0.0433,0.156,0.0,0.694,0.64,-7.737,121.049,158900,,,,Rescue Me,OneRepublic,64,2019,158899,False
+0n2nEtLP3OzDdi12ziIekx,SOS,"Avicii, Aloe Blacc",0.802,0.645,0.0715,0.272,0.0,0.119,0.376,-6.181,100.001,157202,,,,SOS,Avicii,57,2019,157202,False
+0nAZGkBGKQCXyaoSJfRhC1,A Keeper,Drake,0.6,0.482,0.0701,0.512,0.000104,0.115,0.323,-11.596,121.909,173097,,,,A Keeper,Drake,69,2022,173097,True
+0nFCpnM7nistUWXRZpzOWM,HO PAURA DI USCIRE 2 - prod. Mace,"MACHETE, Salmo, Lazza",0.838,0.853,0.283,0.168,0.0,0.545,0.692,-5.126,119.939,177036,,,,HO PAURA DI USCIRE 2 - prod. Mace,MACHETE,55,2019,177036,True
+0nbXyq5TXYPCO7pr3N8S4I,The Box,Roddy Ricch,0.896,0.586,0.0559,0.104,0.0,0.79,0.642,-6.687,116.971,196653,,,,The Box,Roddy Ricch,83,2019,196652,True
+0nrRP2bk19rLc0orkWPQk2,Wake Me Up,Avicii,0.532,0.783,0.0523,0.0038,0.0012,0.161,0.643,-5.697,124.08,247427,,,,Wake Me Up,Avicii,86,2013,247426,False
+0o3ua5ufFK7nfRzbDUNoGA,don't wanna break up again,Ariana Grande,0.41,0.726,0.33,0.456,0.0,0.11,0.556,-5.204,193.956,174006,,,,don't wanna break up again,Ariana Grande,71,2024,174006,True
+0o9zmvc5f3EFApU52PPIyW,Shinunoga E-Wa,Fujii Kaze,0.6,0.76,0.0452,0.166,4.09e-05,0.189,0.519,-6.124,158.078,185573,,,,死ぬのがいいわ,Fujii Kaze,67,2020,185573,False
+0oA9wBGDY4uyILLg4GymWP,Tom's Diner,"AnnenMayKantereit, Giant Rooks",0.68,0.428,0.135,0.376,0.000344,0.355,0.334,-8.107,98.222,269333,,,,Tom's Diner,AnnenMayKantereit,75,2019,269333,False
+0oO1AbL92F6329z13C2qQH,Talk,Yeat,0.698,0.763,0.205,0.0873,0.0,0.647,0.252,-4.716,139.939,174857,,,,Talk,Yeat,67,2022,174857,True
+0oPOuDmmkVp3h6puekhs6P,Use This Gospel,"Kanye West, Clipse, Kenny G",0.611,0.459,0.0422,0.614,0.0,0.126,0.177,-3.926,148.28,213878,,,,Use This Gospel,Kanye West,60,2019,213877,False
+0oQCRjrWGvkqkdf82UlXI3,POCPOC,PEDRO SAMPAIO,0.837,0.636,0.0521,0.239,0.0,0.0683,0.857,-4.206,129.891,127385,,,,POCPOC,PEDRO SAMPAIO,62,2023,127384,False
+0oQc0F6KUE7QY7k5TU6bic,Chromatica II,Lady Gaga,0.184,0.297,0.0359,0.473,0.893,0.527,0.113,-14.534,75.824,41867,,,,Chromatica II,Lady Gaga,49,2020,41866,False
+0oR0Wr9N52K1vbAOuGvMJz,blun7 a swishland,thasup,0.692,0.792,0.245,0.13,0.0,0.255,0.566,-5.984,129.883,167760,,,,blun7 a swishland,thasup,41,2019,167760,True
+0oT9ElXYSxvnOOagP9efDq,JUMP (feat. YoungBoy Never Broke Again),"DaBaby, YoungBoy Never Broke Again",0.896,0.72,0.355,0.169,0.0,0.252,0.966,-6.262,140.1,212093,,,,JUMP (feat. YoungBoy Never Broke Again),DaBaby,56,2020,212093,True
+0oWraSo5ASJ0h1BEagTyEw,Hold My Hand,Lady Gaga,0.519,0.617,0.0313,0.0387,0.0,0.401,0.222,-4.287,147.708,225300,,,,Hold My Hand,Lady Gaga,71,2022,225300,False
+0oaY19dUwZimIgzn3ZZLZO,2 Much,Justin Bieber,0.583,0.444,0.0456,0.593,0.0,0.353,0.167,-8.601,119.59,152796,,,,2 Much,Justin Bieber,67,2021,152796,False
+0ofHAoxe9vBkTCp2UQIavz,Dreams - 2004 Remaster,Fleetwood Mac,0.828,0.492,0.0276,0.0644,0.00428,0.128,0.789,-9.744,120.151,257800,,,,Dreams - 2004 Remaster,Fleetwood Mac,90,1977,257800,False
+0oiCeOPwm4zhwfyIpAE37y,Love on the Weekend,John Mayer,0.718,0.583,0.0288,0.623,0.000681,0.0612,0.422,-7.884,119.971,212320,,,,Love on the Weekend,John Mayer,68,2017,212320,False
+0oiv4E896TUTTeQU0cmIui,Massive,Drake,0.499,0.671,0.0561,0.114,0.0169,0.148,0.0557,-6.774,124.994,336924,,,,Massive,Drake,70,2022,336924,False
+0osvOdeD3YXZiWkT8MKolJ,Lifestyle (feat. Adam Levine),"Jason Derulo, Adam Levine",0.749,0.674,0.0366,0.0209,0.0,0.169,0.711,-5.128,123.055,153865,,,,Lifestyle (feat. Adam Levine),Jason Derulo,54,2021,153865,True
+0otRX6Z89qKkHkQ9OqJpKt,Car's Outside,James Arthur,0.338,0.562,0.029,0.039,0.0,0.107,0.259,-7.181,149.907,248373,,,,Car's Outside,James Arthur,84,2019,249152,False
+0pDaqgIForVNO4jrtTxcWT,Agora Vai Sentar,MC's Jhowzinho & Kadinho,0.814,0.653,0.0359,0.189,0.0,0.0876,0.706,-0.02,130.099,228923,,,,Agora Vai Sentar,MC's Jhowzinho & Kadinho,56,2017,228922,False
+0pJPdSVti6cTM1Q6xYGmcf,Faking It (feat. Kehlani & Lil Yachty),"Calvin Harris, Kehlani, Lil Yachty, Funk Wav",0.776,0.589,0.115,0.319,0.0,0.0715,0.668,-4.543,120.034,240093,,,,Faking It (feat. Kehlani & Lil Yachty),Calvin Harris,59,2017,240093,True
+0pSBuHjILhNEo55xK1zrRt,Rolex,Ayo & Teo,0.804,0.886,0.04,0.0837,0.0,0.266,0.789,-2.512,144.946,238587,,,,Rolex,Ayo & Teo,69,2017,238586,False
+0pYacDCZuRhcrwGUA5nTBe,eight(Prod.&Feat. SUGA of BTS),"IU, SUGA",0.676,0.869,0.0423,0.115,0.0,0.132,0.594,-1.573,120.029,167573,,,,eight(Prod.&Feat. SUGA of BTS),IU,66,2020,167573,False
+0paWX66K9n7sYR9AkKkyzB,Standing Next to You - Sped Up - Remix,Beat Record,0.705,0.803,0.111,0.0468,0.0,0.124,0.77,-4.987,106.027,211105,,,,Standing Next to You - Sped Up - Remix,Beat Record,0,2024,211104,True
+0pk1hxhJLBSZZ5RKBhcwOa,Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix],"Dua Lipa, Madonna, Missy Elliott, The Blessed Madonna",0.808,0.655,0.139,0.0373,0.0,0.208,0.56,-7.34,116.029,250280,,,,Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix],Dua Lipa,58,2020,250280,False
+0pqnGHJpmpxLKifKRmU6WP,Believer,Imagine Dragons,0.776,0.78,0.128,0.0622,0.0,0.081,0.666,-4.374,124.949,204347,,,,Believer,Imagine Dragons,4,2017,204346,False
+0psS4i5YooJrXfDnGvWRLi,Lo Vas A Olvidar (with ROSALÍA),"Billie Eilish, ROSALÍA",0.343,0.243,0.0777,0.721,0.00198,0.0668,0.032,-14.66,135.154,203464,,,,Lo Vas A Olvidar (with ROSALÍA),Billie Eilish,66,2021,203464,False
+0q2vG0UVuy6ajjcpkQHdZM,Unaccommodating (feat. Young M.A),"Eminem, Young M.A",0.852,0.752,0.0597,0.0169,0.0,0.394,0.389,-5.793,89.95,216600,,,,Unaccommodating (feat. Young M.A),Eminem,57,2020,216600,True
+0q75NwOoFiARAVp4EXU4Bs,Love Galore (feat. Travis Scott),"SZA, Travis Scott",0.795,0.594,0.0748,0.112,0.0,0.162,0.409,-6.2,135.002,275080,,,,Love Galore (feat. Travis Scott),SZA,76,2017,275085,True
+0q85C1JiECyYIQthz1posA,obvious,Ariana Grande,0.624,0.672,0.106,0.0967,0.0,0.155,0.26,-5.334,159.852,146959,,,,obvious,Ariana Grande,63,2020,146958,True
+0qCPD6ilr9nXkI4KVZgcns,Abcdario,"Eden Muñoz, Junior H",0.703,0.429,0.0308,0.783,1.48e-06,0.113,0.416,-9.076,129.034,220650,,,,Abcdario,Eden Muñoz,75,2023,220650,False
+0qOnSQQF0yzuPWsXrQ9paz,Stereo Hearts (feat. Adam Levine),"Gym Class Heroes, Adam Levine",0.646,0.795,0.0976,0.0319,0.0,0.267,0.796,-3.293,89.99,210960,,,,Stereo Hearts (feat. Adam Levine),Gym Class Heroes,84,2011,210960,False
+0qYW2jULeN9giEty0ee9Fy,Botadinha Saliente,MC Rogerinho,0.985,0.698,0.0341,0.142,0.0,0.321,0.914,-2.531,119.959,158000,,,,Botadinha Saliente,Rogerinho,55,2022,158000,True
+0qaWEvPkts34WF68r8Dzx9,Turn Me On (feat. Vula),"Riton, Oliver Heldens, Vula",0.737,0.828,0.0396,0.0149,0.000588,0.0862,0.517,-4.711,124.051,208474,,,,Turn Me On (feat. Vula),Riton,66,2019,208473,False
+0qc4QlcCxVTGyShurEv1UU,Post Malone (feat. RANI),"Sam Feldt, RANI",0.59,0.642,0.122,0.0771,0.0,0.105,0.651,-3.87,107.356,174444,,,,Post Malone (feat. RANI),Sam Feldt,64,2019,174444,False
+0qxLQ6opocOGyFnlXqJ53x,Bipolar,"Mc Davi, Mc Pedrinho, Mc Don Juan, DJ 900",0.601,0.36,0.0877,0.586,0.0,0.0882,0.335,-7.791,124.993,276480,,,,Bipolar,Mc Davi,57,2021,276480,True
+0rDQZJtSGgsB2rdkObpdFa,VOU 787,Bad Bunny,0.834,0.555,0.197,0.0488,0.0,0.265,0.563,-7.902,125.015,123644,,,,VOU 787,Bad Bunny,68,2023,123643,True
+0rHToGels2lt8Y0mCYoF90,Deck The Hall,Nat King Cole,0.684,0.437,0.0491,0.742,1.58e-05,0.224,0.964,-10.522,107.607,68760,,,,Deck The Hall,Nat King Cole,86,1962,68760,False
+0rIAC4PXANcKmitJfoqmVm,Motivation,Normani,0.599,0.887,0.0984,0.0192,1.21e-06,0.3,0.881,-3.967,170.918,193837,,,,Motivation,Normani,65,2019,193837,False
+0rKWJnmo6Q0ovoPOLoLm0t,TOO MUCH,"The Kid LAROI, Jung Kook, Central Cee",0.758,0.703,0.172,0.252,0.0,0.146,0.465,-5.979,94.985,203939,,,,TOO MUCH,The Kid LAROI,65,2023,203894,True
+0rTV5WefWd1J3OwIheTzxM,Talk,"Khalid, Disclosure",0.9,0.4,0.124,0.0501,0.0,0.0876,0.338,-8.443,136.001,197487,,,,Talk,Khalid,64,2019,197487,False
+0rhI6gvOeCKA502RdJAbfs,Sugar Rush Ride,TOMORROW X TOGETHER,0.712,0.893,0.0851,0.00788,0.0,0.169,0.828,-3.995,125.022,186571,,,,Sugar Rush Ride,TOMORROW X TOGETHER,67,2023,186570,False
+0ri0Han4IRJhzvERHOZTMr,At My Worst,Pink Sweat$,0.813,0.415,0.0349,0.777,0.0,0.131,0.667,-5.926,91.921,170345,,,,At My Worst,Pink Sweat$,67,2020,170344,False
+0rqY8g1Y1zaA4YwU6vhBQg,Boot,Apache 207,0.534,0.565,0.295,0.0665,0.0035,0.111,0.496,-7.536,194.032,193017,,,,Boot,Apache 207,52,2020,193043,False
+0rt63HYAAIzUZo5O2D0uA6,Visiting Hours,Ed Sheeran,0.471,0.396,0.0336,0.77,0.0,0.0729,0.263,-6.654,149.609,215507,,,,Visiting Hours,Ed Sheeran,66,2021,215506,False
+0rvbMTIWwMZaMC9UnubDPb,DOMINGO DE BOTE,Mora,0.813,0.772,0.117,0.121,0.0,0.0886,0.443,-4.921,119.99,190745,,,,DOMINGO DE BOTE,Mora,66,2022,190745,False
+0rzaRSujxA0bKyjJl6vHYq,Satellite,Harry Styles,0.576,0.457,0.0304,0.143,3.05e-05,0.0917,0.301,-6.473,138.984,218577,,,,Satellite,Harry Styles,72,2022,218577,False
+0s5DNDV6LAKn2u2Ufa3VjQ,Desconocidos,"Mau y Ricky, Manuel Turizo, Camilo",0.709,0.771,0.166,0.146,3.29e-06,0.249,0.709,-4.598,174.006,204453,,,,Desconocidos,Mau y Ricky,58,2018,204453,True
+0sPJELXHyWpFgkxlzvvRFI,Hard 2 Face Reality,"Poo Bear, Justin Bieber, Jay Electronica",0.625,0.626,0.0293,0.22,0.0,0.228,0.282,-5.281,142.043,196570,,,,Hard 2 Face Reality,Poo Bear,71,2018,196569,False
+0sSRLXxknVTQDStgU1NqpY,Hours In Silence,"Drake, 21 Savage",0.501,0.403,0.119,0.234,0.0,0.267,0.111,-11.106,118.352,399154,,,,Hours In Silence,Drake,77,2022,399153,True
+0sTlGEld0h8kIPZaKDYUf4,Notion,The Rare Occasions,0.309,0.883,0.0808,0.0673,0.00111,0.0849,0.312,-3.825,159.488,195121,,,,Notion,The Rare Occasions,84,2021,195120,False
+0sXvAOmXgjR2QUqLK1MltU,La Bicicleta,"Carlos Vives, Shakira",0.736,0.964,0.129,0.198,2.32e-06,0.336,0.953,-2.147,179.935,227707,,,,La Bicicleta,Carlos Vives,66,2017,228467,False
+0sXvjZV7p4uvyPN4uQo3FH,Neon Gravestones,Twenty One Pilots,0.73,0.427,0.138,0.379,0.000309,0.0893,0.392,-9.834,149.45,240267,,,,Neon Gravestones,Twenty One Pilots,62,2018,240266,False
+0sY6ZUTh4yoctD8VIXz339,champagne problems,Taylor Swift,0.462,0.24,0.0377,0.92,0.0,0.113,0.32,-12.077,171.319,244000,,,,champagne problems,Taylor Swift,75,2020,244000,True
+0sci7ppTZFm4mjcH3nu8yO,nasty,Ariana Grande,0.772,0.506,0.139,0.0814,1.1e-05,0.182,0.456,-6.558,127.894,200733,,,,nasty,Ariana Grande,68,2020,200732,True
+0sdbFOyfgAhAhWq8DpzkaW,the light is coming (feat. Nicki Minaj),"Ariana Grande, Nicki Minaj",0.877,0.547,0.18,0.0122,1.51e-05,0.028,0.687,-5.705,99.034,228373,,,,the light is coming (feat. Nicki Minaj),Ariana Grande,61,2018,228373,True
+0sfk352FO8bJUjWjIsyzSR,DONDE SE APRENDE A QUERER?,Mora,0.722,0.519,0.297,0.555,0.0,0.118,0.779,-10.142,170.058,144427,,,,DONDE SE APRENDE A QUERER?,Mora,74,2023,144427,False
+0siYMEsGrzzzlWLXK5zJfS,BED,"Joel Corry, RAYE, David Guetta",0.671,0.782,0.0341,0.0142,0.00221,0.333,0.618,-4.593,123.989,178088,,,,BED,Joel Corry,69,2021,178087,False
+0skYUMpS0AcbpjcGsAbRGj,Pink Venom,BLACKPINK,0.798,0.697,0.0891,0.0202,0.0,0.259,0.745,-7.139,90.031,186964,,,,Pink Venom,BLACKPINK,65,2022,186964,False
+0t3ZvGKlmYmVsDzBJAXK8C,Goodbyes (feat. Young Thug),"Post Malone, Young Thug",0.548,0.653,0.081,0.456,0.0,0.103,0.163,-3.875,150.068,174853,,,,Goodbyes (feat. Young Thug),Post Malone,77,2019,174853,True
+0t5cfOZxePTvuYXTywHzjH,Penhasco2,"Luísa Sonza, Demi Lovato",0.494,0.275,0.0322,0.722,3.85e-05,0.122,0.167,-8.792,123.895,173228,,,,Penhasco2,Luísa Sonza,54,2024,173228,False
+0tBbt8CrmxbjRP0pueQkyU,Wolves,"Selena Gomez, Marshmello",0.724,0.804,0.0448,0.124,0.0,0.204,0.306,-4.614,124.987,197993,,,,Wolves,Selena Gomez,77,2017,197993,False
+0tMSssfxAL2oV8Vri0mFHE,listen before i go,Billie Eilish,0.319,0.0561,0.045,0.935,0.00384,0.388,0.082,-23.023,79.764,242652,,,,listen before i go,Billie Eilish,77,2019,242652,False
+0tPQPaOKM32WgMSbPCYyRH,Dirty Sexy Money (feat. Charli XCX & French Montana),"David Guetta, AFROJACK, Charli XCX, French Montana",0.721,0.873,0.119,0.0789,0.0,0.0824,0.552,-4.741,79.943,172687,,,,Dirty Sexy Money (feat. Charli XCX & French Montana),David Guetta,53,2017,172687,True
+0tXPhc8LvM4dPvoRwI66XQ,I'll Be Home for Christmas,Michael Bublé,0.282,0.101,0.0315,0.934,5.05e-05,0.159,0.141,-14.657,83.13,264827,,,,I'll Be Home for Christmas,Michael Bublé,75,2011,264826,False
+0tdCy39PgWN8LFWu34ORn3,Rap Saved Me (feat. Quavo),"21 Savage, Offset, Metro Boomin, Quavo",0.845,0.399,0.312,0.00525,0.741,0.102,0.148,-7.509,143.049,257600,,,,Rap Saved Me (feat. Quavo),21 Savage,66,2017,257600,True
+0tgVpDi06FyKpA1z0VMD4v,Perfect,Ed Sheeran,0.599,0.448,0.0232,0.163,0.0,0.106,0.168,-6.312,95.05,263400,,,,Perfect,Ed Sheeran,89,2017,263400,False
+0tjZv2hChdHZCW1zFXpy1J,HOY COBRÉ,Bad Bunny,0.86,0.725,0.249,0.0464,9.1e-05,0.0994,0.375,-6.7,145.001,162151,,,,HOY COBRÉ,Bad Bunny,68,2020,162151,True
+0u2P5u6lvoDfwTYjAADbn4,lovely (with Khalid),"Billie Eilish, Khalid",0.351,0.296,0.0333,0.934,0.0,0.095,0.12,-10.109,115.284,200186,,,,lovely (with Khalid),Billie Eilish,88,2018,200185,False
+0u8rZGtXJrLtiSe34FPjGG,Like Crazy (English Version),Jimin,0.623,0.755,0.0415,0.00306,0.0,0.387,0.32,-5.386,119.957,212254,,,,Like Crazy (English Version),Jimin,64,2023,212253,False
+0uDdI4fAXCuNhQbmxENdsO,Can I,Kehlani,0.574,0.791,0.11,0.419,0.0,0.0982,0.612,-3.752,119.537,167810,,,,Can I,Kehlani,66,2020,167810,True
+0uFForNKQPvgSCnxlZIhQy,Let Me Get Me,Selena Gomez,0.826,0.571,0.0426,0.249,1.66e-05,0.215,0.475,-9.263,121.06,189145,,,,Let Me Get Me,Selena Gomez,51,2020,189145,False
+0uHrMbMv3c78398pIANDqR,Europapa,Joost,0.708,0.943,0.158,0.168,0.000604,0.224,0.5,-4.904,160.091,160219,,,,Europapa,Joost,66,2024,160218,False
+0uI7yAKUf52Cn7y3sYyjiX,3 Nights,Dominic Fike,0.815,0.518,0.0897,0.223,0.0,0.104,0.877,-6.594,151.891,177667,,,,3 Nights,Dominic Fike,74,2018,177666,False
+0uIfrUwwg0Z7KTitul7E3T,YO LE LLEGO,"J Balvin, Bad Bunny",0.785,0.792,0.0641,0.0104,0.0,0.104,0.528,-4.695,155.036,249600,,,,YO LE LLEGO,J Balvin,62,2019,249600,False
+0ubdf6zWT1It2saK41SkO0,Problems,Lil Wayne,0.803,0.571,0.296,0.0169,0.0,0.252,0.101,-6.937,140.002,208504,,,,Problems,Lil Wayne,45,2018,208504,True
+0udOCZp7yk0Ml92C0k8H8D,That's On Me,Mac Miller,0.583,0.499,0.0261,0.591,0.0104,0.33,0.342,-10.086,155.199,217868,,,,That's On Me,Mac Miller,59,2020,217868,False
+0utlOiJy2weVl9WTkcEWHy,Neighbors,J. Cole,0.898,0.283,0.356,0.319,0.000383,0.11,0.469,-12.335,138.97,216520,,,,Neighbors,J. Cole,71,2016,216520,True
+0uxDHazXSSu9bSZ28LsnAN,Tough Love,"Avicii, Agnes, Vargas & Lagola",0.402,0.754,0.0432,0.143,0.0,0.358,0.621,-4.837,108.17,191248,,,,Tough Love,Avicii,39,2019,191248,False
+0v2LUO8oTHnkjQ8MmKuXyk,raindrops (an angel cried),Ariana Grande,0.336,0.231,0.0497,0.942,0.0,0.188,0.429,-6.217,168.685,37640,,,,raindrops (an angel cried),Ariana Grande,59,2018,37640,False
+0v4z1tuZvn6LGknom9Qx7d,Babe (Taylor's Version) (From The Vault),Taylor Swift,0.584,0.743,0.0931,0.0538,2.83e-06,0.121,0.746,-7.075,167.844,224240,,,,Babe (Taylor's Version) (From The Vault),Taylor Swift,66,2021,224240,False
+0v9Wz8o0BT8DU38R4ddjeH,No Problem (feat. Lil Wayne & 2 Chainz),"Chance the Rapper, Lil Wayne, 2 Chainz",0.652,0.795,0.174,0.156,0.0,0.123,0.788,-5.192,135.018,304607,,,,No Problem (feat. Lil Wayne & 2 Chainz),Chance the Rapper,64,2016,304606,True
+0vQcyuMEfRBd21ojZ62N2L,Boys Will Be Boys,Dua Lipa,0.768,0.486,0.0353,0.408,0.0,0.098,0.519,-5.954,125.021,166266,,,,Boys Will Be Boys,Dua Lipa,56,2020,166266,False
+0vR2rIVORmgeKiGIgNT0fV,By Your Side (feat. Tom Grennan),"Calvin Harris, Tom Grennan",0.733,0.96,0.0295,0.0514,0.00199,0.287,0.811,-3.597,124.01,189672,,,,By Your Side (feat. Tom Grennan),Calvin Harris,62,2021,189671,False
+0vVMlbdYx2080Oa9FndPZr,long story short,Taylor Swift,0.546,0.732,0.0423,0.674,0.184,0.0972,0.571,-7.715,157.893,215920,,,,long story short,Taylor Swift,64,2020,215920,False
+0vjeOZ3Ft5jvAi9SBFJm1j,Superhero (Heroes & Villains) [with Future & Chris Brown],"Metro Boomin, Future, Chris Brown",0.526,0.606,0.259,0.152,2.36e-06,0.194,0.492,-5.3,116.622,182667,,,,Superhero (Heroes & Villains) [with Future & Chris Brown],Metro Boomin,80,2022,182666,True
+0vrmHPfoBadXVr2n0m1aqZ,Heaven,Avicii,0.592,0.873,0.0275,0.0715,0.00982,0.142,0.516,-5.65,122.011,277262,,,,Heaven,Avicii,66,2019,277261,False
+0w3Mfe4PIVjuFjJbe3OlYv,8am in Charlotte,Drake,0.567,0.682,0.274,0.643,0.0,0.512,0.668,-6.423,79.043,266848,,,,8am in Charlotte,Drake,70,2023,266847,True
+0w5Bdu51Ka25Pf3hojsKHh,Hard Times,Paramore,0.695,0.818,0.0334,0.00647,4.87e-06,0.0219,0.916,-5.379,119.965,182693,,,,Hard Times,Paramore,80,2017,182693,False
+0wEC0GNF74lAqrEFZJMl1m,PUPPET,"Tyler, The Creator",0.508,0.557,0.0478,0.00235,0.0134,0.588,0.199,-8.967,77.572,179013,,,,PUPPET,"Tyler, The Creator",69,2019,179003,True
+0wHFktze2PHC5jDt3B17DC,First Class,Jack Harlow,0.902,0.582,0.109,0.111,3.18e-06,0.111,0.332,-5.902,107.005,173948,,,,First Class,Jack Harlow,74,2022,173947,True
+0wYOlCybpxFc2azWLyYj0S,Lets Link,WhoHeem,0.839,0.683,0.165,0.00667,0.0,0.241,0.522,-9.232,120.003,159955,,,,Lets Link,WhoHeem,0,2020,159955,True
+0wavGRldH0AWyu2zvTz8zb,Sweet Nothing,Taylor Swift,0.337,0.156,0.0518,0.964,7.72e-05,0.115,0.39,-14.919,176.655,188497,,,,Sweet Nothing,Taylor Swift,68,2022,188496,False
+0wbnC9AUenxp613TYaJsGK,Narcos,Migos,0.936,0.585,0.125,0.0142,0.0,0.132,0.242,-6.914,124.991,255379,,,,Narcos,Migos,66,2018,255378,True
+0wdV94AXGRphrbkDWLNzVC,Roaring 20s,Panic! At The Disco,0.271,0.948,0.263,0.0467,0.0,0.163,0.515,-2.207,83.19,186600,,,,Roaring 20s,Panic! At The Disco,58,2018,186600,False
+0wfbD5rAksdXUzRvMfM3x5,The One,The Chainsmokers,0.76,0.303,0.0284,0.238,8.09e-06,0.294,0.15,-11.362,99.991,177573,,,,The One,The Chainsmokers,55,2017,177573,True
+0wihfILRNOwE2156Shezc8,Agosto,Bad Bunny,0.849,0.584,0.115,0.0929,6.18e-06,0.492,0.724,-8.195,115.018,139041,,,,Agosto,Bad Bunny,76,2022,139041,True
+0wshkEEcJUQU33RSRBb5dv,BackOutsideBoyz,Drake,0.849,0.433,0.316,0.0407,0.0,0.388,0.395,-8.434,142.11,152962,,,,BackOutsideBoyz,Drake,64,2022,152961,True
+0xGZjxYqcNQ8WqxyeZ4eSN,RUBICON,Peso Pluma,0.758,0.816,0.0406,0.136,3.64e-06,0.326,0.915,-7.284,139.959,238447,,,,RUBICON,Peso Pluma,76,2023,238447,True
+0xIuPDzJSnJywALez8dwKR,With You,AP Dhillon,0.78,0.744,0.0298,0.161,0.0011,0.201,0.925,-4.773,116.978,154554,,,,With You,AP Dhillon,73,2023,154554,False
+0xPaZrF25ltzvz1a2Pm5DQ,All I Want for Christmas Is You,Michael Bublé,0.503,0.465,0.0274,0.42,0.0,0.101,0.143,-8.077,141.793,171827,,,,All I Want for Christmas Is You,Michael Bublé,72,2011,171826,False
+0xUvi7wldroBzaZCengPa5,24 (feat. Lil Baby),"Money Man, Lil Baby",0.868,0.638,0.0736,0.146,0.0565,0.0931,0.459,-7.746,126.03,182857,,,,24 (feat. Lil Baby),Money Man,66,2020,182857,True
+0xfMlIW8lS40qvpsUw1l0X,Never Going Home,Kungs,0.836,0.846,0.0392,0.0907,0.047,0.057,0.942,-4.673,122.042,169945,,,,Never Going Home,Kungs,64,2021,169944,False
+0xl1w2q4VLojeXp4JfazPL,Sacrifices,"Drake, 2 Chainz, Young Thug",0.903,0.439,0.397,0.0407,0.0,0.138,0.532,-11.813,139.112,307593,,,,Sacrifices,Drake,60,2017,307593,True
+0xxZY5C9xxij3D1HkzbnfC,Monster Mash,"Bobby ""Boris"" Pickett, The Crypt-Kickers",0.541,0.504,0.457,0.375,0.0,0.421,0.707,-14.191,68.482,192040,,,,Monster Mash,"Bobby ""Boris"" Pickett",72,1962,192040,False
+0xzI1KAr0Yd9tv8jlIk3sn,Bad Decisions (with BTS & Snoop Dogg),"benny blanco, BTS, Snoop Dogg",0.762,0.861,0.0955,0.0185,0.0,0.264,0.955,-3.296,120.048,172714,,,,Bad Decisions (with BTS & Snoop Dogg),benny blanco,65,2022,172714,False
+0y1QJc3SJVPKJ1OvFmFqe6,Way down We Go,KALEO,0.489,0.505,0.117,0.579,0.000333,0.104,0.337,-8.022,163.255,213707,,,,Way down We Go,KALEO,84,2016,213706,False
+0y60itmpH0aPKsFiGxmtnh,Wait a Minute!,WILLOW,0.764,0.705,0.0278,0.0371,1.94e-05,0.0943,0.672,-5.279,101.003,196520,,,,Wait a Minute!,WILLOW,81,2015,196520,False
+0y6kdSRCVQhSsHSpWvTUm7,The Last Time (feat. Gary Lightbody of Snow Patrol) (Taylor’s Version),"Taylor Swift, Gary Lightbody",0.502,0.534,0.0278,0.0399,0.0,0.0977,0.155,-5.954,94.05,299080,,,,The Last Time (feat. Gary Lightbody of Snow Patrol) (Taylor’s Version),Taylor Swift,67,2021,299080,False
+0y7Ao3CVJsyKFmqdjutiIF,WUNNA,Gunna,0.89,0.455,0.255,0.0217,0.0058,0.11,0.313,-9.0,148.009,158240,,,,WUNNA,Gunna,62,2020,158240,True
+0y8Pu7x5jXgUjOIJvQIF5L,"Link Up (Metro Boomin & Don Toliver, Wizkid feat. BEAM & Toian) - Spider-Verse Remix (Spider-Man: Across the Spider-Verse )","Metro Boomin, Don Toliver, Wizkid, BEAM, Toian",0.923,0.505,0.0751,0.412,0.513,0.26,0.594,-8.207,100.996,195387,,,,"Link Up (Metro Boomin & Don Toliver, Wizkid feat. BEAM & Toian) - Spider-Verse Remix (Spider-Man: Across the Spider-Verse )",Metro Boomin,65,2023,195386,False
+0y8mJFmm4ogCHnfe0oTuT6,Fuckst mich nur ab,Bonez MC,0.817,0.468,0.287,0.233,0.0894,0.0905,0.237,-10.945,104.875,182931,,,,Fuckst mich nur ab,Bonez MC,57,2020,182931,True
+0y9uTzK9cNKSAEHnpeRG8C,DUCKWORTH.,Kendrick Lamar,0.552,0.731,0.615,0.0536,0.0,0.258,0.632,-6.873,174.516,248613,,,,DUCKWORTH.,Kendrick Lamar,71,2017,248613,True
+0yL7K9MzC20uBesZTPY81r,Pandora,"DJ Matt D, Menor MC, MC GP, Vulgo FK",0.688,0.458,0.588,0.14,0.0,0.407,0.559,-9.138,124.553,177000,,,,Pandora,DJ Matt D,68,2021,177000,True
+0yUaLqhsVsguBpoOPL4cO7,In Ha Mood,Ice Spice,0.768,0.74,0.336,0.696,6.81e-06,0.23,0.532,-6.595,141.059,129362,,,,In Ha Mood,Ice Spice,62,2023,129360,True
+0yYwS7CXKIPC4kWPvZQfsT,No Way!,Bazzi,0.665,0.709,0.0407,0.174,0.0,0.142,0.357,-4.117,76.058,112105,,,,No Way!,Bazzi,45,2019,112105,True
+0yyZN5ASdrYu0XYWFzfxUu,3 A.M.,"Jesse & Joy, Gente De Zona",0.702,0.84,0.0879,0.0112,0.0,0.119,0.624,-3.547,101.99,183573,,,,3 A.M.,Jesse & Joy,72,2017,183573,False
+0z8hI3OPS8ADPWtoCjjLl6,Summer of Love (Shawn Mendes & Tainy),"Shawn Mendes, Tainy",0.776,0.808,0.117,0.0297,0.000127,0.103,0.494,-4.501,123.988,184104,,,,Summer of Love (Shawn Mendes & Tainy),Shawn Mendes,68,2021,184104,False
+0zlGnseLGzRIBA0TJcb3Bo,"Manike (From ""Thank God"")","Yohani, Jubin Nautiyal, Tanishk Bagchi, Rashmi Virag, Surya Ragunaathan",0.551,0.578,0.0732,0.522,0.0,0.073,0.509,-7.005,106.772,197474,,,,"Manike (From ""Thank God"")",Yohani,64,2022,197473,False
+0zo975x58DlXbZllWvfYhg,When Emma Falls in Love (Taylor’s Version) (From The Vault),Taylor Swift,0.474,0.763,0.0505,0.159,0.0,0.138,0.231,-4.632,78.133,252386,,,,When Emma Falls in Love (Taylor’s Version) (From The Vault),Taylor Swift,61,2023,252385,False
+0zzVTGyRrWpQu8Fr28NRAv,OK Not To Be OK,"Marshmello, Demi Lovato",0.743,0.837,0.0649,0.0172,0.0,0.0743,0.263,-5.025,103.072,159863,,,,OK Not To Be OK,Marshmello,61,2020,159862,False
+0zzsyWc45eUcSjw4FNHxeN,Sine From Above (with Elton John),"Lady Gaga, Elton John",0.642,0.792,0.0488,0.158,9.84e-06,0.68,0.0903,-5.746,122.965,244880,,,,Sine From Above (with Elton John),Lady Gaga,52,2020,244880,False
+1000nHvUdawXuUHgBod4Wv,Panini,Lil Nas X,0.703,0.594,0.0752,0.342,0.0,0.123,0.475,-6.146,153.848,114893,,,,Panini,Lil Nas X,61,2019,114893,False
+104buTcnP2AsxqB7U1FIZ4,Heavy (feat. Kiiara),"Linkin Park, Kiiara",0.59,0.671,0.0706,0.0484,0.0,0.0604,0.438,-6.098,149.982,169801,,,,Heavy (feat. Kiiara),Linkin Park,69,2017,169800,True
+1058fW9H3fZA6QjYCdOBad,Don't Go Yet,Camila Cabello,0.666,0.796,0.103,0.0492,0.0,0.0442,0.61,-6.967,110.108,164842,,,,Don't Go Yet,Camila Cabello,66,2021,164842,False
+10ImcQk9tihY1EKMDIbvXJ,To Be Loved,Adele,0.356,0.176,0.0391,0.843,0.0,0.231,0.289,-8.291,170.425,403962,,,1.0,To Be Loved,Adele,65,2021,403961,False
+10SRMwb9EuVS1K9rYsBfHQ,Yet To Come,BTS,0.559,0.885,0.189,0.0432,0.0,0.333,0.683,-4.515,172.029,193594,,,,Yet To Come,BTS,77,2022,193593,False
+10hMM5nsZQf66ldBlgWBfG,All For Us - from the HBO Original Series Euphoria,"Labrinth, Zendaya",0.348,0.652,0.0931,0.0165,0.000264,0.33,0.172,-7.145,70.956,192987,,,,All For Us - from the HBO Original Series Euphoria,Labrinth,68,2019,192986,False
+10xV5l9nhLvFpR8mqzs0bL,Numb,"Marshmello, Khalid",0.912,0.774,0.0455,0.121,0.0127,0.101,0.632,-4.673,119.966,155589,,,,Numb,Marshmello,71,2022,155588,False
+113PlnpZbHd3WIqeYjhZWv,Definitivamente,"Daddy Yankee, Sech",0.813,0.764,0.105,0.586,0.0,0.253,0.429,-3.39,100.047,217773,,,,Definitivamente,Daddy Yankee,46,2020,217773,False
+11BKm0j4eYoCPPpCONAVwA,Bloody Mary,Lady Gaga,0.591,0.637,0.03,0.0107,1.95e-06,0.113,0.432,-6.365,99.998,244760,,,,Bloody Mary,Lady Gaga,71,2011,244760,False
+11EnQRgRMJwMAesfkB5pnu,Se Te Nota (with Guaynaa),"Lele Pons, Guaynaa",0.905,0.686,0.0664,0.0907,0.0,0.266,0.963,-3.152,103.013,155825,,,,Se Te Nota (with Guaynaa),Lele Pons,69,2020,155825,False
+11Ey4yJVeWEsA73KjACkVY,Ring,Selena Gomez,0.873,0.51,0.0661,0.565,3.13e-06,0.0738,0.871,-5.35,110.953,148776,,,,Ring,Selena Gomez,54,2020,148776,False
+11OwAR3GlBj9E35Cznf7Lj,Vulnerable,Selena Gomez,0.695,0.573,0.167,0.132,0.000137,0.156,0.38,-8.882,100.031,192172,,,,Vulnerable,Selena Gomez,52,2020,192172,False
+11P4sSu6BH2lAbWk1sL6cK,Step Into Christmas - Remastered 1995,Elton John,0.54,0.928,0.0337,0.0887,1.11e-05,0.314,0.796,-6.252,140.419,272333,,,,Step Into Christmas - Remastered 1995,Elton John,86,1974,272333,False
+11VApNQCWLJdzxWrlmwzUa,Say So (feat. Nicki Minaj),"Doja Cat, Nicki Minaj",0.856,0.641,0.204,0.119,4.97e-06,0.427,0.745,-4.64,111.004,206221,,,,Say So (feat. Nicki Minaj),Doja Cat,56,2020,206220,True
+11ZulcYY4lowvcQm4oe3VJ,Slumber Party (feat. Princess Nokia),"Ashnikko, Princess Nokia",0.964,0.398,0.0795,0.00151,3.95e-05,0.101,0.563,-8.981,105.012,178405,,,,Slumber Party (feat. Princess Nokia),Ashnikko,72,2021,178404,True
+11iIikXxC6NP0Ma8vMD27x,Alien Blues,Vundabar,0.467,0.757,0.033,0.0807,0.908,0.0876,0.433,-5.093,82.282,155933,,,,Alien Blues,Vundabar,77,2015,155933,True
+11kDth1aKUEUMq9r1pqyds,5% TINT,Travis Scott,0.712,0.481,0.0487,0.173,0.0,0.241,0.062,-5.415,140.0,196138,,,,5% TINT,Travis Scott,74,2018,196138,True
+11pEKMLmavDu8fxOB5QjbQ,Pipe Down,Drake,0.518,0.69,0.107,0.128,0.0,0.176,0.59,-6.15,77.837,205721,,,,Pipe Down,Drake,76,2021,205721,True
+11xC6P3iKYpFThT6Ce1KdG,Attention,Doja Cat,0.759,0.567,0.248,0.118,0.0278,0.105,0.421,-7.911,87.981,277044,,,,Attention,Doja Cat,60,2023,277043,True
+127QTOFJsJQp5LbJbu3A1y,Toosie Slide,Drake,0.834,0.454,0.201,0.321,6.15e-06,0.114,0.837,-9.75,81.618,247059,,,,Toosie Slide,Drake,70,2020,247058,True
+127UT7AiWflJwjXWUBBVTQ,O Me Voy O Te Vas,Natanael Cano,0.684,0.509,0.0397,0.076,0.0,0.0533,0.796,-10.702,99.24,242133,,,,O Me Voy O Te Vas,Natanael Cano,77,2023,242133,False
+12Fkyg9lpmaz2zmKOfw2Y2,On The Road (feat. Meek Mill & Lil Baby),"Post Malone, Meek Mill, Lil Baby",0.442,0.737,0.109,0.0589,0.0,0.102,0.21,-5.046,112.93,218320,,,,On The Road (feat. Meek Mill & Lil Baby),Post Malone,0,2019,218320,True
+12M5uqx0ZuwkpLp5rJim1a,Cornelia Street,Taylor Swift,0.824,0.624,0.0827,0.781,0.000189,0.1,0.248,-9.728,102.012,287267,,,,Cornelia Street,Taylor Swift,73,2019,287266,False
+12YCtLHGk6tP6RbHDHflCs,Cartão Black,"MC Caverinha, KayBlack, Wall Hein",0.842,0.468,0.637,0.255,0.0,0.202,0.547,-8.572,107.727,159973,,,,Cartão Black,MC Caverinha,61,2023,159973,False
+12cZWGf5ZgLcKubEW9mx5q,HOPE,NF,0.546,0.787,0.212,0.396,0.0,0.0619,0.497,-4.023,100.559,264473,,,,HOPE,NF,69,2023,264473,False
+12nBPF4Rh4XLFJV0YLN7uj,Innocent (Taylor's Version),Taylor Swift,0.522,0.598,0.0284,0.101,0.0,0.152,0.149,-5.327,133.627,301222,,,,Innocent (Taylor's Version),Taylor Swift,60,2023,301221,False
+132ALUzVLmqYB4UsBj5qD6,Adan y Eva,Paulo Londra,0.767,0.709,0.336,0.323,0.0,0.0745,0.72,-4.47,171.993,256972,,,,Adan y Eva,Paulo Londra,76,2019,256971,False
+135Lf4Q0CzlMNfOxbEUsLH,GHOST TOWN,Benson Boone,0.391,0.335,0.0763,0.389,0.0,0.102,0.116,-10.064,174.185,193733,,,,Ghost Town,Benson Boone,67,2021,193733,False
+137mSruegm1u6x9NvwiagR,Unstable (feat. The Kid LAROI),"Justin Bieber, The Kid LAROI",0.495,0.333,0.0288,0.737,0.0,0.112,0.37,-10.109,99.757,158324,,,,Unstable (feat. The Kid LAROI),Justin Bieber,63,2021,158324,False
+13CVSGLSFl4UxpDVR6u3dq,Strangers By Nature,Adele,0.387,0.253,0.0336,0.798,0.000159,0.0848,0.134,-8.901,68.004,182163,,,,Strangers By Nature,Adele,60,2021,182163,False
+13HVjjWUZFaWilh2QUJKsP,Let It Go,James Bay,0.546,0.311,0.0288,0.818,1.65e-05,0.107,0.246,-10.396,147.464,260533,,,,Let It Go,James Bay,62,2015,260532,False
+13HsOwrwTA5HgLuoaDHncP,RUNITUP (feat. Teezo Touchdown),"Tyler, The Creator, Teezo Touchdown",0.665,0.469,0.13,0.565,0.000317,0.219,0.142,-7.778,115.852,229565,,,,RUNITUP (feat. Teezo Touchdown),"Tyler, The Creator",59,2021,229564,True
+13Irp51zj01BZu2XtDrnAg,2 Be Loved (Am I Ready),Lizzo,0.721,0.769,0.105,0.0922,0.0,0.0817,0.915,-4.111,155.932,187108,,,,2 Be Loved (Am I Ready),Lizzo,64,2022,187107,False
+13X0XdLMOdtbXVtAj2ox4h,Besándote,Piso 21,0.724,0.809,0.056,0.0345,0.0,0.169,0.496,-4.96,95.037,181048,,,,Besándote,Piso 21,49,2017,181048,False
+13Z5Q40pa1Ly7aQk1oW8Ce,69,"Nicky Jam, Feid",0.785,0.617,0.234,0.109,0.0,0.11,0.58,-4.202,92.844,221936,,,,69,Nicky Jam,55,2023,221935,True
+13e6f8t7RKXuxZ0JdaaJRG,Jorja Interlude,Drake,0.735,0.373,0.104,0.762,0.00202,0.288,0.237,-10.478,123.081,107673,,,,Jorja Interlude,Drake,64,2017,107673,True
+13jRSCLoWbCoU1XEdJRbgn,Saturn Returns Interlude,Ariana Grande,0.513,0.366,0.117,0.892,0.000255,0.148,0.938,-13.363,124.44,42167,,,,Saturn Returns Interlude,Ariana Grande,61,2024,42166,False
+13vDU8nPsvTGEVTMB8Vw7g,Djadja (feat. Maluma) - Remix,"Aya Nakamura, Maluma",0.791,0.682,0.158,0.175,0.0,0.0926,0.672,-7.328,98.031,166851,,,,Djadja (feat. Maluma) - Remix,Aya Nakamura,55,2019,166850,False
+1418IuVKQPTYqt7QNJ9RXN,Maan Meri Jaan,King,0.698,0.505,0.0356,0.354,0.0,0.0995,0.396,-8.242,95.868,194654,,,,Maan Meri Jaan,King,72,2022,194653,False
+142PiXzA84lmEw2RstFHFa,supernatural,Ariana Grande,0.57,0.729,0.104,0.0971,0.0,0.128,0.519,-6.839,76.56,163382,,,,supernatural,Ariana Grande,83,2024,163381,False
+14LdhxElpZS0rKVV4nxtdA,Queen of Kings,Alessandra,0.563,0.908,0.0868,0.0696,0.0,0.328,0.171,-4.25,125.972,147980,,,,Queen of Kings,Alessandra,68,2023,147979,False
+14SaZBTjxlorHJQxXh01Hu,Girls Need Love (with Drake) - Remix,"Summer Walker, Drake",0.656,0.432,0.217,0.443,0.0,0.132,0.0897,-9.481,97.022,222374,,,,Girls Need Love (with Drake) - Remix,Summer Walker,0,2019,222374,True
+14boA065HMHWvqyPPEeN4y,"I don’t even speak spanish lol - feat. Rio Santana, Judah, Andrez Babii","XXXTENTACION, Rio Santana, Judah, Andrez Babii",0.767,0.561,0.0509,0.118,0.0,0.0737,0.542,-7.418,90.021,192229,,,,"I don’t even speak spanish lol - feat. Rio Santana, Judah, Andrez Babii",XXXTENTACION,63,2018,192229,False
+14gkWVFMwdxBMyqBw1wmIg,safety net (feat. Ty Dolla $ign),"Ariana Grande, Ty Dolla $ign",0.552,0.599,0.0404,0.0703,0.0,0.0986,0.0916,-5.75,161.884,208457,,,,safety net (feat. Ty Dolla $ign),Ariana Grande,71,2020,208457,False
+14kYOiFVPb7E7NfFbqhdln,goodnight n go,Ariana Grande,0.708,0.454,0.0395,0.0217,0.0,0.073,0.24,-7.07,110.963,189507,,,,goodnight n go,Ariana Grande,71,2018,189506,True
+14kyXBpg91RVq8bNRDS1q2,true story,Ariana Grande,0.725,0.526,0.0629,0.478,1.63e-05,0.312,0.377,-6.179,137.962,163278,,,,true story,Ariana Grande,67,2024,163278,False
+14mHfNsSHN0FbLftyjrV9g,Leave Me Alone,Flipp Dinero,0.792,0.743,0.0851,0.107,0.0,0.183,0.742,-2.806,150.024,195637,,,,Leave Me Alone,Flipp Dinero,60,2018,195637,True
+14sOS5L36385FJ3OL8hew4,Happy Now,"Kygo, Sandro Cavazza",0.693,0.575,0.0801,0.374,0.0,0.252,0.492,-6.998,117.999,211362,,,,Happy Now,Kygo,64,2018,211362,False
+14wf185UxfNbSy8dwt4r4q,MAMACITA,"Black Eyed Peas, Ozuna, J. Rey Soul",0.894,0.635,0.0473,0.193,0.00105,0.0823,0.428,-6.929,105.013,249143,,,,MAMACITA,Black Eyed Peas,62,2020,249142,True
+152lZdxL1OR0ZMW6KquMif,Location,Khalid,0.736,0.449,0.425,0.33,0.000162,0.0898,0.326,-11.462,80.126,219080,,,,Location,Khalid,77,2017,219080,False
+15EH2glphTjcarRjAsc0EB,Straightenin,Migos,0.848,0.625,0.11,0.0319,0.0,0.101,0.106,-5.776,135.957,255023,,,,Straightenin,Migos,57,2021,255023,True
+15JINEqzVMv3SvJTAXAKED,Love The Way You Lie,"Eminem, Rihanna",0.749,0.925,0.227,0.241,0.0,0.52,0.641,-5.034,86.989,263373,,,,Love The Way You Lie,Eminem,87,2010,263373,True
+15OCqNPYoLziEAsbVnqRj5,Good Without,Mimi Webb,0.616,0.576,0.0532,0.0723,0.0,0.375,0.269,-5.495,89.962,182121,,,,Good Without,Mimi Webb,56,2021,182121,False
+15OjBeqNX3bShsGYQbteRv,La Tóxica,Farruko,0.659,0.701,0.164,0.0882,0.0,0.0866,0.623,-4.107,91.97,180520,,,,La Tóxica,Farruko,61,2020,180520,False
+15coTBAzEN1bOeipoNDZAR,"Merry Christmas, Happy Holidays",*NSYNC,0.643,0.939,0.0463,0.104,0.0,0.881,0.756,-3.967,104.999,255307,,,,"Merry Christmas, Happy Holidays",*NSYNC,78,1998,255306,False
+15k1TDabqSEmyXOwMq9RM7,Investe Em Mim,Jonas Esticado,0.632,0.953,0.0325,0.317,0.0,0.125,0.798,-1.283,160.061,186533,,,,Investe Em Mim,Jonas Esticado,55,2019,186533,False
+15xWRPHQMeqgdkGzInx3PY,Falling Like The Stars,James Arthur,0.296,0.351,0.0352,0.823,1.45e-06,0.11,0.19,-9.538,177.06,212720,,,,Falling Like The Stars,James Arthur,61,2019,212720,False
+161DnLWsx1i3u1JT05lzqU,Talking to the Moon,Bruno Mars,0.498,0.59,0.032,0.511,0.0,0.107,0.0784,-4.721,145.867,217867,,,,Talking to the Moon,Bruno Mars,84,2010,217866,False
+16dUQ4quIHDe4ZZ0wF1EMN,CAIRO,"KAROL G, Ovy On The Drums",0.957,0.677,0.292,0.483,0.000438,0.0961,0.469,-3.979,115.0,198667,,,,CAIRO,KAROL G,70,2023,198666,True
+16oi4OiKmkO51l60F5R9kR,LIGHTSKIN SH*T (feat. Future & jetsonmade),"DaBaby, Future, jetsonmade",0.932,0.578,0.366,0.115,0.0,0.115,0.623,-4.478,129.991,111173,,,,LIGHTSKIN SH*T (feat. Future & jetsonmade),DaBaby,41,2020,111173,True
+16wAOAZ2OkqoIDN7TpChjR,Yummy,Justin Bieber,0.676,0.506,0.0958,0.345,0.0,0.118,0.497,-6.652,145.842,208520,,,,Yummy,Justin Bieber,68,2020,208520,False
+16x9bQHw8TBNaGDyULvwad,before I close my eyes,XXXTENTACION,0.356,0.143,0.0388,0.976,1.89e-05,0.111,0.334,-15.148,75.522,99658,,,,before I close my eyes,XXXTENTACION,67,2018,99658,False
+1797zYiX4cKosMH836X9Gt,La Corriente,"Bad Bunny, Tony Dize",0.663,0.786,0.195,0.229,0.0,0.219,0.579,-3.51,196.12,198367,,,,La Corriente,Bad Bunny,75,2022,198367,True
+17CWWoszMuoGecCJzmOubE,J CHRIST,Lil Nas X,0.747,0.612,0.0929,0.0589,0.0,0.451,0.89,-6.447,149.893,153625,,,,J CHRIST,Lil Nas X,56,2024,153766,True
+17IBDpAl3J39swaoPlfGpp,Another Late Night (feat. Lil Yachty),"Drake, Lil Yachty",0.684,0.541,0.0483,0.0347,0.0,0.138,0.214,-8.04,158.046,170415,,,,Another Late Night (feat. Lil Yachty),Drake,64,2023,170414,True
+17UUYZ290omPaJY4wKeyHh,Me Dijeron,Ozuna,0.8,0.841,0.0524,0.0273,0.0,0.291,0.798,-2.817,94.023,170133,,,,Me Dijeron,Ozuna,52,2018,170133,False
+17UfXrL7Run3GyZJW4uRjC,Paradigmas,Jorge & Mateus,0.686,0.789,0.126,0.322,0.0,0.4,0.822,-4.103,157.932,157355,,,,Paradigmas,Jorge & Mateus,52,2021,157354,False
+17Yq72h0p15OhCbZ5lJ5gd,Bickenhead,Cardi B,0.884,0.814,0.303,0.154,1.67e-06,0.158,0.907,-5.333,155.938,181624,,,,Bickenhead,Cardi B,51,2018,181623,True
+17cia5k4BpGVlyEfqrFH50,Can’t Catch Me Now - from The Hunger Games: The Ballad of Songbirds & Snakes,Olivia Rodrigo,0.518,0.368,0.0353,0.855,4.9e-06,0.119,0.234,-7.76,141.934,205484,,,,Can’t Catch Me Now - from The Hunger Games: The Ballad of Songbirds & Snakes,Olivia Rodrigo,77,2023,205483,False
+17js0w8GTkTUFGFM6PYvBd,Igualito a Mi Apá,"Fuerza Regida, Peso Pluma",0.758,0.812,0.0854,0.188,0.0,0.0564,0.795,-3.272,144.908,166821,,,,Igualito a Mi Apá,Fuerza Regida,73,2022,166821,True
+17phhZDn6oGtzMe56NuWvj,Lose Control,Teddy Swims,0.561,0.604,0.0337,0.199,1.9e-05,0.104,0.242,-4.409,159.92,210689,,,,Lose Control,Teddy Swims,90,2023,210688,False
+17vGPZ5EsdvtgAOCD4FLWI,AP - Music from the film Boogie,Pop Smoke,0.751,0.744,0.177,0.152,0.000568,0.252,0.634,-6.859,148.014,171892,,,,AP - Music from the film Boogie,Pop Smoke,57,2021,171891,True
+1839RWzPRZCVgvamu4sHSN,All My Love (feat. Conor Maynard),"Cash Cash, Conor Maynard",0.59,0.871,0.0891,0.148,0.0,0.0739,0.304,-3.353,134.956,191331,,,,All My Love (feat. Conor Maynard),Cash Cash,45,2017,191330,False
+186NCtNk1tUYS7c2DxgJ7O,Christmas Tree,V,0.437,0.384,0.042,0.699,2.33e-05,0.121,0.181,-8.384,139.009,209947,,,,Christmas Tree,V,74,2021,209946,False
+18HNGxDOcshRU2Hdu8tMOM,POPOPOP,Gambi,0.833,0.652,0.308,0.0486,0.000134,0.145,0.413,-6.194,130.002,155632,,,,POPOPOP,Gambi,48,2019,155632,True
+18HOjcvTVV7W8YzBuOsAPS,Un Verano Sin Ti,Bad Bunny,0.503,0.496,0.0556,0.693,0.0,0.123,0.412,-9.123,187.844,148143,,,,Un Verano Sin Ti,Bad Bunny,77,2022,148143,False
+18W92Zm1KjLCbUIszOhpkD,I Wanna Know (feat. Bea Miller),"NOTD, Bea Miller",0.661,0.725,0.0563,0.0253,0.0,0.123,0.605,-4.859,119.927,197939,,,,I Wanna Know (feat. Bea Miller),NOTD,63,2018,197938,False
+18XlJEroUwFo0tLZxscgXE,Lost,Maroon 5,0.766,0.706,0.16,0.223,0.00028,0.064,0.766,-6.553,142.989,172598,,,,Lost,Maroon 5,63,2021,172597,False
+18asYwWugKjjsihZ0YvRxO,The Motto,"Tiësto, Ava Max",0.754,0.763,0.0435,0.0301,2.23e-05,0.0901,0.464,-4.627,117.953,164819,,,,The Motto,Tiësto,73,2021,164818,False
+18ddJHQ7CUzNBiy55L0Xjj,WFM,RealestK,0.437,0.184,0.0313,0.72,0.00253,0.113,0.247,-17.667,80.088,136000,,,,WFM,RealestK,54,2021,136000,False
+18ssFhD04lWo1RzpcohnrG,Anyone,Demi Lovato,0.557,0.387,0.0374,0.876,0.0,0.111,0.317,-6.338,129.98,227813,,,,Anyone,Demi Lovato,46,2020,227813,True
+18uSfZqFBxQFi8CsXOIbhy,DJ Play A Christmas Song,Cher,0.533,0.76,0.121,0.157,0.0,0.614,0.466,-7.256,133.916,209107,,,,DJ Play A Christmas Song,Cher,79,2023,209106,False
+18uwL0vNUanqZH0ro2QcOP,comethru,Jeremy Zucker,0.795,0.178,0.0574,0.607,0.0,0.623,0.608,-11.991,93.982,181613,,,,comethru,Jeremy Zucker,73,2018,181613,False
+18vXApRmJSgQ6wG2ll9AOg,RAPSTAR,Polo G,0.789,0.536,0.242,0.41,0.0,0.129,0.437,-6.862,81.039,165926,,,,RAPSTAR,Polo G,76,2021,165925,True
+18zQTt3ifDv6iLni2YuXMg,Born Again,Rihanna,0.465,0.26,0.031,0.475,0.0,0.138,0.259,-8.179,116.642,213333,,,,Born Again,Rihanna,50,2022,213333,False
+193Dm5SqYy3hTSbuzxbwKc,Writer In The Dark,Lorde,0.325,0.271,0.0418,0.73,0.0,0.301,0.279,-8.069,71.855,216611,,,,Writer In The Dark,Lorde,63,2017,216610,False
+19CSr8rwW05VJL2F91KFNK,ivy,Taylor Swift,0.515,0.545,0.0353,0.855,1.97e-05,0.0921,0.535,-9.277,88.856,260440,,,,ivy,Taylor Swift,65,2020,260440,True
+19Ec2gbNtQTE44IizcPjtD,Wassup (feat. Future),"Lil Uzi Vert, Future",0.762,0.622,0.223,0.352,0.0,0.145,0.626,-6.293,130.019,193314,,,,Wassup (feat. Future),Lil Uzi Vert,53,2020,193313,True
+19HA9J80qZfIkAnp2g8N2S,Famous,21 Savage,0.779,0.597,0.434,0.723,4.47e-05,0.0508,0.646,-9.652,173.986,234280,,,,Famous,21 Savage,47,2017,234280,True
+19OXtYzrJyCrQvTbfukt4H,Madrid (feat. Myke Towers),"Maluma, Myke Towers",0.764,0.741,0.101,0.239,0.0,0.107,0.802,-3.617,170.081,198570,,,,Madrid (feat. Myke Towers),Maluma,66,2020,198569,True
+19a3JfW8BQwqHWUMbcqSx8,Famous,Kanye West,0.465,0.735,0.117,0.0711,0.0,0.0975,0.409,-3.715,173.935,196040,,,,Famous,Kanye West,71,2016,196040,True
+19hh7DkfRBrpRGYfKlw7jb,Valentine,5 Seconds of Summer,0.746,0.767,0.0374,0.0601,1.07e-05,0.0859,0.773,-2.907,94.007,196628,,,,Valentine,5 Seconds of Summer,58,2018,196628,False
+1A85fOmviQuGgkF6Lww6Nd,Midnight Train,Sam Smith,0.713,0.597,0.0692,0.377,2.86e-05,0.179,0.399,-7.117,96.06,207164,,,,Midnight Train,Sam Smith,56,2017,207164,False
+1ABS9lKaZ1uXkXCqr9zFO7,Kids Again,Sam Smith,0.666,0.726,0.0262,0.486,0.0,0.0892,0.468,-2.998,128.044,207528,,,,Kids Again,Sam Smith,44,2020,207528,False
+1AI7UPw3fgwAFkvAlZWhE0,Take Me Back to London (feat. Stormzy),"Ed Sheeran, Stormzy",0.885,0.762,0.216,0.219,0.0,0.162,0.605,-5.513,138.058,189733,,,,Take Me Back to London (feat. Stormzy),Ed Sheeran,63,2019,189733,True
+1AT4xjNarTswd0UZ5FlmKF,Motiv8,J. Cole,0.869,0.385,0.297,0.135,0.0,0.0931,0.596,-7.801,149.897,133922,,,,Motiv8,J. Cole,56,2018,133921,True
+1AVu7Kc2MRrLfOG1RCEf07,Aura,"Ozuna, Arthur Hanlon",0.527,0.486,0.0508,0.947,1.28e-06,0.119,0.255,-5.267,107.906,187653,,,,Aura,Ozuna,50,2018,187653,False
+1AZjCZSGEjlxUufFQwSszF,Wild Flower (with youjeen),"RM, Youjeen",0.486,0.766,0.0938,0.0282,0.0,0.123,0.417,-5.821,154.992,273500,,,,Wild Flower (with youjeen),RM,82,2022,273499,False
+1Ame8XTX6QHY0l0ahqUhgv,THE LONELIEST,Måneskin,0.519,0.595,0.0283,0.00151,0.0,0.0762,0.237,-5.001,129.786,247067,,,,THE LONELIEST,Måneskin,68,2022,247067,False
+1AqemxWsT0iGg5Lvkm16Bt,Fukk Sleep (feat. FKA twigs),"A$AP Rocky, FKA twigs",0.798,0.412,0.36,0.443,7.43e-05,0.219,0.304,-9.305,135.959,192973,,,,Fukk Sleep (feat. FKA twigs),A$AP Rocky,67,2018,192979,True
+1ArLnG0bHaHPXqf08sEKM0,Consequences - orchestra,Camila Cabello,0.547,0.289,0.0348,0.645,0.0,0.148,0.213,-8.131,104.851,181913,,,,Consequences - orchestra,Camila Cabello,47,2018,181913,False
+1B4gJRq61xTs6r1O0Uq2iY,Casper,Takeoff,0.921,0.607,0.209,0.525,1.12e-06,0.123,0.753,-7.397,140.071,197079,,,,Casper,Takeoff,66,2018,197079,True
+1BCBBO8VUEFOb6RBct4XDp,Broken Smile (My All),Lil Peep,0.545,0.517,0.0359,0.0459,0.00724,0.15,0.115,-8.681,120.044,280520,,,,Broken Smile (My All),Lil Peep,60,2018,280520,False
+1BKT2I9x4RGKaKqW4up34s,Ruff Ryders' Anthem,DMX,0.88,0.577,0.302,0.0564,1.02e-06,0.201,0.74,-8.093,90.991,214440,,,,Ruff Ryders' Anthem,DMX,71,1998,214440,True
+1Bdptrvb7nQkq8kCw3siE9,Feels (feat. Young Thug & J Hus),"Ed Sheeran, Young Thug, J Hus",0.665,0.68,0.291,0.112,0.0,0.096,0.69,-4.898,91.667,150787,,,,Feels (feat. Young Thug & J Hus),Ed Sheeran,48,2019,150786,False
+1Bf8wk84B42gGewriwJlT9,MONTAGEM - PR FUNK,"S3BZS, Mc Gw, Mc Menor Do Alvorada",0.88,0.798,0.0513,0.721,0.0428,0.0906,0.793,-3.161,130.083,61673,,,,MONTAGEM - PAREDE,SAMUKA,0,2023,61673,True
+1BkY0N8ChFk2mdLbAUu8ZK,Pass The Dutchie,Musical Youth,0.805,0.418,0.0979,0.459,0.0,0.288,0.966,-14.374,149.724,205427,,,,Pass The Dutchie,Musical Youth,70,1994,205426,False
+1Bqxj0aH5KewYHKUg1IdrF,Some Kind Of Drug (feat. Marc E. Bassy),"G-Eazy, Marc E. Bassy",0.634,0.525,0.47,0.0705,0.0,0.0729,0.49,-8.968,130.271,222467,,,,Some Kind Of Drug (feat. Marc E. Bassy),G-Eazy,58,2015,222467,True
+1BuZAIO8WZpavWVbbq3Lci,Powerglide (feat. Juicy J) - From SR3MM,"Rae Sremmurd, Swae Lee, Slim Jxmmi, Juicy J",0.713,0.831,0.15,0.0168,0.0,0.118,0.584,-4.75,173.948,332301,,,,Powerglide (feat. Juicy J) - From SR3MM,Rae Sremmurd,62,2018,332300,True
+1BxfuPKGuaTgP7aM0Bbdwr,Cruel Summer,Taylor Swift,0.552,0.702,0.157,0.117,2.06e-05,0.105,0.564,-5.707,169.994,178427,,,,Cruel Summer,Taylor Swift,87,2019,178426,False
+1G586ld1gbaECg4Bc6w40O,No Me Acuerdo,"Thalia, NATTI NATASHA",0.837,0.784,0.101,0.175,0.0,0.0897,0.748,-4.531,94.036,217653,,,,No Me Acuerdo,Thalia,0,2018,217653,False
+1GwMQaZz6Au3QLDbjbMdme,Call It What You Want,Taylor Swift,0.598,0.504,0.0731,0.186,0.000221,0.34,0.252,-9.874,163.954,203507,,,,Call It What You Want,Taylor Swift,0,2017,203506,False
+1Z0cZI0UzNbP9L8MzzGxqf,Walk Em Down (feat. Roddy Ricch),"NLE Choppa, Roddy Ricch",0.867,0.744,0.227,0.268,0.0,0.0713,0.645,-5.171,84.005,173288,,,,Walk Em Down (feat. Roddy Ricch),NLE Choppa,0,2020,173288,True
+1ZAyjvIk9YiD76yYy0TEG6,Plug Walk,Rich The Kid,0.876,0.519,0.143,0.202,0.0,0.108,0.158,-6.531,94.981,175230,,,,Plug Walk,Rich The Kid,0,2018,175510,True
+1dGr1c8CrMLDpV6mPbImSI,Lover,Taylor Swift,0.359,0.543,0.0919,0.492,1.58e-05,0.118,0.453,-7.582,68.534,221307,,,,Lover,Taylor Swift,10,2019,221306,False
+1mXVgsBdtIVeCLJnSnmtdV,Too Good At Goodbyes,Sam Smith,0.681,0.372,0.0432,0.64,0.0,0.169,0.476,-8.237,91.873,201000,,,,Too Good At Goodbyes - Edit,Sam Smith,0,2017,201000,False
+1rfofaqEpACxVEHIZBJe6W,Havana (feat. Young Thug),"Camila Cabello, Young Thug",0.765,0.523,0.03,0.184,3.56e-05,0.132,0.394,-4.333,104.988,217307,,,,Havana (feat. Young Thug),Camila Cabello,3,2017,216896,False
+1zB4vmk8tFRmM9UULNzbLB,Thunder,Imagine Dragons,0.605,0.822,0.0438,0.00671,0.134,0.147,0.288,-4.833,167.997,187147,,,,Thunder,Imagine Dragons,6,2017,187146,False
+25wdC7CJmCJPgnKw9rYquJ,maybe (feat. Bring Me The Horizon),"mgk, Bring Me The Horizon",0.601,0.92,0.0505,0.000735,0.0,0.0998,0.537,-4.802,88.014,170134,,,,maybe (feat. Bring Me The Horizon),mgk,0,2022,170133,True
+285pBltuF7vW8TeWk8hdRR,Lucid Dreams,Juice WRLD,0.511,0.566,0.2,0.349,0.0,0.34,0.218,-7.23,83.903,239836,,,,Lucid Dreams,Juice WRLD,0,2018,239835,True
+2EGtBS7Ws3ajiSkJLviFJ4,CHopstix (feat. Travis Scott),"ScHoolboy Q, Travis Scott",0.958,0.597,0.111,0.0457,0.0,0.138,0.619,-7.092,127.931,180453,,,,CHopstix (with Travis Scott),ScHoolboy Q,0,2019,181152,True
+2G7V7zsVDxg1yRsu7Ew9RJ,In My Feelings,Drake,0.835,0.626,0.125,0.0589,6e-05,0.396,0.35,-5.833,91.03,217925,,,,In My Feelings,Drake,1,2018,217933,True
+2WsuSYJNXGKXVYkHPnq2yp,Ransom (with Juice WRLD) - Remix,"Lil Tecca, Juice WRLD",0.684,0.671,0.289,0.0119,0.0,0.0769,0.45,-6.424,179.987,171253,,,,Ransom (with Juice WRLD) - Remix,Lil Tecca,0,2019,171226,True
+2XVilv6s9GETnw9PG4T9Mz,El Préstamo,Maluma,0.74,0.74,0.0686,0.205,0.0,0.107,0.717,-3.647,93.95,219600,,,,El Préstamo,Maluma,0,2018,219396,False
+2fGxYYMQbVqgIdaqfz2OwA,Younger Now,Miley Cyrus,0.548,0.873,0.0618,0.00129,4.55e-05,0.138,0.328,-4.881,121.918,248773,,,,Younger Now,Miley Cyrus,0,2017,248781,False
+2yLa0QULdQr0qAIvVwN6B5,...Ready For It?,Taylor Swift,0.613,0.764,0.136,0.0527,0.0,0.197,0.417,-6.509,160.015,208187,,,,...Ready For It?,Taylor Swift,0,2017,208198,False
+30MM5jWpUmOxtTNd9Ey5LZ,Unforgettable,Thomas Rhett,0.661,0.75,0.0314,0.0303,0.000132,0.0849,0.828,-5.497,130.077,157080,,,,Unforgettable,Thomas Rhett,0,2017,157080,False
+39LmTF9RgyakzSYX8txrow,imagine,Ariana Grande,0.729,0.475,0.0364,0.378,0.0,0.12,0.371,-4.985,62.52,212267,,,,imagine,Ariana Grande,0,2018,212293,True
+3CA9pLiwRIGtUBiMjbZmRw,Nice For What,Drake,0.585,0.909,0.0707,0.0891,9.7e-05,0.119,0.758,-6.474,93.372,210747,,,,Nice For What,Drake,1,2018,210746,True
+3GCdLUSnKSMJhs4Tj6CV3s,All The Stars (with SZA),"Kendrick Lamar, SZA",0.698,0.633,0.0597,0.0605,0.000194,0.0926,0.552,-4.946,96.924,232187,,,,All The Stars (with SZA),Kendrick Lamar,0,2018,235540,True
+3USxtqRwSYz57Ewm6wWRMp,Heat Waves,Glass Animals,0.761,0.525,0.0944,0.44,6.7e-06,0.0921,0.531,-6.9,80.87,238805,,,,Heat Waves,Glass Animals,10,2020,238805,False
+3Vi5XqYrmQgOYBajMWSvCi,Need to Know,Doja Cat,0.664,0.609,0.0707,0.304,0.0,0.0926,0.194,-6.509,130.041,210560,,,,Need to Know,Doja Cat,1,2021,210560,True
+3XYRV7ZSHqIRDG87DKTtry,Permission to Dance,BTS,0.702,0.741,0.0427,0.00544,0.0,0.337,0.646,-5.33,124.925,187585,,,,Permission to Dance,BTS,2,2021,187585,False
+43zdsphuZLzwA9k4DJhU0I,when the party's over,Billie Eilish,0.367,0.111,0.0972,0.978,3.97e-05,0.0897,0.198,-14.084,82.642,196077,,,,when the party's over,Billie Eilish,0,2018,199931,False
+47ohYW8e7dxCYn9qbUMBCI,Christmas (Baby Please Come Home),Darlene Love,0.325,0.759,0.053,0.395,0.000362,0.0773,0.36,-7.146,126.627,166453,,,,Christmas (Baby Please Come Home),Darlene Love,0,2019,164959,False
+4E63weMCaNZuGPEFMnuEi8,exes,Tate McRae,0.821,0.575,0.0589,0.173,0.000242,0.114,0.611,-6.57,136.962,159401,,,,exes,Tate McRae,3,2023,159400,True
+4NBTZtAt1F13VvlSKe6KTl,This Feeling,"The Chainsmokers, Kelsea Ballerini",0.575,0.571,0.0439,0.0558,0.0,0.0912,0.449,-7.906,105.049,197947,,,,This Feeling (feat. Kelsea Ballerini),The Chainsmokers,0,2018,199226,False
+4QPEwDdOMhY7rNS05mTyMR,Own It (feat. Ed Sheeran & Burna Boy),"Stormzy, Burna Boy, Ed Sheeran",0.817,0.781,0.112,0.00838,5.21e-06,0.123,0.359,-4.178,104.0,216707,,,,Own It (feat. Ed Sheeran & Burna Boy),Stormzy,1,2019,216706,False
+4SqWKzw0CbA05TGszDgMlc,I Love You So,The Walters,0.575,0.648,0.0358,0.583,0.0,0.115,0.466,-4.891,75.977,160240,,,,I Love You So,The Walters,1,2014,160253,False
+4VXIryQMWpIdGgYR4TrjT1,All Girls Are The Same,Juice WRLD,0.671,0.529,0.307,0.0769,0.000335,0.0856,0.203,-7.226,161.989,165820,,,,All Girls Are The Same,Juice WRLD,0,2018,165819,True
+4guBZjUyrGoHsTahO3IHdj,Did It Again,Lil Tecca,0.686,0.561,0.191,0.185,0.0,0.114,0.186,-9.929,148.775,116240,,,,Did It Again,Lil Tecca,0,2019,116240,True
+4jvjzW7Hm0yK4LvvE0Paz9,Falling Down - Bonus Track,"Lil Peep, XXXTENTACION",0.669,0.574,0.0286,0.0175,0.00294,0.146,0.273,-6.442,120.013,196400,,,,Falling Down - Bonus Track,Lil Peep,0,2018,196400,True
+51Fjme0JiitpyXKuyQiCDo,Lalala,"Y2K, bbno$",0.843,0.39,0.0846,0.178,0.0,0.137,0.495,-7.899,129.972,160627,,,,Lalala,Y2K,0,2019,160615,True
+58wyJLv6yH1La9NIZPl3ne,Can We Kiss Forever?,"Kina, Adriana Proenza",0.522,0.128,0.0357,0.894,0.026,0.0941,0.124,-18.717,109.986,187932,,,,Can We Kiss Forever?,Kina,0,2018,187898,False
+5QDLhrAOJJdNAmCTJ8xMyW,Dynamite,BTS,0.746,0.765,0.0993,0.0112,0.0,0.0936,0.737,-4.41,114.044,199054,,,,Dynamite,BTS,3,2020,199053,False
+5dOxHHMOFAbG3VH23t0xNm,Righteous,Juice WRLD,0.706,0.625,0.0314,0.0417,0.0,0.129,0.225,-7.426,142.948,242181,,,,Righteous,Juice WRLD,0,2020,243356,True
+5naYe7rLMZcLfO1DKg48MK,All Day And Night,"Jax Jones, Martin Solveig, Madison Beer, Europa",0.567,0.765,0.108,0.317,0.0,0.14,0.541,-4.107,121.924,169467,,,,All Day And Night - Jax Jones & Martin Solveig Present Europa,Jax Jones,0,2018,169303,False
+5odlY52u43F5BjByhxg7wg,golden hour,JVKE,0.515,0.593,0.0322,0.653,0.162,0.25,0.153,-4.801,94.467,209260,,,,golden hour,JVKE,0,2022,209259,False
+5vUnjhBzRJJIAOJPde6zDx,TO THE MOON,"JNR CHOI, Sam Tompkins",0.745,0.65,0.346,0.0451,0.00758,0.111,0.386,-11.814,144.047,152137,,,,TO THE MOON,JNR CHOI,0,2021,152137,True
+5zSOVwaY3sVjnmLhuEfsuf,Tú Foto,Ozuna,0.748,0.565,0.0476,0.164,0.00169,0.103,0.812,-5.895,175.92,193227,,,,Tu Foto,Ozuna,1,2017,193117,False
+6Hfu9sc7jvv6coyy2LlzBF,Hurricane,Kanye West,0.587,0.561,0.146,0.0466,0.0,0.109,0.351,-6.569,80.009,243187,,,,Hurricane,Kanye West,6,2021,243187,False
+6IPwKM3fUUzlElbvKw2sKl,we fell in love in october,girl in red,0.566,0.366,0.028,0.113,0.181,0.155,0.237,-12.808,129.96,184154,,,,we fell in love in october,girl in red,4,2018,184153,False
+6Qn5zhYkTa37e91HC1D7lb,Whatever It Takes,Imagine Dragons,0.672,0.655,0.0311,0.0362,0.0,0.117,0.556,-5.021,134.945,201240,,,,Whatever It Takes,Imagine Dragons,0,2017,201240,False
+6ocbgoVGwYJhOv1GgI9NsF,7 rings,Ariana Grande,0.778,0.317,0.334,0.592,0.0,0.0881,0.327,-10.732,140.048,178627,,,,7 rings,Ariana Grande,2,2019,178640,True
+77KMttn3Lic7ZQKDlPqp8v,INTRO,DaBaby,0.862,0.685,0.242,0.0342,0.0,0.204,0.672,-7.699,100.024,172800,,,,INTRO,DaBaby,0,2019,172800,True
+78QR3Wp35dqAhFEc2qAGjE,Drip Too Hard (Lil Baby & Gunna),"Lil Baby, Gunna",0.897,0.662,0.292,0.0852,0.0,0.534,0.389,-6.903,112.511,145543,,,,Drip Too Hard,Lil Baby,0,2018,145603,True
+7DSAEUvxU8FajXtRloy8M0,Flowers,Miley Cyrus,0.706,0.691,0.0633,0.0584,6.99e-05,0.0232,0.632,-4.775,118.048,200600,,,,Flowers,Miley Cyrus,13,2023,200454,False
+7DsX5K72fewVGb47qj7Tbg,Pray,Sam Smith,0.535,0.382,0.0426,0.282,1.14e-05,0.0865,0.147,-9.465,87.801,221596,,,,Pray,Sam Smith,0,2017,221595,True
+7DuvVy7JfFgXwWlVzyyPys,Pull Up N Wreck (& Metro Boomin),"Big Sean, Metro Boomin, 21 Savage",0.49,0.44,0.353,0.00806,0.00103,0.186,0.091,-7.76,173.095,227533,,,,Pull Up N Wreck (With Metro Boomin),Big Sean,0,2017,227706,True
+7EkWXAI1wn8Ii883ecd9xr,Freaks,Surf Curse,0.345,0.941,0.0466,3.84e-05,0.633,0.0511,0.407,-9.918,179.626,147062,,,,Freaks,Surf Curse,0,2015,147036,False
+7HdZY9UJTylIiNcSDFyUDc,Miss You (with Major Lazer & Tory Lanez),"Cashmere Cat, Major Lazer, Tory Lanez",0.747,0.641,0.0925,0.25,0.00107,0.106,0.453,-4.502,100.028,186231,,,,Miss You (with Major Lazer & Tory Lanez),Cashmere Cat,0,2018,186231,False
+7bsnTsbiwOymZWjPF9v6Di,Marmalade (feat. Lil Yachty),"Macklemore, Lil Yachty",0.922,0.583,0.0753,0.0098,0.0,0.0962,0.494,-4.982,136.043,261615,,,,Marmalade (feat. Lil Yachty),Macklemore,0,2017,261614,True
+7gwwt1IaAWwmB7af0AcuBM,Tak Tiki Tak,Harry Nach,0.801,0.579,0.0813,0.333,0.000355,0.172,0.231,-4.78,99.994,212406,,,,Tak Tiki Tak,Harry Nach,0,2019,212406,True
+7l9IqDtVWJurTvkQHq1BGh,she's all i wanna be,Tate McRae,0.602,0.626,0.0396,0.0129,9.02e-06,0.144,0.619,-5.323,160.118,207120,,,,she's all i wanna be,Tate McRae,4,2022,206772,False
+7mXuWTczZNxG5EDcjFEuJR,LADY GAGA,"Peso Pluma, Gabito Ballesteros, Junior H",0.646,0.736,0.0449,0.216,0.0,0.415,0.873,-7.118,140.098,212878,,,,LADY GAGA,Peso Pluma,1,2023,212878,True
+7tFiyTwD0nx5a1eklYtX2J,Bohemian Rhapsody - Remastered 2011,Queen,0.392,0.402,0.0536,0.288,0.0,0.243,0.228,-9.961,143.883,354320,,,,Bohemian Rhapsody - Remastered 2011,Queen,4,1975,354320,False
+7vu0JkJh0ldukEYbTVcqd0,Issues,Julia Michaels,0.728,0.415,0.0639,0.401,0.0,0.0616,0.455,-6.852,114.145,176320,,,,Issues,Julia Michaels,0,2017,176320,False
